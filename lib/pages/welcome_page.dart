@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/gestures.dart';
+import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'user_agreement_page.dart';
 import 'privacy_policy_page.dart';
 import '../main.dart';
+import '../services/att_service.dart';
 
 class WelcomePage extends StatefulWidget {
   const WelcomePage({super.key});
@@ -20,6 +22,8 @@ class _WelcomePageState extends State<WelcomePage> {
       return;
     }
 
+    HapticFeedback.lightImpact();
+
     final prefs = await SharedPreferences.getInstance();
     await prefs.setBool('has_agreed_terms', true);
 
@@ -29,6 +33,19 @@ class _WelcomePageState extends State<WelcomePage> {
           builder: (context) => const MainTabBarPage(),
         ),
       );
+    }
+
+    _requestTrackingPermissionInBackground();
+  }
+
+  Future<void> _requestTrackingPermissionInBackground() async {
+    try {
+      debugPrint('Requesting ATT permission in background...');
+      final isAuthorized = await ATTService.requestTrackingPermission();
+      debugPrint('ATT permission result: $isAuthorized');
+    } catch (e, stackTrace) {
+      debugPrint('Background ATT request failed: $e');
+      debugPrint('Stack trace: $stackTrace');
     }
   }
 

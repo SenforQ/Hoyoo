@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Alexandra",
+    "avatar": "assets/voice_1.png",
+    "background": "Alexandra discovered her passion for voice acting during her college theater days. What started as a hobby quickly became her life's calling. She spent countless hours practicing different accents, emotions, and character voices in her small home studio. Her dedication paid off when she landed her first professional role in an indie animation project. Since then, Alexandra has voiced over fifty characters across various genres, from fantasy adventures to sci-fi thrillers. She loves the challenge of bringing characters to life through her voice alone, finding joy in every new script and character she encounters. Her warm, expressive voice has made her a favorite among directors and audiences alike."
+  },
+  {
+    "id": 2,
+    "name": "Benjamin",
+    "avatar": "assets/voice_2.png",
+    "background": "Benjamin's journey into voice acting began when he was just a teenager, recording character impressions for online communities. His natural talent for mimicry and emotional expression caught the attention of a local radio producer, who offered him his first professional opportunity. Over the years, Benjamin has developed a versatile range, capable of voicing everything from heroic protagonists to complex villains. He's particularly passionate about video game voice acting, where he can fully immerse himself in interactive narratives. Benjamin believes that voice acting is an art form that requires both technical skill and deep emotional understanding. He continues to push his boundaries, always seeking new challenges and opportunities to grow as a performer."
+  },
+  {
+    "id": 3,
+    "name": "Catherine",
+    "avatar": "assets/voice_3.png",
+    "background": "Catherine fell in love with voice acting after watching animated films as a child. She was fascinated by how voices could convey so much emotion and personality. After graduating from drama school, she dedicated herself entirely to voice work, starting with audiobook narration and gradually moving into animation and commercial work. Catherine's distinctive voice, characterized by its clarity and emotional depth, has made her a sought-after talent in the industry. She particularly enjoys working on character-driven stories where she can explore complex personalities and relationships. Catherine is known for her meticulous preparation, spending hours researching each character's background and motivations before stepping into the recording booth."
+  },
+  {
+    "id": 4,
+    "name": "Daniel",
+    "avatar": "assets/voice_4.png",
+    "background": "Daniel's passion for voice acting emerged from his love of storytelling and performance. As a child, he would create elaborate character voices while playing with action figures, never imagining it would become his career. After studying theater and communication in university, Daniel began auditioning for voice roles, starting with small projects and gradually building his portfolio. His breakthrough came when he was cast as the lead in a popular animated series, showcasing his ability to bring youthful energy and emotional authenticity to his performances. Daniel is passionate about using his voice to create meaningful connections with audiences, believing that great voice acting can make characters feel real and relatable. He continues to explore new genres and challenges, always eager to learn and improve his craft."
+  }
+]
+

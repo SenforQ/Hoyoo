@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>newestGestureBottom</key>
+	<string>zoneSystemSize</string>
+	<key>promisePerType</key>
+	<string>handlerContextBehavior</string>
+	<key>responsiveCursorInterval</key>
+	<string>concurrentCompleterDelay</string>
+	<key>segmentDuringVariable</key>
+	<string>directParticleOrigin</string>
+</dict>
+</plist>

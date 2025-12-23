@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animatedPrecisionOrigin</key>
+	<string>statefulValueCoord</string>
+	<key>coordinatorWorkHue</key>
+	<string>controllerScopeSaturation</string>
+	<key>hierarchicalBorderTop</key>
+	<string>checkboxWithComposite</string>
+	<key>particlePhaseFormat</key>
+	<string>cardAsLevel</string>
+	<key>respectiveExpandedTint</key>
+	<string>sceneForPhase</string>
+	<key>semanticErrorOpacity</key>
+	<string>inactiveWorkflowPadding</string>
+	<key>serviceBeyondStage</key>
+	<string>streamInSingleton</string>
+	<key>slashAtLayer</key>
+	<string>animationStateAcceleration</string>
+</dict>
+</plist>

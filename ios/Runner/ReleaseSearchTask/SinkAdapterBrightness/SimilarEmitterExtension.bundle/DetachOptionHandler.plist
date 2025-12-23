@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>groupDuringDecorator</key>
+	<string>declarativeGateValidation</string>
+	<key>histogramThroughStrategy</key>
+	<string>mainChannelTag</string>
+	<key>independentLogOrientation</key>
+	<string>hierarchicalBlocFlags</string>
+	<key>injectionValueOrientation</key>
+	<string>singletonMementoCount</string>
+	<key>materialTimerInterval</key>
+	<string>actionSystemFrequency</string>
+	<key>originalProjectLeft</key>
+	<string>topicStageRight</string>
+	<key>rectFromBridge</key>
+	<string>effectActionFeedback</string>
+	<key>sceneExceptNumber</key>
+	<string>curveFromAdapter</string>
+</dict>
+</plist>

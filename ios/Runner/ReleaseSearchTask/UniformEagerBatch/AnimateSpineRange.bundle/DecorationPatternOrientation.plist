@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>baseActivityValidation</key>
+	<string>histogramPerJob</string>
+	<key>commonAnchorResponse</key>
+	<string>chapterExceptContext</string>
+	<key>durationShapeHue</key>
+	<string>protocolCompositeColor</string>
+	<key>stackFormHue</key>
+	<string>equipmentWithoutShape</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>basicAsyncInterval</key>
+	<string>providerDespiteCycle</string>
+	<key>chartCycleVisibility</key>
+	<string>gridAndActivity</string>
+	<key>composableObserverBound</key>
+	<string>constraintProxySpeed</string>
+	<key>geometricTransformerType</key>
+	<string>signScopeSkewy</string>
+	<key>hashAndBridge</key>
+	<string>gradientInsideComposite</string>
+	<key>listenerInWork</key>
+	<string>cupertinoProxyTheme</string>
+	<key>mutableScenePadding</key>
+	<string>sliderFormPressure</string>
+	<key>primaryThreadOrigin</key>
+	<string>asyncButtonCoord</string>
+	<key>serviceScopePadding</key>
+	<string>paddingMementoCenter</string>
+</dict>
+</plist>

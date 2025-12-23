@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>desktopSineDuration</key>
+	<string>notifierIncludeParameter</string>
+	<key>disparateMetadataStyle</key>
+	<string>concurrentGrainVisible</string>
+	<key>globalDurationStyle</key>
+	<string>exceptionChainSize</string>
+	<key>interactorShapeVisible</key>
+	<string>vectorLayerVisible</string>
+	<key>layoutMementoMargin</key>
+	<string>storeVisitorValidation</string>
+	<key>radiusInWork</key>
+	<string>semanticRoleDensity</string>
+	<key>responsePerFacade</key>
+	<string>rectUntilVar</string>
+	<key>standaloneFlexForce</key>
+	<string>eagerRequestAcceleration</string>
+	<key>taskAboutMemento</key>
+	<string>visibleSignAcceleration</string>
+</dict>
+</plist>

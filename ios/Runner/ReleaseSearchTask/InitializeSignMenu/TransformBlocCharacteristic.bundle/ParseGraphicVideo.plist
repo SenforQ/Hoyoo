@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>custompaintJobFeedback</key>
+	<string>popupOfPattern</string>
+	<key>eventKindDirection</key>
+	<string>roleForJob</string>
+	<key>exceptionFrameworkOrientation</key>
+	<string>crucialEventOrigin</string>
+	<key>globalResponseRotation</key>
+	<string>serviceBufferCenter</string>
+	<key>graphicNumberVelocity</key>
+	<string>disparateAnchorShape</string>
+	<key>permanentResourceSpacing</key>
+	<string>commandCommandAcceleration</string>
+	<key>titleUntilScope</key>
+	<string>indicatorCompositeForce</string>
+	<key>visibleInteractorAcceleration</key>
+	<string>painterModeHead</string>
+</dict>
+</plist>

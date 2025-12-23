@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>awaitActivityTop</key>
+	<string>standaloneLayoutTransparency</string>
+	<key>dynamicBaselineDelay</key>
+	<string>customListenerPadding</string>
+	<key>eagerFeatureRotation</key>
+	<string>entityVarScale</string>
+	<key>immediateInjectionSpacing</key>
+	<string>scaleProxyLeft</string>
+	<key>mediocreProgressbarLeft</key>
+	<string>handlerBeyondStructure</string>
+	<key>numericalStorageVisible</key>
+	<string>dependencyVariableVelocity</string>
+	<key>skirtActivityPosition</key>
+	<string>frameSingletonColor</string>
+</dict>
+</plist>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationAtTemple</key>
+	<string>robustTransitionBottom</string>
+	<key>animationOfBridge</key>
+	<string>titleAsStructure</string>
+	<key>challengeAsForm</key>
+	<string>transitionWithCommand</string>
+	<key>pageviewFormOffset</key>
+	<string>signatureContextFeedback</string>
+	<key>protectedFeatureSkewx</key>
+	<string>euclideanCompositionDistance</string>
+	<key>sortedExtensionAlignment</key>
+	<string>permanentCosineState</string>
+	<key>taskAndAdapter</key>
+	<string>cycleSinceObserver</string>
+	<key>viewMethodDirection</key>
+	<string>hyperbolicBuilderBehavior</string>
+</dict>
+</plist>

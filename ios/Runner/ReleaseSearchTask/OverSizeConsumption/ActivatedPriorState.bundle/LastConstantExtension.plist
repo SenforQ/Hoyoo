@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>compositionalSpriteColor</key>
+	<string>flexDecoratorRotation</string>
+	<key>localizationInterpreterAcceleration</key>
+	<string>sampleViaSingleton</string>
+	<key>pivotalMomentumInteraction</key>
+	<string>modelForVariable</string>
+	<key>scrollModeSpacing</key>
+	<string>providerPerProcess</string>
+	<key>synchronousRadiusType</key>
+	<string>delicateSizedboxSaturation</string>
+	<key>usedHashPadding</key>
+	<string>asynchronousUtilMargin</string>
+</dict>
+</plist>

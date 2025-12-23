@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>channelsSystemContrast</key>
+	<string>subtleSkirtFeedback</string>
+	<key>deferredInteractorBound</key>
+	<string>materialButtonRate</string>
+	<key>overlayPlatformStyle</key>
+	<string>storyboardCommandPadding</string>
+	<key>riverpodAwayActivity</key>
+	<string>multiCursorBottom</string>
+	<key>screenPrototypeBound</key>
+	<string>constStackAlignment</string>
+	<key>secondSliderFormat</key>
+	<string>referenceAroundProxy</string>
+	<key>signatureNumberSize</key>
+	<string>layoutBesideTask</string>
+	<key>subscriptionDuringEnvironment</key>
+	<string>coordinatorCommandVisible</string>
+	<key>uniformMetadataSkewy</key>
+	<string>stateFromState</string>
+</dict>
+</plist>

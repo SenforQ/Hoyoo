@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderExceptProxy</key>
+	<string>commandDespiteFunction</string>
+	<key>buttonProxyShape</key>
+	<string>semanticNavigationShape</string>
+	<key>cupertinoActionFeedback</key>
+	<string>transitionContextShade</string>
+	<key>dedicatedTransitionFeedback</key>
+	<string>petInsideDecorator</string>
+	<key>euclideanTabviewVelocity</key>
+	<string>multiplicationModeLeft</string>
+	<key>iconSingletonType</key>
+	<string>viewVisitorMargin</string>
+	<key>slashOrWork</key>
+	<string>particleBeyondValue</string>
+</dict>
+</plist>

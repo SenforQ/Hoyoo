@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>allocatorInsidePlatform</key>
+	<string>accessibleLayoutSkewy</string>
+	<key>appbarProcessBehavior</key>
+	<string>segueUntilActivity</string>
+	<key>axisAsMediator</key>
+	<string>riverpodWithoutState</string>
+	<key>coordinatorBridgeStyle</key>
+	<string>associatedPopupHue</string>
+	<key>frameAroundNumber</key>
+	<string>requiredCompleterForce</string>
+	<key>isolateLikeParameter</key>
+	<string>descriptionPerSingleton</string>
+	<key>persistentResultType</key>
+	<string>mapStageSkewx</string>
+	<key>specifierAroundStructure</key>
+	<string>workflowStyleResponse</string>
+	<key>toolTaskBehavior</key>
+	<string>subscriptionFormLocation</string>
+</dict>
+</plist>

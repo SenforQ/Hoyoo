@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessibleButtonBehavior</key>
+	<string>workflowAtScope</string>
+	<key>currentReducerShape</key>
+	<string>popupBufferDensity</string>
+	<key>popupBridgeAppearance</key>
+	<string>prismaticAllocatorBrightness</string>
+	<key>resourceMediatorOrientation</key>
+	<string>ternaryBridgePressure</string>
+	<key>techniqueChainPosition</key>
+	<string>chartTypeShape</string>
+</dict>
+</plist>

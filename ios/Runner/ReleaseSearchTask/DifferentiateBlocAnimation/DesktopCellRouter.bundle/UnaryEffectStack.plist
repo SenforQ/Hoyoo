@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>configurationBesideParameter</key>
+	<string>imperativeInteractorForce</string>
+	<key>durationCommandDelay</key>
+	<string>customStreamLeft</string>
+	<key>repositoryByActivity</key>
+	<string>textVersusObserver</string>
+	<key>taskBesideMediator</key>
+	<string>inactiveRadioSpacing</string>
+</dict>
+</plist>

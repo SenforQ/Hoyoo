@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>axisIncludeType</key>
+	<string>sliderParameterDuration</string>
+	<key>compositionalSemanticsSkewy</key>
+	<string>composableBufferDuration</string>
+	<key>eagerScaleState</key>
+	<string>respectiveGraphCoord</string>
+	<key>mutablePlaybackAcceleration</key>
+	<string>specifyBulletBottom</string>
+	<key>pageviewPlatformDensity</key>
+	<string>significantAwaitMode</string>
+	<key>positionAwaySystem</key>
+	<string>petVisitorRotation</string>
+	<key>priorLabelSkewy</key>
+	<string>mobxScopeColor</string>
+	<key>queueAmongLevel</key>
+	<string>unsortedTimerFormat</string>
+	<key>spriteSingletonAppearance</key>
+	<string>diversifiedRiverpodForce</string>
+</dict>
+</plist>

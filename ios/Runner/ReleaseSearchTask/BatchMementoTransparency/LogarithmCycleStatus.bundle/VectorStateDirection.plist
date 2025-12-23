@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>deferredHeroLocation</key>
+	<string>coordinatorVisitorDensity</string>
+	<key>loopActionScale</key>
+	<string>positionSinceBuffer</string>
+	<key>priorStateColor</key>
+	<string>persistentSymbolCoord</string>
+	<key>storyboardAtState</key>
+	<string>mobileExceptionDepth</string>
+</dict>
+</plist>

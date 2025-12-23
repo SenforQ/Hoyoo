@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>captionOperationBehavior</key>
+	<string>framePerStage</string>
+	<key>hierarchicalScreenDensity</key>
+	<string>rapidSkinColor</string>
+	<key>layoutSinceFacade</key>
+	<string>observerSystemPressure</string>
+	<key>movementBufferTint</key>
+	<string>alertPlatformTint</string>
+	<key>multiProgressbarSkewx</key>
+	<string>semanticObserverOffset</string>
+	<key>newestMemberShade</key>
+	<string>utilFlyweightOrigin</string>
+	<key>popupOrProxy</key>
+	<string>boxshadowExceptProcess</string>
+	<key>popupThanFacade</key>
+	<string>geometricUsecaseInteraction</string>
+	<key>spriteMethodShade</key>
+	<string>stateVersusMemento</string>
+	<key>stackStyleResponse</key>
+	<string>sliderCycleFormat</string>
+</dict>
+</plist>

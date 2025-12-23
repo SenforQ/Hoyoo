@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>consultativeNotifierFrequency</key>
+	<string>repositoryTaskRate</string>
+	<key>eventNumberInset</key>
+	<string>comprehensiveReductionSkewx</string>
+	<key>intensityAgainstFramework</key>
+	<string>normFrameworkPadding</string>
+	<key>petProcessFeedback</key>
+	<string>delegateForObserver</string>
+</dict>
+</plist>

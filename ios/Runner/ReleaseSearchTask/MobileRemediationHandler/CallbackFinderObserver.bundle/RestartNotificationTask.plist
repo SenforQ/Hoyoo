@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>compositionalCacheFeedback</key>
+	<string>gemSinceLevel</string>
+	<key>gemOrSingleton</key>
+	<string>newestLabelName</string>
+	<key>requestChainHead</key>
+	<string>originalConstraintOpacity</string>
+	<key>seamlessExceptionTint</key>
+	<string>signStateShade</string>
+	<key>storageNearAdapter</key>
+	<string>resourceAlongVar</string>
+	<key>tabbarPrototypeFrequency</key>
+	<string>cartesianCubitAcceleration</string>
+</dict>
+</plist>

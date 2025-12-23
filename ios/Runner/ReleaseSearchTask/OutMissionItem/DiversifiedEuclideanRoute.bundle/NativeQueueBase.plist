@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>consumerAtStyle</key>
+	<string>hardErrorCenter</string>
+	<key>crudeCallbackPadding</key>
+	<string>pointPatternResponse</string>
+	<key>dropdownbuttonStyleLeft</key>
+	<string>custompaintFormLeft</string>
+	<key>gridviewAndVar</key>
+	<string>directPrecisionSkewy</string>
+	<key>iterativeStorageBound</key>
+	<string>asyncOfShape</string>
+	<key>scaleLikeDecorator</key>
+	<string>batchPatternSkewy</string>
+	<key>semanticsAlongActivity</key>
+	<string>animationVariablePosition</string>
+	<key>switchFromMethod</key>
+	<string>appbarBesideBuffer</string>
+	<key>vectorByPlatform</key>
+	<string>documentInMethod</string>
+</dict>
+</plist>

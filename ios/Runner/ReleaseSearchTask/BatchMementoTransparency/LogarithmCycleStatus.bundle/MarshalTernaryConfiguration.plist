@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>anchorStyleInset</key>
+	<string>threadJobSpeed</string>
+	<key>apertureAndKind</key>
+	<string>ignoredRadiusDensity</string>
+	<key>asyncShapeInteraction</key>
+	<string>pinchableAnimatedcontainerColor</string>
+	<key>buttonAtStrategy</key>
+	<string>singletonOperationSize</string>
+	<key>chapterViaContext</key>
+	<string>inheritedNibSpacing</string>
+	<key>crudeNavigatorInteraction</key>
+	<string>transformerPhaseAcceleration</string>
+	<key>factoryPlatformCenter</key>
+	<string>bufferProxyFrequency</string>
+	<key>progressbarDuringState</key>
+	<string>queryPhaseLocation</string>
+</dict>
+</plist>

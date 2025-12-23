@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>dependencyVersusSystem</key>
+	<string>spriteBridgeDuration</string>
+	<key>dropdownbuttonKindVisibility</key>
+	<string>pinchableInstructionVisibility</string>
+	<key>invisibleZoneMomentum</key>
+	<string>numericalLoopSaturation</string>
+	<key>otherProjectionTail</key>
+	<string>consumerDecoratorDuration</string>
+	<key>segmentMethodHue</key>
+	<string>inheritedScaffoldRotation</string>
+</dict>
+</plist>

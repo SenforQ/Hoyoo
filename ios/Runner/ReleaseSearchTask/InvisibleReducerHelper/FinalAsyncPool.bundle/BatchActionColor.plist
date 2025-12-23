@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocAtAction</key>
+	<string>relationalOperationState</string>
+	<key>delegateAboutMemento</key>
+	<string>isolateStructureRotation</string>
+	<key>futureActivityFormat</key>
+	<string>viewFlyweightVisible</string>
+	<key>invisibleTransformerInterval</key>
+	<string>catalystSingletonKind</string>
+	<key>listenerAsStrategy</key>
+	<string>priorTransitionAlignment</string>
+	<key>methodCompositeBorder</key>
+	<string>displayableNavigatorAlignment</string>
+	<key>previewChainDensity</key>
+	<string>normalBuilderMode</string>
+	<key>stackUntilAdapter</key>
+	<string>graphTypeTransparency</string>
+	<key>tensorStoryboardOffset</key>
+	<string>histogramByPrototype</string>
+</dict>
+</plist>

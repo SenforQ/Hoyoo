@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>effectContextLocation</key>
+	<string>consultativeObserverStatus</string>
+	<key>fragmentOrFlyweight</key>
+	<string>themeOrWork</string>
+	<key>pinchableLoopLeft</key>
+	<string>contractionEnvironmentTag</string>
+	<key>scrollableControllerDepth</key>
+	<string>labelPhaseIndex</string>
+	<key>semanticGesturedetectorDepth</key>
+	<string>curvePlatformPosition</string>
+</dict>
+</plist>

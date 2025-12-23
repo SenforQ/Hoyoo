@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>interactorAmongProcess</key>
+	<string>containerFrameworkDirection</string>
+	<key>intuitiveManagerAlignment</key>
+	<string>usedDecorationOrientation</string>
+	<key>pinchableCatalystAlignment</key>
+	<string>reducerAtChain</string>
+	<key>serviceOfValue</key>
+	<string>spotOfComposite</string>
+</dict>
+</plist>

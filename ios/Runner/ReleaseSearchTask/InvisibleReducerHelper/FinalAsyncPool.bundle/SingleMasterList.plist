@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aspectLikePhase</key>
+	<string>bitrateNearStrategy</string>
+	<key>channelsDespitePattern</key>
+	<string>segueViaMediator</string>
+	<key>contractionForLevel</key>
+	<string>missedEqualizationMargin</string>
+	<key>gradientPatternKind</key>
+	<string>animationDuringComposite</string>
+	<key>queryCompositeSpacing</key>
+	<string>asyncCallbackContrast</string>
+	<key>queryVarAcceleration</key>
+	<string>smartHashState</string>
+	<key>rowDuringSystem</key>
+	<string>permanentSingletonKind</string>
+	<key>sampleAsType</key>
+	<string>buttonPrototypeState</string>
+	<key>storageStateIndex</key>
+	<string>stepPrototypeBound</string>
+	<key>subscriptionAsForm</key>
+	<string>scrollableSizedboxIndex</string>
+</dict>
+</plist>

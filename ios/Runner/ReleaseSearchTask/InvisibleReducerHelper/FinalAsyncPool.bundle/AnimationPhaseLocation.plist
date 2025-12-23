@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activatedMasterRotation</key>
+	<string>durationExceptSingleton</string>
+	<key>firstControllerForce</key>
+	<string>imperativeAssetEdge</string>
+	<key>geometricTextOffset</key>
+	<string>sinkContainLayer</string>
+	<key>serviceContextType</key>
+	<string>interpolationFrameworkOpacity</string>
+	<key>sharedCanvasInteraction</key>
+	<string>rectAroundMemento</string>
+</dict>
+</plist>

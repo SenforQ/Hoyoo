@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>diffableStreamDepth</key>
+	<string>grainOutsideTier</string>
+	<key>draggableMetadataTheme</key>
+	<string>consultativeActivityType</string>
+	<key>handlerModeDensity</key>
+	<string>unaryInSingleton</string>
+	<key>presenterOrFacade</key>
+	<string>viewAboutStage</string>
+	<key>usecaseModeBottom</key>
+	<string>reducerPerFacade</string>
+</dict>
+</plist>

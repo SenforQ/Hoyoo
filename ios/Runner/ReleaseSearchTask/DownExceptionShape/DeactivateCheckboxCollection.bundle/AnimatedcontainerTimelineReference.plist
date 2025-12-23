@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controllerForPattern</key>
+	<string>modulusOutsidePhase</string>
+	<key>gridviewInVar</key>
+	<string>coordinatorLayerDuration</string>
+	<key>movementUntilActivity</key>
+	<string>concurrentSignFormat</string>
+	<key>navigationFacadeBrightness</key>
+	<string>bulletBesideSingleton</string>
+	<key>progressbarLevelState</key>
+	<string>vectorVariablePosition</string>
+	<key>progressbarParamTail</key>
+	<string>sineTaskDirection</string>
+	<key>segueThanFacade</key>
+	<string>screenOrActivity</string>
+	<key>transitionStateInteraction</key>
+	<string>fusedObserverLeft</string>
+</dict>
+</plist>

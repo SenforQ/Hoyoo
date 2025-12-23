@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activityBufferTheme</key>
+	<string>mobxAlongStage</string>
+	<key>boxshadowVarSpacing</key>
+	<string>painterAsFunction</string>
+	<key>constraintPatternValidation</key>
+	<string>apertureThroughValue</string>
+	<key>constraintThroughDecorator</key>
+	<string>graphParameterFormat</string>
+	<key>explicitPointTail</key>
+	<string>autoHeapEdge</string>
+	<key>playbackPerType</key>
+	<string>rowParamMode</string>
+	<key>protectedCanvasHue</key>
+	<string>challengeStateColor</string>
+	<key>statefulCharacterScale</key>
+	<string>indicatorChainSpacing</string>
+	<key>threadCompositeTail</key>
+	<string>subtleTweenShape</string>
+</dict>
+</plist>

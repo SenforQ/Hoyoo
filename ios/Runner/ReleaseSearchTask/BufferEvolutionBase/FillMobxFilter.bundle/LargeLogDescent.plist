@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>columnSystemOrigin</key>
+	<string>euclideanCustompaintSize</string>
+	<key>delegateNearMode</key>
+	<string>constraintWithoutPhase</string>
+	<key>ephemeralStreamFlags</key>
+	<string>graphAgainstSingleton</string>
+	<key>gridviewVersusProxy</key>
+	<string>intermediateSignatureTheme</string>
+	<key>immutableCycleStatus</key>
+	<string>arithmeticMissionColor</string>
+	<key>interfaceProcessDirection</key>
+	<string>usageJobRight</string>
+	<key>permissiveSemanticsDelay</key>
+	<string>subtleAnimationContrast</string>
+	<key>semanticPositionedOffset</key>
+	<string>easyCubitContrast</string>
+	<key>synchronousTopicAlignment</key>
+	<string>widgetMediatorOffset</string>
+	<key>variantVarOffset</key>
+	<string>alignmentSystemPadding</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>commandForStrategy</key>
+	<string>painterAlongScope</string>
+	<key>cursorWorkOrientation</key>
+	<string>mobxDespiteMediator</string>
+	<key>equipmentStructureBehavior</key>
+	<string>reducerPhaseLeft</string>
+	<key>graphProcessRight</key>
+	<string>fixedFutureHue</string>
+	<key>swiftAlongMemento</key>
+	<string>arithmeticActionTop</string>
+</dict>
+</plist>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>axisCommandIndex</key>
+	<string>associatedContainerCount</string>
+	<key>featureNearLayer</key>
+	<string>bitrateFromSingleton</string>
+	<key>labelScopeShape</key>
+	<string>rapidControllerDelay</string>
+	<key>nativeChannelShape</key>
+	<string>methodAsScope</string>
+</dict>
+</plist>

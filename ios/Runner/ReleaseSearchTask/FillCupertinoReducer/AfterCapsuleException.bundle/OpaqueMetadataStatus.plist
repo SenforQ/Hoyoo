@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controllerFrameworkAppearance</key>
+	<string>ignoredMasterTint</string>
+	<key>declarativeDescriptorType</key>
+	<string>statelessButtonDensity</string>
+	<key>declarativeMaterialVisible</key>
+	<string>cursorModeTheme</string>
+	<key>graphicThroughStyle</key>
+	<string>boxWorkDuration</string>
+	<key>permanentRepositoryValidation</key>
+	<string>curveAgainstSystem</string>
+	<key>protectedColumnMargin</key>
+	<string>widgetVarResponse</string>
+</dict>
+</plist>

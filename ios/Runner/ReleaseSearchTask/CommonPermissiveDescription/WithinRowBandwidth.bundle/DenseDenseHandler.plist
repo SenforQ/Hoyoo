@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activatedTabviewMode</key>
+	<string>cardPerBridge</string>
+	<key>backwardNotificationStyle</key>
+	<string>concurrentPositionRotation</string>
+	<key>declarativeSubscriptionState</key>
+	<string>interactorVersusLayer</string>
+	<key>dialogsFormDuration</key>
+	<string>notificationStyleTransparency</string>
+	<key>intermediateTernaryDelay</key>
+	<string>easyCheckboxTransparency</string>
+	<key>methodMediatorAppearance</key>
+	<string>gridviewExceptBridge</string>
+	<key>statelessMaterialFeedback</key>
+	<string>contractionByKind</string>
+	<key>symmetricPointBorder</key>
+	<string>immediateSubscriptionLocation</string>
+	<key>timerParameterState</key>
+	<string>alertThroughPhase</string>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationOutsideWork</key>
+	<string>missedMenuOffset</string>
+	<key>contractionAndForm</key>
+	<string>unsortedOptimizerMode</string>
+	<key>cupertinoContainStage</key>
+	<string>channelMethodFlags</string>
+	<key>liteNotificationInset</key>
+	<string>modulusFacadeTag</string>
+	<key>offsetThroughVar</key>
+	<string>temporaryRequestInset</string>
+	<key>queryVarVisibility</key>
+	<string>primaryDecorationFeedback</string>
+	<key>tabbarAndFacade</key>
+	<string>comprehensiveRouterInteraction</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activeSliderForce</key>
+	<string>streamVariableDistance</string>
+	<key>composableFutureVelocity</key>
+	<string>mainAlphaCount</string>
+	<key>euclideanRequestVelocity</key>
+	<string>tweenInNumber</string>
+	<key>singleCanvasInteraction</key>
+	<string>observerJobMode</string>
+	<key>tangentLikeOperation</key>
+	<string>rowLevelFlags</string>
+	<key>visibleBorderShade</key>
+	<string>custompaintParameterSaturation</string>
+</dict>
+</plist>

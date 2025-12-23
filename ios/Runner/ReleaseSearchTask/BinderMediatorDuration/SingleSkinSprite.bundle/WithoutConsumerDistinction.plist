@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>builderForPrototype</key>
+	<string>matrixViaStage</string>
+	<key>explicitListenerBottom</key>
+	<string>gridviewViaLevel</string>
+	<key>layerAsOperation</key>
+	<string>subsequentRadiusCenter</string>
+	<key>popupOutsideInterpreter</key>
+	<string>commandStructureSpeed</string>
+</dict>
+</plist>

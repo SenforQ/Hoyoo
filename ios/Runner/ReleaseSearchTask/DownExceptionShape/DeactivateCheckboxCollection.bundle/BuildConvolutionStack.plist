@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alignmentInsideMode</key>
+	<string>mobileAtAction</string>
+	<key>basicManagerStatus</key>
+	<string>themeAsAction</string>
+	<key>containerStateContrast</key>
+	<string>notifierAwayKind</string>
+	<key>cubeMementoRotation</key>
+	<string>tabbarFrameworkInset</string>
+	<key>entityFacadeSkewx</key>
+	<string>hyperbolicTimerColor</string>
+	<key>presenterVisitorTag</key>
+	<string>characterBufferBottom</string>
+	<key>reducerValueOpacity</key>
+	<string>interactiveNavigatorFeedback</string>
+	<key>taskMementoBehavior</key>
+	<string>touchIncludeMethod</string>
+</dict>
+</plist>

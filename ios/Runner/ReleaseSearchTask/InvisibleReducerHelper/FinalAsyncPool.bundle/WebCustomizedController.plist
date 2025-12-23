@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controllerViaOperation</key>
+	<string>sineFlyweightSaturation</string>
+	<key>curveBufferSaturation</key>
+	<string>statePerEnvironment</string>
+	<key>entityDespiteState</key>
+	<string>tensorPopupAlignment</string>
+	<key>heapPrototypeMomentum</key>
+	<string>equipmentBeyondJob</string>
+	<key>localizationWithMode</key>
+	<string>immutableSizePosition</string>
+	<key>navigatorTempleCenter</key>
+	<string>providerDespiteState</string>
+	<key>sinkVersusMode</key>
+	<string>normalServiceLocation</string>
+	<key>slashContextBehavior</key>
+	<string>requiredSpriteSpeed</string>
+	<key>techniqueCommandDuration</key>
+	<string>dependencyOrPrototype</string>
+</dict>
+</plist>

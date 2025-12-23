@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>desktopGridShape</key>
+	<string>hardOffsetTint</string>
+	<key>iconStrategyTint</key>
+	<string>greatTextVisible</string>
+	<key>iterativeDrawerFlags</key>
+	<string>reusableTextAcceleration</string>
+	<key>navigationCycleCoord</key>
+	<string>inactiveTransitionMomentum</string>
+	<key>nibAtVisitor</key>
+	<string>constraintShapeRate</string>
+	<key>normWithStructure</key>
+	<string>animatedcontainerVisitorKind</string>
+	<key>primaryKernelStyle</key>
+	<string>protectedLayoutDirection</string>
+	<key>resolverProcessOpacity</key>
+	<string>previewEnvironmentType</string>
+</dict>
+</plist>

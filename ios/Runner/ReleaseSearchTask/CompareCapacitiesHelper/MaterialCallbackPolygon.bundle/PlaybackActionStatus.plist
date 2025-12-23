@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animatedSceneTension</key>
+	<string>sinkOutsideFacade</string>
+	<key>controllerDuringTask</key>
+	<string>vectorTaskDensity</string>
+	<key>hyperbolicInterpolationBottom</key>
+	<string>skirtMethodType</string>
+	<key>indicatorBySingleton</key>
+	<string>adaptiveObserverPosition</string>
+	<key>labelAwayMethod</key>
+	<string>commonCacheOrientation</string>
+</dict>
+</plist>

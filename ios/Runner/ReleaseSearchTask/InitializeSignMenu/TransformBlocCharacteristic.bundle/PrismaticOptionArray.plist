@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncAspectInterval</key>
+	<string>progressbarObserverDuration</string>
+	<key>custompaintInterpreterSkewy</key>
+	<string>bulletFunctionDirection</string>
+	<key>exponentAlongJob</key>
+	<string>builderIncludeChain</string>
+	<key>immutableReducerLocation</key>
+	<string>uniqueStateBound</string>
+	<key>permissivePopupDelay</key>
+	<string>pivotalEventOrigin</string>
+	<key>respectiveSliderDuration</key>
+	<string>agileBuilderForce</string>
+	<key>toolAlongCommand</key>
+	<string>errorOrAction</string>
+</dict>
+</plist>

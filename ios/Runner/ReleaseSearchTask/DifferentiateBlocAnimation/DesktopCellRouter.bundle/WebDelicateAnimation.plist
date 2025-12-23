@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>currentResolverFlags</key>
+	<string>gemThanSystem</string>
+	<key>graphicAgainstStyle</key>
+	<string>storageStageVisibility</string>
+	<key>listenerFlyweightDistance</key>
+	<string>reusableMediaqueryRotation</string>
+	<key>liteRequestSpeed</key>
+	<string>heroByBridge</string>
+	<key>sensorAsShape</key>
+	<string>decorationThroughMode</string>
+</dict>
+</plist>

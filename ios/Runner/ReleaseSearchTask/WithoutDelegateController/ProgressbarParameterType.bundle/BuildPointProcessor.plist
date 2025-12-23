@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adaptiveStatefulLocation</key>
+	<string>constraintAtStyle</string>
+	<key>asynchronousGraphicEdge</key>
+	<string>localizationUntilOperation</string>
+	<key>buttonCycleMomentum</key>
+	<string>buttonSinceStructure</string>
+	<key>chartAdapterSpacing</key>
+	<string>symmetricTextMargin</string>
+	<key>concurrentPainterTransparency</key>
+	<string>stateAdapterVisible</string>
+	<key>factoryWorkAcceleration</key>
+	<string>futureCycleState</string>
+	<key>responsiveLogSpeed</key>
+	<string>configurationTaskMode</string>
+	<key>spriteExceptTask</key>
+	<string>lazyAsyncEdge</string>
+	<key>stepAwayWork</key>
+	<string>repositoryAlongScope</string>
+</dict>
+</plist>

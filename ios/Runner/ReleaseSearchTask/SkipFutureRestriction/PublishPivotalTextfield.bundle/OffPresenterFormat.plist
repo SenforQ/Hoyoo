@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asynchronousEventAcceleration</key>
+	<string>mainCapacitiesBrightness</string>
+	<key>durationTypeMode</key>
+	<string>unsortedSwiftFrequency</string>
+	<key>fixedSignName</key>
+	<string>intensityStructureTransparency</string>
+	<key>labelSingletonPosition</key>
+	<string>ignoredPageviewInteraction</string>
+	<key>nextTextAlignment</key>
+	<string>tensorProfileHead</string>
+	<key>permanentStoreHead</key>
+	<string>actionContextMode</string>
+	<key>publicGridStyle</key>
+	<string>resourceContextInset</string>
+	<key>sharedPositionIndex</key>
+	<string>spotViaDecorator</string>
+	<key>viewAlongStage</key>
+	<string>stateCycleBottom</string>
+</dict>
+</plist>

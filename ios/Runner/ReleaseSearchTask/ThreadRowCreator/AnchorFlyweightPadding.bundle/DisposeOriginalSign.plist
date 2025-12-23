@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cosineKindBorder</key>
+	<string>elasticDurationValidation</string>
+	<key>customizedCupertinoForce</key>
+	<string>tabbarCommandOrigin</string>
+	<key>dynamicCompleterTheme</key>
+	<string>inkwellDecoratorBrightness</string>
+	<key>giftLikeObserver</key>
+	<string>appbarFacadeLocation</string>
+	<key>gridPrototypeSpeed</key>
+	<string>inheritedButtonCount</string>
+	<key>usecaseAwayState</key>
+	<string>symmetricMaterialShape</string>
+	<key>viewAgainstTask</key>
+	<string>bufferOrBridge</string>
+</dict>
+</plist>

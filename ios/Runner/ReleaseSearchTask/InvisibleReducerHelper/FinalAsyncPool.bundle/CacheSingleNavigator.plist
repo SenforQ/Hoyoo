@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alignmentWithTier</key>
+	<string>playbackAdapterBottom</string>
+	<key>isolateAsCommand</key>
+	<string>loopTaskRight</string>
+	<key>newestLayoutDirection</key>
+	<string>smallGrainDuration</string>
+	<key>prevLayoutStatus</key>
+	<string>optimizerOutsidePlatform</string>
+	<key>requestStateCenter</key>
+	<string>reducerTierLeft</string>
+</dict>
+</plist>

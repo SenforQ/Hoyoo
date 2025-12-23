@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controllerThroughMode</key>
+	<string>semanticChecklistLeft</string>
+	<key>priorFeaturePadding</key>
+	<string>rowAndContext</string>
+	<key>publicMediaRight</key>
+	<string>behaviorFromParam</string>
+	<key>routeAwayCommand</key>
+	<string>persistentBuilderDelay</string>
+	<key>sharedLocalizationDelay</key>
+	<string>hardAlignmentCoord</string>
+	<key>similarLogName</key>
+	<string>histogramValueBorder</string>
+	<key>tweenProcessTail</key>
+	<string>graphForState</string>
+</dict>
+</plist>

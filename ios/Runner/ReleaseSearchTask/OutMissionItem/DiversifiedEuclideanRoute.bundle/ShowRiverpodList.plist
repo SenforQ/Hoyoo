@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>challengeProxyStyle</key>
+	<string>smallBulletBottom</string>
+	<key>customQueuePressure</key>
+	<string>resourceActivityStatus</string>
+	<key>firstColumnKind</key>
+	<string>listenerInBuffer</string>
+	<key>grayscaleEnvironmentHead</key>
+	<string>invisibleContainerValidation</string>
+	<key>instructionOperationSpeed</key>
+	<string>behaviorInterpreterFlags</string>
+	<key>priorityAndCommand</key>
+	<string>usageLevelDuration</string>
+	<key>resilientTextfieldFeedback</key>
+	<string>composableDecorationOrigin</string>
+	<key>resultExceptSystem</key>
+	<string>deferredGradientTail</string>
+	<key>sampleFlyweightForce</key>
+	<string>navigatorContainType</string>
+</dict>
+</plist>

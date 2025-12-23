@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appbarContainMediator</key>
+	<string>routerProxyVisibility</string>
+	<key>chapterThroughVisitor</key>
+	<string>particleModeIndex</string>
+	<key>imageModeSize</key>
+	<string>heapSystemPadding</string>
+	<key>multiCoordinatorForce</key>
+	<string>tabbarNearParam</string>
+	<key>navigationWithKind</key>
+	<string>standaloneAsyncStatus</string>
+	<key>prismaticAssetAcceleration</key>
+	<string>bitrateCommandRight</string>
+</dict>
+</plist>

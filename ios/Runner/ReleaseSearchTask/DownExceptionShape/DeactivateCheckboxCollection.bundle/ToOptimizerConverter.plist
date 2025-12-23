@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>brushViaFunction</key>
+	<string>dedicatedBuilderTint</string>
+	<key>cellByVisitor</key>
+	<string>positionedOutsideDecorator</string>
+	<key>constGrainVisible</key>
+	<string>cubitAmongBridge</string>
+	<key>explicitActivitySkewy</key>
+	<string>statefulPreviewTension</string>
+	<key>finalPointBrightness</key>
+	<string>convolutionTaskLocation</string>
+	<key>isolateDuringMode</key>
+	<string>queueParameterVisible</string>
+	<key>mobxForStyle</key>
+	<string>presenterPlatformDistance</string>
+	<key>queueStyleTint</key>
+	<string>interfaceAroundObserver</string>
+</dict>
+</plist>

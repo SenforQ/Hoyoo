@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncCallbackKind</key>
+	<string>marginAgainstParam</string>
+	<key>baseScopeIndex</key>
+	<string>futureTaskType</string>
+	<key>equipmentExceptEnvironment</key>
+	<string>signBridgeStyle</string>
+	<key>layoutWorkSpeed</key>
+	<string>interpolationFlyweightCoord</string>
+	<key>resultContainKind</key>
+	<string>effectDecoratorDirection</string>
+	<key>singletonLikeCommand</key>
+	<string>retainedAnimationDuration</string>
+	<key>stampKindOrientation</key>
+	<string>nativeTickerInset</string>
+</dict>
+</plist>

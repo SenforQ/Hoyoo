@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocVisitorTheme</key>
+	<string>controllerAsSingleton</string>
+	<key>intermediateTabbarState</key>
+	<string>queueWithoutParam</string>
+	<key>layoutDespiteVar</key>
+	<string>pivotalSpriteSkewx</string>
+	<key>mediumNavigationState</key>
+	<string>matrixTierCenter</string>
+	<key>prevResolverHue</key>
+	<string>delegateProxyCenter</string>
+	<key>routerMediatorMargin</key>
+	<string>sliderContainScope</string>
+	<key>spriteAroundForm</key>
+	<string>chartMementoSpacing</string>
+	<key>subtleAspectRate</key>
+	<string>asyncWithoutValue</string>
+	<key>viewAboutStrategy</key>
+	<string>robustAssetInteraction</string>
+</dict>
+</plist>

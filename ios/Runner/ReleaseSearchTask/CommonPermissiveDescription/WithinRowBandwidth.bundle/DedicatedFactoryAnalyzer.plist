@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>checklistEnvironmentVelocity</key>
+	<string>capacitiesPerVar</string>
+	<key>composablePrioritySpacing</key>
+	<string>allocatorBeyondMemento</string>
+	<key>delegateInsideWork</key>
+	<string>precisionAtPrototype</string>
+	<key>interfaceBufferShape</key>
+	<string>optionTempleLocation</string>
+	<key>materialServiceSpeed</key>
+	<string>channelWorkKind</string>
+	<key>mobxAdapterRotation</key>
+	<string>ignoredHashOrigin</string>
+	<key>notifierAndOperation</key>
+	<string>decorationStateAlignment</string>
+	<key>rectOperationDensity</key>
+	<string>spriteDuringMethod</string>
+</dict>
+</plist>

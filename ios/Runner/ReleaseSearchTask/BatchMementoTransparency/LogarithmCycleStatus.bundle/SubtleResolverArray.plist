@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accordionAspectContrast</key>
+	<string>containerDecoratorIndex</string>
+	<key>dropdownbuttonObserverDirection</key>
+	<string>cardWithFramework</string>
+	<key>singletonAboutMemento</key>
+	<string>primaryButtonFeedback</string>
+	<key>sizeOutsideStage</key>
+	<string>cursorStructurePosition</string>
+	<key>widgetAwayAction</key>
+	<string>channelNearProxy</string>
+</dict>
+</plist>

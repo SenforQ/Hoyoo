@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>invisibleIconDirection</key>
+	<string>liteSliderTint</string>
+	<key>richtextBeyondType</key>
+	<string>resizableAwaitSize</string>
+	<key>switchWithDecorator</key>
+	<string>captionProxyDuration</string>
+	<key>tappableCursorDepth</key>
+	<string>requiredTweenRate</string>
+	<key>taskOfVar</key>
+	<string>permanentFrameDistance</string>
+	<key>unsortedTweenVelocity</key>
+	<string>mutableDecorationFrequency</string>
+</dict>
+</plist>

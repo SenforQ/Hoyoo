@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>constraintSystemRotation</key>
+	<string>touchDespiteCommand</string>
+	<key>invisibleBufferInterval</key>
+	<string>robustGrayscaleAcceleration</string>
+	<key>subsequentLabelStyle</key>
+	<string>storyboardInMethod</string>
+</dict>
+</plist>

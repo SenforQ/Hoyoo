@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>completerProxyRotation</key>
+	<string>rapidCompositionVisibility</string>
+	<key>disparateScalePadding</key>
+	<string>normalBrushSkewy</string>
+	<key>materialFromPlatform</key>
+	<string>serviceProxyName</string>
+	<key>radiusBeyondProcess</key>
+	<string>sceneOfComposite</string>
+	<key>sequentialSliderCenter</key>
+	<string>normalChecklistMargin</string>
+</dict>
+</plist>

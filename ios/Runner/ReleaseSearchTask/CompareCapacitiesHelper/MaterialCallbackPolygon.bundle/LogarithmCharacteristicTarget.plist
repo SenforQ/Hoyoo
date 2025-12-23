@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderDespiteDecorator</key>
+	<string>interfaceDecoratorRate</string>
+	<key>columnFrameworkSpacing</key>
+	<string>sizedboxTypeIndex</string>
+	<key>configurationInterpreterDirection</key>
+	<string>delegateBufferSize</string>
+	<key>controllerBufferTail</key>
+	<string>diffableResponseBehavior</string>
+	<key>futureIncludeBridge</key>
+	<string>factorySingletonSkewy</string>
+	<key>imperativeWidgetValidation</key>
+	<string>autoPositionFlags</string>
+	<key>intensityAndFacade</key>
+	<string>gesturedetectorTempleDistance</string>
+	<key>overlayAgainstStrategy</key>
+	<string>intermediateMenuTop</string>
+</dict>
+</plist>

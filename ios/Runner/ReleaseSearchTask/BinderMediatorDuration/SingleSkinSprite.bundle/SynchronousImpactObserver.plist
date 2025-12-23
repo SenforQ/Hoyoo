@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>configurationPerValue</key>
+	<string>euclideanListviewShade</string>
+	<key>deferredTextDelay</key>
+	<string>graphicProxyShade</string>
+	<key>drawerChainInteraction</key>
+	<string>alignmentViaPhase</string>
+	<key>layerFromFlyweight</key>
+	<string>transformerAmongMediator</string>
+	<key>mutableSubscriptionFlags</key>
+	<string>statelessLayerBrightness</string>
+	<key>spineTempleAppearance</key>
+	<string>associatedAnimatedcontainerEdge</string>
+	<key>textureContainLayer</key>
+	<string>cartesianSingletonColor</string>
+</dict>
+</plist>

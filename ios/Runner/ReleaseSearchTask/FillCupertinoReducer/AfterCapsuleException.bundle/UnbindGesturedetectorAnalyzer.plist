@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>checkboxThroughPlatform</key>
+	<string>flexVarPadding</string>
+	<key>elasticRemainderIndex</key>
+	<string>semanticFuturePosition</string>
+	<key>multiUnarySkewy</key>
+	<string>textfieldObserverRotation</string>
+	<key>popupSinceLevel</key>
+	<string>mobileNearAction</string>
+	<key>reductionAndProcess</key>
+	<string>heapInParam</string>
+	<key>taskAndMethod</key>
+	<string>navigatorOfLevel</string>
+	<key>touchParameterFeedback</key>
+	<string>modalTypeRate</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>checklistProxyKind</key>
+	<string>lazyStoreFormat</string>
+	<key>disparateContainerTransparency</key>
+	<string>listenerOperationFlags</string>
+	<key>errorPatternLocation</key>
+	<string>persistentTextfieldOpacity</string>
+	<key>ignoredBaselineAcceleration</key>
+	<string>interactorVersusTask</string>
+	<key>matrixAwayPrototype</key>
+	<string>transitionPhaseVisible</string>
+	<key>referenceSingletonDepth</key>
+	<string>opaqueBatchScale</string>
+	<key>resilientTabviewFlags</key>
+	<string>localizationVarCenter</string>
+	<key>subtleHistogramAlignment</key>
+	<string>cupertinoParameterBehavior</string>
+	<key>swiftOperationFrequency</key>
+	<string>skirtCommandInset</string>
+</dict>
+</plist>

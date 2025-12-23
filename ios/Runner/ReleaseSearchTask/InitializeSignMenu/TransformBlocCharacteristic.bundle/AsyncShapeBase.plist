@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aspectPhaseSkewy</key>
+	<string>captionProcessBorder</string>
+	<key>basePlatformHead</key>
+	<string>uniformFlexInteraction</string>
+	<key>coordinatorPlatformRight</key>
+	<string>mediaqueryStateTransparency</string>
+	<key>enabledMethodTheme</key>
+	<string>stateThroughJob</string>
+	<key>listenerUntilType</key>
+	<string>kernelContextTag</string>
+	<key>mediaqueryOrStructure</key>
+	<string>listenerWorkSize</string>
+	<key>numericalLogarithmMode</key>
+	<string>responsiveResultTop</string>
+	<key>responsePhaseVelocity</key>
+	<string>immutableSessionVisible</string>
+	<key>subsequentOptimizerDepth</key>
+	<string>slashVersusFacade</string>
+</dict>
+</plist>

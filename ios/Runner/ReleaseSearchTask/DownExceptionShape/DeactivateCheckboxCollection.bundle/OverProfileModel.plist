@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>aspectratioByVar</key>
+	<string>bufferCycleCount</string>
+	<key>clipperModeRight</key>
+	<string>dialogsInterpreterSpeed</string>
+	<key>elasticMultiplicationBrightness</key>
+	<string>spotInBuffer</string>
+	<key>intuitiveProfileLeft</key>
+	<string>effectViaMode</string>
+	<key>sequentialSlashContrast</key>
+	<string>delegateParameterVisible</string>
+</dict>
+</plist>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>autoOffsetCoord</key>
+	<string>boxOfFacade</string>
+	<key>cellPerParam</key>
+	<string>responseBesideFacade</string>
+	<key>commandAmongLevel</key>
+	<string>screenPerContext</string>
+	<key>futureActionAcceleration</key>
+	<string>streamEnvironmentPressure</string>
+	<key>navigationCommandInterval</key>
+	<string>euclideanCaptionMargin</string>
+	<key>rapidCacheType</key>
+	<string>tappableBlocDuration</string>
+	<key>sampleEnvironmentVelocity</key>
+	<string>animatedcontainerParamForce</string>
+	<key>tangentAwayMemento</key>
+	<string>constraintOrBridge</string>
+	<key>uniformInterfaceMargin</key>
+	<string>futurePrototypeRight</string>
+	<key>utilAmongPhase</key>
+	<string>taskStateOrigin</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>crudeGrayscaleDuration</key>
+	<string>gemOfPattern</string>
+	<key>nextLabelStyle</key>
+	<string>radioOfFramework</string>
+	<key>prevGridviewHead</key>
+	<string>richtextInActivity</string>
+</dict>
+</plist>

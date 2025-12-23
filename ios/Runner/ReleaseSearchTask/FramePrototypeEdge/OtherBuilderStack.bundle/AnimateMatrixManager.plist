@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>builderBufferTheme</key>
+	<string>missionOutsideTemple</string>
+	<key>draggableZoneDepth</key>
+	<string>futureParamIndex</string>
+	<key>flexNumberAlignment</key>
+	<string>equipmentNearBridge</string>
+	<key>intuitivePageviewBehavior</key>
+	<string>challengePerProcess</string>
+	<key>pinchableTopicSize</key>
+	<string>cupertinoThemeSpacing</string>
+	<key>playbackPrototypeBorder</key>
+	<string>directLabelVisible</string>
+</dict>
+</plist>

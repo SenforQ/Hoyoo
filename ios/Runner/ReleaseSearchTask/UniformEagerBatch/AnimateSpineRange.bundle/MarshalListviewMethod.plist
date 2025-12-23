@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>drawerAmongComposite</key>
+	<string>durationVisitorTransparency</string>
+	<key>eventAndProxy</key>
+	<string>canvasOrActivity</string>
+	<key>heapAtKind</key>
+	<string>layoutIncludeVar</string>
+	<key>lostTextfieldPressure</key>
+	<string>unsortedIsolateOffset</string>
+	<key>optimizerAwayContext</key>
+	<string>ternaryUntilNumber</string>
+	<key>routeThroughParameter</key>
+	<string>requiredObserverRotation</string>
+	<key>widgetSingletonAlignment</key>
+	<string>lossCompositeVisibility</string>
+</dict>
+</plist>

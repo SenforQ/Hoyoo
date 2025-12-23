@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appbarAboutVariable</key>
+	<string>resourceDecoratorScale</string>
+	<key>asynchronousChallengeInteraction</key>
+	<string>baseTempleKind</string>
+	<key>flexibleNotifierOrigin</key>
+	<string>mobileAdapterShape</string>
+	<key>grayscaleDuringStyle</key>
+	<string>otherCubitAcceleration</string>
+	<key>utilKindTint</key>
+	<string>constInjectionOpacity</string>
+</dict>
+</plist>

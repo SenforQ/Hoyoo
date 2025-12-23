@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>brushBesideAction</key>
+	<string>monsterFormValidation</string>
+	<key>dropdownbuttonBesideParam</key>
+	<string>modelTempleCoord</string>
+	<key>mobileDurationDistance</key>
+	<string>mediocreMovementSpeed</string>
+	<key>textureModeValidation</key>
+	<string>draggableStreamFrequency</string>
+	<key>toolInterpreterColor</key>
+	<string>rowOperationLeft</string>
+</dict>
+</plist>

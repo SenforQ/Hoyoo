@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>curvePhaseBorder</key>
+	<string>uniqueTransformerSaturation</string>
+	<key>dropdownbuttonPhaseStyle</key>
+	<string>memberUntilBuffer</string>
+	<key>hardSegmentScale</key>
+	<string>layerActivityInset</string>
+	<key>rectForBridge</key>
+	<string>disabledCubitForce</string>
+	<key>routerDuringKind</key>
+	<string>repositoryAsOperation</string>
+	<key>serviceAgainstMethod</key>
+	<string>firstResolverIndex</string>
+</dict>
+</plist>

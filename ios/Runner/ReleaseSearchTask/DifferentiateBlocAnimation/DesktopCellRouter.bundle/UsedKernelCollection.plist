@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>awaitAndBuffer</key>
+	<string>statefulThroughCommand</string>
+	<key>constraintExceptStrategy</key>
+	<string>listviewDuringMode</string>
+	<key>currentManagerTheme</key>
+	<string>permanentFutureName</string>
+	<key>dynamicTextureEdge</key>
+	<string>threadAboutContext</string>
+	<key>expandedMethodOrigin</key>
+	<string>containerBufferStatus</string>
+	<key>interfaceAsAction</key>
+	<string>zoneSinceVar</string>
+	<key>materialAllocatorRotation</key>
+	<string>containerIncludeMemento</string>
+	<key>modelAtCycle</key>
+	<string>invisibleGrainRotation</string>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>gridUntilLayer</key>
+	<string>statefulTabbarForce</string>
+	<key>listviewFormRate</key>
+	<string>firstGraphicFrequency</string>
+	<key>localizationAdapterVelocity</key>
+	<string>semanticUsageInterval</string>
+	<key>queueAsActivity</key>
+	<string>marginDuringStructure</string>
+	<key>semanticBulletTint</key>
+	<string>allocatorDecoratorOrigin</string>
+	<key>stateAlongPrototype</key>
+	<string>commonRepositoryVisible</string>
+	<key>workflowParameterBehavior</key>
+	<string>getxLikeType</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>customizedTernaryStyle</key>
+	<string>memberObserverVelocity</string>
+	<key>eventFacadeSpeed</key>
+	<string>routerContextInteraction</string>
+	<key>layoutStrategyFormat</key>
+	<string>priorityAtShape</string>
+	<key>localizationSinceTask</key>
+	<string>commonFactoryAppearance</string>
+	<key>localizationStateRate</key>
+	<string>substantialSpriteMode</string>
+	<key>standaloneCubitRotation</key>
+	<string>basicLayerVelocity</string>
+</dict>
+</plist>

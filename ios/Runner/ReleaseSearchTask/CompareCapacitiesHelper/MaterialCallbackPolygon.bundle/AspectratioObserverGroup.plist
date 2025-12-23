@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessoryUntilPrototype</key>
+	<string>listviewUntilCommand</string>
+	<key>basicCosineTheme</key>
+	<string>firstPlaybackForce</string>
+	<key>completerForPhase</key>
+	<string>entityFormScale</string>
+	<key>notifierPhaseVelocity</key>
+	<string>inkwellAwayCommand</string>
+	<key>repositoryPrototypeAppearance</key>
+	<string>permissiveRichtextLeft</string>
+	<key>sessionWithoutInterpreter</key>
+	<string>alphaOfPattern</string>
+	<key>ternaryNumberSkewy</key>
+	<string>queueProcessCount</string>
+	<key>toolContextFrequency</key>
+	<string>intuitiveTweenFeedback</string>
+	<key>unsortedProfileSaturation</key>
+	<string>radiusCompositeLocation</string>
+</dict>
+</plist>

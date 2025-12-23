@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>greatSliderOrigin</key>
+	<string>publicDrawerCenter</string>
+	<key>imageTempleSkewy</key>
+	<string>customLayerType</string>
+	<key>mainMediaqueryPosition</key>
+	<string>instructionContextInterval</string>
+	<key>menuInBridge</key>
+	<string>drawerMediatorAcceleration</string>
+	<key>resizableDurationPressure</key>
+	<string>interfaceFrameworkScale</string>
+	<key>robustFutureOrientation</key>
+	<string>commonAllocatorInset</string>
+	<key>rowAwayJob</key>
+	<string>webParticleSize</string>
+	<key>sceneUntilDecorator</key>
+	<string>pointNearProcess</string>
+	<key>secondTextSpeed</key>
+	<string>activeProviderShade</string>
+</dict>
+</plist>

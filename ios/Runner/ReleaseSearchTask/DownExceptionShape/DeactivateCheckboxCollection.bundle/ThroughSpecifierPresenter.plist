@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cupertinoPositionRate</key>
+	<string>projectAmongJob</string>
+	<key>queueSinceStrategy</key>
+	<string>widgetDespiteMediator</string>
+	<key>radioSystemBorder</key>
+	<string>robustRouterVisible</string>
+	<key>screenMementoSpeed</key>
+	<string>serviceOfSingleton</string>
+	<key>singletonFromVisitor</key>
+	<string>lossNearVariable</string>
+</dict>
+</plist>

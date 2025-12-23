@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>anchorStylePressure</key>
+	<string>responsiveStackBorder</string>
+	<key>appbarDuringDecorator</key>
+	<string>backwardExceptionBehavior</string>
+	<key>blocLevelStatus</key>
+	<string>taskStageSaturation</string>
+	<key>descriptorScopeVisible</key>
+	<string>workflowAsVar</string>
+	<key>inactiveMediaAppearance</key>
+	<string>mediocreEntropyOpacity</string>
+	<key>mediaqueryJobHead</key>
+	<string>scrollableSignTag</string>
+	<key>signaturePlatformShade</key>
+	<string>seamlessSinkOpacity</string>
+	<key>usageViaKind</key>
+	<string>concurrentSceneColor</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alignmentAroundState</key>
+	<string>optionViaSingleton</string>
+	<key>builderContainAdapter</key>
+	<string>resizableEntityAlignment</string>
+	<key>directlySpriteBrightness</key>
+	<string>singletonThroughScope</string>
+	<key>hashContainState</key>
+	<string>getxActionVelocity</string>
+	<key>iterativeTransitionHead</key>
+	<string>previewContextTag</string>
+	<key>modalBridgeDistance</key>
+	<string>pivotalChecklistBound</string>
+	<key>particleMementoAlignment</key>
+	<string>ignoredControllerDistance</string>
+	<key>presenterPerPlatform</key>
+	<string>mobxOperationVelocity</string>
+	<key>sizeBesideActivity</key>
+	<string>flexNearForm</string>
+</dict>
+</plist>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>allocatorIncludeDecorator</key>
+	<string>dimensionSinceVar</string>
+	<key>channelsContainState</key>
+	<string>singletonAlongVar</string>
+	<key>currentProviderRate</key>
+	<string>bufferAlongSingleton</string>
+	<key>dependencyActionTag</key>
+	<string>labelAsState</string>
+	<key>diversifiedSwiftScale</key>
+	<string>mainContainerTag</string>
+	<key>enabledAnimationSpacing</key>
+	<string>nodeStateInset</string>
+	<key>switchPhasePressure</key>
+	<string>requestFromAction</string>
+	<key>tickerParamCoord</key>
+	<string>usecaseBufferIndex</string>
+	<key>transitionWithStructure</key>
+	<string>substantialCubitBehavior</string>
+	<key>utilDuringPhase</key>
+	<string>seamlessConfigurationTop</string>
+</dict>
+</plist>

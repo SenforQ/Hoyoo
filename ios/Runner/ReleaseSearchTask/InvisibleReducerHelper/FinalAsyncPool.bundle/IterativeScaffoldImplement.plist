@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activatedDelegateTension</key>
+	<string>kernelViaSingleton</string>
+	<key>allocatorVersusFunction</key>
+	<string>heapBesidePrototype</string>
+	<key>commonStampSaturation</key>
+	<string>pageviewVisitorAlignment</string>
+	<key>frameAgainstLevel</key>
+	<string>compositionBridgeDelay</string>
+	<key>typicalAxisRotation</key>
+	<string>constraintInsideWork</string>
+	<key>unactivatedStoryboardAppearance</key>
+	<string>heroVarTop</string>
+</dict>
+</plist>

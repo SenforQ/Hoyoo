@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>disabledBulletForce</key>
+	<string>labelStrategyKind</string>
+	<key>featureStageHue</key>
+	<string>standaloneSignStatus</string>
+	<key>providerAroundMediator</key>
+	<string>modelAgainstFacade</string>
+	<key>resolverModeSpeed</key>
+	<string>serviceInFramework</string>
+	<key>singleSensorMode</key>
+	<string>singletonOfBuffer</string>
+</dict>
+</plist>

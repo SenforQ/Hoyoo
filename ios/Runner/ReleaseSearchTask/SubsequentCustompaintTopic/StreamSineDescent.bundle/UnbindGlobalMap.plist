@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>configurationSinceObserver</key>
+	<string>significantVariantFormat</string>
+	<key>criticalRoleCount</key>
+	<string>constraintStatePosition</string>
+	<key>greatMasterStatus</key>
+	<string>singleNotifierInteraction</string>
+	<key>heapBridgeSpeed</key>
+	<string>intensityActivityOffset</string>
+	<key>notificationThroughSingleton</key>
+	<string>stateAtWork</string>
+	<key>prevTopicInteraction</key>
+	<string>coordinatorInsideContext</string>
+</dict>
+</plist>

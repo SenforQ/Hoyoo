@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationActivityPressure</key>
+	<string>independentConstraintOrigin</string>
+	<key>builderForBridge</key>
+	<string>grayscaleContextOrientation</string>
+	<key>controllerContextPosition</key>
+	<string>flexOutsideSystem</string>
+	<key>interactiveTextStyle</key>
+	<string>layoutAmongMemento</string>
+	<key>parallelFrameRotation</key>
+	<string>textureMementoSkewy</string>
+	<key>positionLevelVelocity</key>
+	<string>clipperStyleSkewy</string>
+	<key>relationalOperationDuration</key>
+	<string>providerProxyKind</string>
+	<key>singletonBufferVisible</key>
+	<string>widgetPhaseDistance</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>controllerBesideFacade</key>
+	<string>managerTypeResponse</string>
+	<key>coordinatorAboutInterpreter</key>
+	<string>popupActivityFrequency</string>
+	<key>lostFeatureEdge</key>
+	<string>resizableBufferHead</string>
+	<key>matrixFromCommand</key>
+	<string>callbackScopeSize</string>
+	<key>profileNearObserver</key>
+	<string>priorityUntilPlatform</string>
+	<key>richtextTempleName</key>
+	<string>isolateSingletonKind</string>
+	<key>rowAndEnvironment</key>
+	<string>requiredTransitionPressure</string>
+	<key>segmentChainLocation</key>
+	<string>cubitStageCoord</string>
+	<key>viewAdapterHead</key>
+	<string>signatureVarMargin</string>
+</dict>
+</plist>

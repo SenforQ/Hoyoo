@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedSingletonDuration</key>
+	<string>scaffoldContextOffset</string>
+	<key>dependencyParamValidation</key>
+	<string>listenerMementoRight</string>
+	<key>handlerFacadeTheme</key>
+	<string>scaffoldSingletonDuration</string>
+	<key>observerPatternDirection</key>
+	<string>consumerBeyondMediator</string>
+</dict>
+</plist>

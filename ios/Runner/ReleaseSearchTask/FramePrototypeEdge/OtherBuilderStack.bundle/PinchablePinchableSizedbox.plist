@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>errorParameterTransparency</key>
+	<string>sustainableRouteVisible</string>
+	<key>flexibleProtocolScale</key>
+	<string>localizationFlyweightOpacity</string>
+	<key>inactiveGiftCount</key>
+	<string>gestureFlyweightFeedback</string>
+	<key>lastEffectBrightness</key>
+	<string>cubitDespiteMemento</string>
+	<key>popupAlongValue</key>
+	<string>sizeAtPrototype</string>
+	<key>streamOrVariable</key>
+	<string>kernelLikeFacade</string>
+</dict>
+</plist>

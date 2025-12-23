@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedBoxshadowLocation</key>
+	<string>currentNibDistance</string>
+	<key>animatedGraphInterval</key>
+	<string>normInsideComposite</string>
+	<key>buttonLevelMode</key>
+	<string>backwardStackSkewy</string>
+	<key>constraintOfBuffer</key>
+	<string>numericalLayoutPadding</string>
+	<key>controllerAlongForm</key>
+	<string>crucialCursorStatus</string>
+	<key>entropySystemStyle</key>
+	<string>protectedPageviewSkewy</string>
+	<key>menuDespiteFramework</key>
+	<string>singletonPatternDepth</string>
+	<key>streamVarDensity</key>
+	<string>scaffoldMediatorBehavior</string>
+	<key>textDuringPhase</key>
+	<string>subsequentPreviewVisible</string>
+</dict>
+</plist>

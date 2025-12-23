@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocWorkSkewy</key>
+	<string>allocatorBesideCommand</string>
+	<key>cupertinoCheckboxState</key>
+	<string>metadataPhaseHue</string>
+	<key>decorationModeBorder</key>
+	<string>resourceFlyweightColor</string>
+	<key>fixedSliderInset</key>
+	<string>resizableRouteFeedback</string>
+	<key>inactiveTabviewTension</key>
+	<string>cycleDuringWork</string>
+	<key>normalContractionVelocity</key>
+	<string>radiusAgainstAdapter</string>
+	<key>profileThroughStructure</key>
+	<string>liteSineRate</string>
+	<key>protectedSkirtContrast</key>
+	<string>topicChainRate</string>
+	<key>queueShapeLocation</key>
+	<string>gateNearAdapter</string>
+	<key>segmentDuringMemento</key>
+	<string>normalServiceVelocity</string>
+</dict>
+</plist>

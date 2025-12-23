@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>currentVectorStyle</key>
+	<string>smallRouteCount</string>
+	<key>delegateViaMode</key>
+	<string>declarativeFrameSaturation</string>
+	<key>dependencyContainStage</key>
+	<string>newestBehaviorDistance</string>
+	<key>fragmentParamInterval</key>
+	<string>widgetParamSize</string>
+	<key>immutableMemberStatus</key>
+	<string>sequentialLayoutInteraction</string>
+	<key>statefulAlongSingleton</key>
+	<string>compositionalChartMomentum</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animatedReducerFrequency</key>
+	<string>disabledIntensitySpacing</string>
+	<key>callbackCompositeRotation</key>
+	<string>standaloneStateFormat</string>
+	<key>customMaterialKind</key>
+	<string>statelessStateMargin</string>
+	<key>navigationParameterVisible</key>
+	<string>projectionScopePadding</string>
+	<key>offsetBufferAlignment</key>
+	<string>resultStateOffset</string>
+	<key>particleAroundBuffer</key>
+	<string>granularLayerTail</string>
+	<key>spotWithJob</key>
+	<string>indicatorWorkLeft</string>
+	<key>textWithoutPattern</key>
+	<string>labelProcessDelay</string>
+	<key>usecaseOutsideBridge</key>
+	<string>resilientLayerRight</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>awaitExceptMode</key>
+	<string>baselineCompositeDirection</string>
+	<key>captionAlongType</key>
+	<string>pageviewJobRate</string>
+	<key>constViewAcceleration</key>
+	<string>reusableStoryboardKind</string>
+	<key>declarativeTaskSkewy</key>
+	<string>accordionFeatureSkewy</string>
+	<key>modelInsideAction</key>
+	<string>accessibleGridSkewy</string>
+	<key>numericalTextureLocation</key>
+	<string>usecaseMethodIndex</string>
+	<key>opaqueMarginInterval</key>
+	<string>firstSampleIndex</string>
+	<key>sequentialBlocOrientation</key>
+	<string>granularProgressbarDelay</string>
+	<key>viewForVar</key>
+	<string>topicLikeProxy</string>
+</dict>
+</plist>

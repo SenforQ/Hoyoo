@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>curveShapeTint</key>
+	<string>baselineActivityMargin</string>
+	<key>futureUntilContext</key>
+	<string>sortedFutureFormat</string>
+	<key>mapVersusAction</key>
+	<string>localizationStateBorder</string>
+	<key>rowOperationFlags</key>
+	<string>chartFlyweightLeft</string>
+	<key>specifyPromiseVelocity</key>
+	<string>graphicOutsideSingleton</string>
+	<key>touchDuringAdapter</key>
+	<string>draggableInterpolationVisible</string>
+	<key>transformerSinceBuffer</key>
+	<string>catalystForShape</string>
+</dict>
+</plist>

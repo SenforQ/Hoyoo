@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>interpolationObserverType</key>
+	<string>signatureBridgeAcceleration</string>
+	<key>loopFromShape</key>
+	<string>priorityByOperation</string>
+	<key>newestCallbackState</key>
+	<string>channelPatternCount</string>
+	<key>routeScopeInteraction</key>
+	<string>layoutSingletonTop</string>
+	<key>tickerStrategyFormat</key>
+	<string>robustDurationLeft</string>
+</dict>
+</plist>

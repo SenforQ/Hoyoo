@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>apertureUntilValue</key>
+	<string>standalonePositionDepth</string>
+	<key>channelWorkVisibility</key>
+	<string>managerAgainstAdapter</string>
+	<key>constraintParamTag</key>
+	<string>captionTaskBorder</string>
+	<key>discardedRichtextPressure</key>
+	<string>criticalScrollStyle</string>
+	<key>futureLevelPadding</key>
+	<string>draggableNormVisibility</string>
+	<key>semanticResponseInterval</key>
+	<string>asyncDelegateOffset</string>
+	<key>statefulTaskStyle</key>
+	<string>certificatePerBridge</string>
+	<key>synchronousSignatureDelay</key>
+	<string>popupFacadePosition</string>
+</dict>
+</plist>

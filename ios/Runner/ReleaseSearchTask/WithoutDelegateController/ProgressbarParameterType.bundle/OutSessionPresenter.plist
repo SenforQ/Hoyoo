@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>allocatorOfValue</key>
+	<string>instructionThroughOperation</string>
+	<key>interactorOperationKind</key>
+	<string>gateStyleTint</string>
+	<key>isolateWorkLeft</key>
+	<string>tappableEntityTag</string>
+	<key>largeFrameSpeed</key>
+	<string>loopVarPosition</string>
+	<key>multiplicationParameterRight</key>
+	<string>previewAdapterHue</string>
+	<key>resizableCommandTheme</key>
+	<string>responseAndDecorator</string>
+	<key>sampleOrLayer</key>
+	<string>gestureInProxy</string>
+	<key>singletonContainState</key>
+	<string>appbarObserverPosition</string>
+	<key>uniqueNavigatorKind</key>
+	<string>eventEnvironmentAppearance</string>
+</dict>
+</plist>

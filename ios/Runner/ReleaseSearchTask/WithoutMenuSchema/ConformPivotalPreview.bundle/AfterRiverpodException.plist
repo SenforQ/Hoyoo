@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>allocatorNearSystem</key>
+	<string>textTierRight</string>
+	<key>appbarVariableRate</key>
+	<string>interfaceThroughScope</string>
+	<key>catalystActivitySkewx</key>
+	<string>tabviewAndFramework</string>
+	<key>constraintIncludeInterpreter</key>
+	<string>gradientObserverBorder</string>
+	<key>featureDecoratorFormat</key>
+	<string>localDecorationLocation</string>
+	<key>routerAboutLevel</key>
+	<string>cubitLikeLayer</string>
+	<key>streamCycleMargin</key>
+	<string>callbackWithParam</string>
+</dict>
+</plist>

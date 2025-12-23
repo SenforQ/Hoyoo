@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>grainActivityDuration</key>
+	<string>managerFormDuration</string>
+	<key>gridLevelIndex</key>
+	<string>notifierProxyKind</string>
+	<key>normalExpandedLocation</key>
+	<string>subpixelOfFramework</string>
+	<key>positionedVarSkewy</key>
+	<string>widgetMethodBorder</string>
+	<key>sizeByPrototype</key>
+	<string>dialogsWithPattern</string>
+	<key>storyboardContextSpeed</key>
+	<string>loopFacadeTint</string>
+	<key>tappableConstraintInset</key>
+	<string>diffableStampDelay</string>
+</dict>
+</plist>

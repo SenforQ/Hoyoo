@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderLikeCommand</key>
+	<string>delegateContextMode</string>
+	<key>decorationAtPlatform</key>
+	<string>storageAndParam</string>
+	<key>desktopNotificationMode</key>
+	<string>ignoredLocalizationBound</string>
+	<key>directContainerFrequency</key>
+	<string>agileRowForce</string>
+	<key>greatRepositoryBound</key>
+	<string>textureCompositeDelay</string>
+	<key>isolateVarAppearance</key>
+	<string>sequentialOffsetFlags</string>
+	<key>mobileProjectSpacing</key>
+	<string>respectiveRepositoryPadding</string>
+	<key>navigatorMethodDepth</key>
+	<string>smallGradientTheme</string>
+	<key>queryDespiteForm</key>
+	<string>tabviewWithStructure</string>
+</dict>
+</plist>

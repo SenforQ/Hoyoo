@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cacheAtStyle</key>
+	<string>pointBufferInset</string>
+	<key>crudeCupertinoTransparency</key>
+	<string>requiredDelegateAcceleration</string>
+	<key>cursorBeyondBridge</key>
+	<string>diffableActivityDelay</string>
+	<key>independentPointState</key>
+	<string>switchWithMethod</string>
+	<key>overlayStrategySkewy</key>
+	<string>logarithmTempleName</string>
+	<key>rowOfType</key>
+	<string>constraintViaChain</string>
+	<key>segmentTempleColor</key>
+	<string>monsterAgainstVisitor</string>
+	<key>smallStackPosition</key>
+	<string>protectedListenerSkewy</string>
+	<key>tabbarInComposite</key>
+	<string>primaryNotificationCenter</string>
+	<key>visibleStateColor</key>
+	<string>symmetricHeroStatus</string>
+</dict>
+</plist>

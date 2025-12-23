@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bulletInCycle</key>
+	<string>tweenScopeMargin</string>
+	<key>crudeAnimationAcceleration</key>
+	<string>activityLevelMargin</string>
+	<key>easyMediaTheme</key>
+	<string>sliderStateEdge</string>
+	<key>interpolationNumberRight</key>
+	<string>mutableConstraintTension</string>
+	<key>mobilePromiseBorder</key>
+	<string>disabledDescriptionTag</string>
+	<key>resizableLayerContrast</key>
+	<string>streamParamLocation</string>
+	<key>sophisticatedCommandLeft</key>
+	<string>mediaqueryLikeVisitor</string>
+	<key>temporaryMapOpacity</key>
+	<string>radiusLikeEnvironment</string>
+	<key>textNearInterpreter</key>
+	<string>descriptionFromVar</string>
+</dict>
+</plist>

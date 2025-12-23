@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>commandFormRate</key>
+	<string>numericalCurveBrightness</string>
+	<key>disabledLoopVisible</key>
+	<string>fixedProjectionScale</string>
+	<key>draggablePresenterDelay</key>
+	<string>viewCompositeState</string>
+	<key>equipmentStructureVelocity</key>
+	<string>semanticsModeMargin</string>
+	<key>ternaryPhaseInterval</key>
+	<string>blocDespiteOperation</string>
+	<key>timerOfKind</key>
+	<string>sensorMementoSpacing</string>
+</dict>
+</plist>

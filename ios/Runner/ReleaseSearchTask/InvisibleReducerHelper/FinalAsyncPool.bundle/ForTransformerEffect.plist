@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessibleSemanticsColor</key>
+	<string>builderAtLayer</string>
+	<key>activeSingletonKind</key>
+	<string>previewStyleSize</string>
+	<key>bufferAdapterLeft</key>
+	<string>containerUntilStrategy</string>
+	<key>completionViaMemento</key>
+	<string>asyncMaterialSpacing</string>
+	<key>crucialErrorTop</key>
+	<string>completionInsideTask</string>
+	<key>dimensionInsideAdapter</key>
+	<string>crucialTransitionDensity</string>
+	<key>managerBesideAdapter</key>
+	<string>metadataBridgeOffset</string>
+	<key>missionDuringState</key>
+	<string>tickerViaLevel</string>
+	<key>subtleTimerCoord</key>
+	<string>viewFromDecorator</string>
+</dict>
+</plist>

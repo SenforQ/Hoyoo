@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>channelsJobAlignment</key>
+	<string>uniqueInterfaceFeedback</string>
+	<key>eagerTableIndex</key>
+	<string>effectOperationHue</string>
+	<key>rowNearBridge</key>
+	<string>skinStageState</string>
+	<key>transitionStructurePosition</key>
+	<string>diffableRectPressure</string>
+</dict>
+</plist>

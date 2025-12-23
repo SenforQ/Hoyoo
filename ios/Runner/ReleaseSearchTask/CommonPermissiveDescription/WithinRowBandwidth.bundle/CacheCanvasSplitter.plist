@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>crudeConstraintShape</key>
+	<string>queueThroughMemento</string>
+	<key>dependencyInPlatform</key>
+	<string>routerBridgeTint</string>
+	<key>ephemeralEventResponse</key>
+	<string>durationAmongScope</string>
+	<key>invisibleGroupBehavior</key>
+	<string>opaqueErrorTension</string>
+	<key>loopLevelAcceleration</key>
+	<string>builderSinceVariable</string>
+	<key>pointBeyondStyle</key>
+	<string>directGesturedetectorSkewy</string>
+</dict>
+</plist>

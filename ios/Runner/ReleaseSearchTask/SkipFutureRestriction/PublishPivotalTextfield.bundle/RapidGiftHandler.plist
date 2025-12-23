@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>backwardInteractorOrientation</key>
+	<string>chapterPatternPosition</string>
+	<key>brushPatternDepth</key>
+	<string>specifyLayerBottom</string>
+	<key>contractionForScope</key>
+	<string>capacitiesWithoutCommand</string>
+	<key>easyScrollRate</key>
+	<string>smartZoneSize</string>
+	<key>elasticTitleSpacing</key>
+	<string>swiftVisitorDensity</string>
+	<key>otherDurationEdge</key>
+	<string>permanentGraphicDistance</string>
+	<key>progressbarActivityTint</key>
+	<string>switchVariableTint</string>
+	<key>streamCompositeLeft</key>
+	<string>immediateChannelPadding</string>
+	<key>substantialTernaryFlags</key>
+	<string>radiusChainEdge</string>
+</dict>
+</plist>

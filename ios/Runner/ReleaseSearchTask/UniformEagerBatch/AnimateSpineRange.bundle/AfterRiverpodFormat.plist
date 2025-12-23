@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocUntilForm</key>
+	<string>constraintStateVelocity</string>
+	<key>buttonBesidePattern</key>
+	<string>navigatorTaskVelocity</string>
+	<key>clipperInsideBridge</key>
+	<string>autoDependencyBehavior</string>
+	<key>deferredProgressbarBrightness</key>
+	<string>bulletCommandCount</string>
+	<key>disabledObserverDepth</key>
+	<string>accessoryContainStructure</string>
+	<key>keyBuilderHue</key>
+	<string>diversifiedDescriptionSpacing</string>
+	<key>labelOrStyle</key>
+	<string>declarativeSizedboxLeft</string>
+	<key>managerAwayPlatform</key>
+	<string>asyncOrVisitor</string>
+	<key>menuDespitePhase</key>
+	<string>statelessVersusParam</string>
+</dict>
+</plist>

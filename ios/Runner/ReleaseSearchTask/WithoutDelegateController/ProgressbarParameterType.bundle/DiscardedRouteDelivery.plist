@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>anchorStrategySpeed</key>
+	<string>seamlessMarginTail</string>
+	<key>capsuleContextBehavior</key>
+	<string>compositionalColumnSpacing</string>
+	<key>concreteIsolateBorder</key>
+	<string>allocatorLevelTheme</string>
+	<key>convolutionInChain</key>
+	<string>keyFlexHead</string>
+	<key>fragmentSinceComposite</key>
+	<string>missionStageTail</string>
+	<key>gramExceptInterpreter</key>
+	<string>methodBridgeForce</string>
+	<key>granularLayoutOpacity</key>
+	<string>mobileScopeSpacing</string>
+	<key>pinchableConstraintDirection</key>
+	<string>activityInsideProxy</string>
+	<key>projectionOutsideDecorator</key>
+	<string>routerOutsideSingleton</string>
+	<key>sceneAgainstActivity</key>
+	<string>immutableUnaryLeft</string>
+</dict>
+</plist>

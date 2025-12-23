@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>captionUntilVisitor</key>
+	<string>intensityPerState</string>
+	<key>displayablePreviewKind</key>
+	<string>heapPatternVelocity</string>
+	<key>granularMediaqueryIndex</key>
+	<string>popupExceptContext</string>
+	<key>imperativeDurationKind</key>
+	<string>diversifiedExceptionDensity</string>
+	<key>multiPositionedAcceleration</key>
+	<string>globalGridviewDuration</string>
+	<key>nativeTweenScale</key>
+	<string>sortedButtonOffset</string>
+	<key>promiseSinceVisitor</key>
+	<string>contractionAgainstLevel</string>
+	<key>radioCompositeState</key>
+	<string>isolateViaEnvironment</string>
+</dict>
+</plist>

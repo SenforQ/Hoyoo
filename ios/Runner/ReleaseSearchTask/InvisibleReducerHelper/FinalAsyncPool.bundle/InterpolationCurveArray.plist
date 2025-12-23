@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedImageKind</key>
+	<string>functionalStateStatus</string>
+	<key>currentBoxshadowState</key>
+	<string>routerWithPlatform</string>
+	<key>descriptionPerMediator</key>
+	<string>globalHeapTag</string>
+	<key>desktopTopicIndex</key>
+	<string>topicPlatformResponse</string>
+	<key>handlerKindCount</key>
+	<string>geometricEntityOpacity</string>
+	<key>samplePerEnvironment</key>
+	<string>prismaticMapType</string>
+	<key>streamWithoutStyle</key>
+	<string>resilientBlocVisibility</string>
+</dict>
+</plist>

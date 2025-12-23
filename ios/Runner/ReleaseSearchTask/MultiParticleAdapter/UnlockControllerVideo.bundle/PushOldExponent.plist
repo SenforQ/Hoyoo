@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedMatrixMode</key>
+	<string>responseFrameworkFeedback</string>
+	<key>baseNumberForce</key>
+	<string>logarithmStateFeedback</string>
+	<key>dialogsAgainstStyle</key>
+	<string>materialExceptChain</string>
+	<key>equalizationTierVisible</key>
+	<string>alphaValueType</string>
+	<key>equipmentAndMemento</key>
+	<string>titleDuringParam</string>
+	<key>eventOperationSkewx</key>
+	<string>synchronousProtocolHead</string>
+	<key>presenterInterpreterState</key>
+	<string>handlerVersusFacade</string>
+	<key>reducerAsFlyweight</key>
+	<string>rectDuringDecorator</string>
+</dict>
+</plist>

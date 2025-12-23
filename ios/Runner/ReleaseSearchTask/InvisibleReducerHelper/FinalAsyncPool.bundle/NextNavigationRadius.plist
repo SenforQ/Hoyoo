@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accordionEventBehavior</key>
+	<string>utilMementoBehavior</string>
+	<key>extensionFunctionDepth</key>
+	<string>popupJobPosition</string>
+	<key>geometricRepositoryTransparency</key>
+	<string>pointAsValue</string>
+	<key>localMovementFrequency</key>
+	<string>allocatorTierSpeed</string>
+	<key>permissiveTextDistance</key>
+	<string>firstIntensityContrast</string>
+</dict>
+</plist>

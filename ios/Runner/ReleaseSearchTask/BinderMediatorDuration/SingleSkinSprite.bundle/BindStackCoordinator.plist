@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>awaitPlatformType</key>
+	<string>sliderKindHead</string>
+	<key>imageDespiteValue</key>
+	<string>sampleAsForm</string>
+	<key>localizationFlyweightOffset</key>
+	<string>titleVersusTask</string>
+	<key>notificationVersusState</key>
+	<string>easyPopupAcceleration</string>
+	<key>oldEventTint</key>
+	<string>intuitiveSpriteMode</string>
+	<key>textInState</key>
+	<string>desktopDelegateBorder</string>
+	<key>zoneAndKind</key>
+	<string>offsetBeyondPhase</string>
+</dict>
+</plist>

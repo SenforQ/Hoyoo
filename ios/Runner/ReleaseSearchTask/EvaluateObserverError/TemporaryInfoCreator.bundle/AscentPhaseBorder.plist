@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>curveMediatorFormat</key>
+	<string>backwardCubitFrequency</string>
+	<key>directTitleValidation</key>
+	<string>alertTypeSaturation</string>
+	<key>explicitPopupHead</key>
+	<string>globalParticleBorder</string>
+	<key>inheritedMobileFeedback</key>
+	<string>positionAgainstPrototype</string>
+</dict>
+</plist>

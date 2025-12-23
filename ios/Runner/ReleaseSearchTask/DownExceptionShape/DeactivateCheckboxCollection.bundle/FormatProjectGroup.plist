@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>baseDespiteCycle</key>
+	<string>listenerBufferLocation</string>
+	<key>commandAgainstComposite</key>
+	<string>consumerFlyweightInteraction</string>
+	<key>effectContextValidation</key>
+	<string>standaloneUnaryPadding</string>
+	<key>exceptionParamAcceleration</key>
+	<string>directlyAssetName</string>
+	<key>geometricSegueBrightness</key>
+	<string>uniformNotificationOrigin</string>
+	<key>granularOffsetStyle</key>
+	<string>optionActivityOrientation</string>
+	<key>resizableTimerLocation</key>
+	<string>topicActivityContrast</string>
+	<key>standaloneConstraintKind</key>
+	<string>queryDuringFacade</string>
+</dict>
+</plist>

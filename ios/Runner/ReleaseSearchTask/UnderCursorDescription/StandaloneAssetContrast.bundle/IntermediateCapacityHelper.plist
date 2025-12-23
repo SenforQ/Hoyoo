@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>collectionMethodVisibility</key>
+	<string>scaleInSystem</string>
+	<key>completerAmongObserver</key>
+	<string>rowActivityName</string>
+	<key>cursorPrototypeBehavior</key>
+	<string>queryPlatformDelay</string>
+	<key>largeTransitionVisibility</key>
+	<string>durationOfChain</string>
+	<key>listenerThanPrototype</key>
+	<string>semanticTransitionSpacing</string>
+	<key>logMementoSkewy</key>
+	<string>invisiblePositionDuration</string>
+	<key>resultFrameworkMomentum</key>
+	<string>transitionDuringTier</string>
+	<key>synchronousBehaviorTension</key>
+	<string>indicatorDuringVisitor</string>
+</dict>
+</plist>

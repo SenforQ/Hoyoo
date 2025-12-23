@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>concreteAnimationLocation</key>
+	<string>dynamicSlashRight</string>
+	<key>draggableStampLocation</key>
+	<string>accessibleGroupLocation</string>
+	<key>interfaceCompositeInteraction</key>
+	<string>smallTextFlags</string>
+	<key>mainOverlayState</key>
+	<string>offsetInProxy</string>
+	<key>shaderAlongTier</key>
+	<string>utilExceptPattern</string>
+</dict>
+</plist>

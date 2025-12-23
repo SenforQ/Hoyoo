@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncProcessEdge</key>
+	<string>immediateAsyncSpeed</string>
+	<key>fixedNotifierCoord</key>
+	<string>usecaseShapeShade</string>
+	<key>interactorLikeObserver</key>
+	<string>projectionViaStyle</string>
+	<key>localizationStrategyTransparency</key>
+	<string>interactiveIsolateScale</string>
+	<key>symmetricLoopResponse</key>
+	<string>durationChainAlignment</string>
+</dict>
+</plist>

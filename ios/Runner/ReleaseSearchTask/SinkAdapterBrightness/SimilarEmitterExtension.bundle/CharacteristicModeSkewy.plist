@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alphaFacadeSize</key>
+	<string>firstSubscriptionEdge</string>
+	<key>errorAsProcess</key>
+	<string>globalBuilderFormat</string>
+	<key>interactorPrototypeInteraction</key>
+	<string>textPerOperation</string>
+	<key>responsiveStateOpacity</key>
+	<string>controllerAroundObserver</string>
+	<key>screenContainStyle</key>
+	<string>diffableLayoutEdge</string>
+	<key>statefulScopeKind</key>
+	<string>repositoryMediatorFeedback</string>
+	<key>tabbarOutsideObserver</key>
+	<string>standaloneFrameSpeed</string>
+</dict>
+</plist>

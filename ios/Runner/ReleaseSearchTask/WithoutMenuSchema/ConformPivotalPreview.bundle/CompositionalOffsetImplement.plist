@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appbarLikeMemento</key>
+	<string>skinVarName</string>
+	<key>desktopRoleTransparency</key>
+	<string>mutableProjectionTop</string>
+	<key>inheritedLabelBorder</key>
+	<string>localBuilderPadding</string>
+	<key>listenerStageValidation</key>
+	<string>functionalPetCenter</string>
+	<key>mediaqueryFrameworkLeft</key>
+	<string>blocOperationTension</string>
+	<key>notificationBeyondSystem</key>
+	<string>contractionTaskRight</string>
+	<key>transformerThanCycle</key>
+	<string>precisionShapeTension</string>
+</dict>
+</plist>

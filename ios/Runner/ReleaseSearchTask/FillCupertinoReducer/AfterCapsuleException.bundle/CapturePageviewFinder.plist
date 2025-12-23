@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>crucialHistogramTheme</key>
+	<string>resultPatternHue</string>
+	<key>grayscaleLevelDepth</key>
+	<string>gramAtTask</string>
+	<key>labelBridgeDistance</key>
+	<string>currentBrushBound</string>
+	<key>modelAboutValue</key>
+	<string>autoMapSize</string>
+	<key>momentumAtScope</key>
+	<string>globalRouteSpeed</string>
+	<key>newestDescriptionBorder</key>
+	<string>concreteTweenColor</string>
+	<key>offsetWorkMargin</key>
+	<string>particleFacadeTransparency</string>
+	<key>queryStructureEdge</key>
+	<string>channelsAgainstParameter</string>
+	<key>skirtIncludeComposite</key>
+	<string>sessionVersusPattern</string>
+</dict>
+</plist>

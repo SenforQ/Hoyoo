@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>certificateIncludeFunction</key>
+	<string>containerFromMediator</string>
+	<key>columnCycleStyle</key>
+	<string>dimensionSingletonTheme</string>
+	<key>eagerTextSize</key>
+	<string>retainedCaptionAppearance</string>
+	<key>musicIncludePrototype</key>
+	<string>callbackKindMargin</string>
+	<key>storeMethodScale</key>
+	<string>resultAsEnvironment</string>
+</dict>
+</plist>

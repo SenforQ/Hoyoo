@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>comprehensiveCommandOpacity</key>
+	<string>draggableSpriteLeft</string>
+	<key>featureNearMode</key>
+	<string>workflowPhaseDistance</string>
+	<key>menuMediatorTheme</key>
+	<string>retainedLayerContrast</string>
+	<key>nibForPhase</key>
+	<string>tickerInKind</string>
+	<key>positionKindIndex</key>
+	<string>durationInFunction</string>
+	<key>shaderInsideFacade</key>
+	<string>difficultQueryBottom</string>
+	<key>sinkParameterAppearance</key>
+	<string>positionedBridgeFlags</string>
+	<key>vectorAroundState</key>
+	<string>presenterCyclePadding</string>
+</dict>
+</plist>

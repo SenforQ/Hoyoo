@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncInterpreterSpacing</key>
+	<string>inheritedVariantAppearance</string>
+	<key>completionPerParam</key>
+	<string>dynamicGrainLocation</string>
+	<key>extensionVisitorBrightness</key>
+	<string>cacheMethodShade</string>
+	<key>interactiveRichtextDepth</key>
+	<string>displayableAwaitForce</string>
+	<key>normalFlexStyle</key>
+	<string>asyncExtensionState</string>
+	<key>transitionTypeTension</key>
+	<string>tabviewIncludeObserver</string>
+	<key>viewVariableBrightness</key>
+	<string>clipperAdapterTag</string>
+</dict>
+</plist>

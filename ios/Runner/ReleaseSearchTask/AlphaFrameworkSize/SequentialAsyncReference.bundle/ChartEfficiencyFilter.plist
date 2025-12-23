@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>checkboxStageDelay</key>
+	<string>viewOutsideCycle</string>
+	<key>futureAlongMediator</key>
+	<string>requiredPreviewStatus</string>
+	<key>listenerViaComposite</key>
+	<string>fragmentActionStyle</string>
+	<key>mobileTextureBehavior</key>
+	<string>popupParameterValidation</string>
+	<key>semanticsOrOperation</key>
+	<string>containerMethodFeedback</string>
+	<key>statelessValueAppearance</key>
+	<string>oldSizePosition</string>
+	<key>storageStyleSpacing</key>
+	<string>groupVersusActivity</string>
+	<key>unsortedColumnPadding</key>
+	<string>mainRectPosition</string>
+</dict>
+</plist>

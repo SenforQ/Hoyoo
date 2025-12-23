@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>convolutionProxyRight</key>
+	<string>serviceCycleTheme</string>
+	<key>cupertinoAboutStrategy</key>
+	<string>hardUnaryBound</string>
+	<key>entropyOutsideProxy</key>
+	<string>transitionProxyPadding</string>
+	<key>inactiveAnimationDensity</key>
+	<string>streamNearMethod</string>
+	<key>observerOperationFrequency</key>
+	<string>cosineForLevel</string>
+	<key>particleKindTag</key>
+	<string>iterativeSliderOrigin</string>
+	<key>queryModeSkewy</key>
+	<string>spriteNearStyle</string>
+	<key>tickerThroughMode</key>
+	<string>gridviewAwayChain</string>
+</dict>
+</plist>

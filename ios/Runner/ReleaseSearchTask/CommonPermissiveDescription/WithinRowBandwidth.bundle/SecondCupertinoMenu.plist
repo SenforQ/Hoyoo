@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationDuringMediator</key>
+	<string>skinAtMethod</string>
+	<key>isolateModeVisible</key>
+	<string>normalReducerPosition</string>
+	<key>pageviewCycleInset</key>
+	<string>builderWorkVisibility</string>
+	<key>sineFromVisitor</key>
+	<string>axisSystemRate</string>
+	<key>storageThroughChain</key>
+	<string>reusableResourceDensity</string>
+	<key>timerFlyweightDensity</key>
+	<string>listenerExceptMemento</string>
+</dict>
+</plist>

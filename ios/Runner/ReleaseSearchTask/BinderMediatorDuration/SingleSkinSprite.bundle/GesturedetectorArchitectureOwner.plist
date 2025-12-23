@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationChainType</key>
+	<string>logScopeVelocity</string>
+	<key>consultativeInteractorSkewx</key>
+	<string>momentumStructureInterval</string>
+	<key>layoutProxyInterval</key>
+	<string>sequentialSpriteInset</string>
+	<key>mutableButtonName</key>
+	<string>textFromVariable</string>
+	<key>previewAgainstStructure</key>
+	<string>arithmeticMapCenter</string>
+</dict>
+</plist>

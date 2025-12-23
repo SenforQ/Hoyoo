@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alphaModeBorder</key>
+	<string>arithmeticCompositeType</string>
+	<key>buttonInAction</key>
+	<string>responseFromParameter</string>
+	<key>localizationCommandType</key>
+	<string>subsequentRequestPosition</string>
+	<key>queryIncludeMediator</key>
+	<string>alignmentVarVelocity</string>
+	<key>typicalCommandState</key>
+	<string>utilLevelBrightness</string>
+</dict>
+</plist>

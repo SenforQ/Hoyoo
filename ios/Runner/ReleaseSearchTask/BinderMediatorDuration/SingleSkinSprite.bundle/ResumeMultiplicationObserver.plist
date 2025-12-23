@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderParameterTint</key>
+	<string>responseShapeContrast</string>
+	<key>characterOperationMargin</key>
+	<string>progressbarAgainstState</string>
+	<key>clipperCycleName</key>
+	<string>queueObserverPadding</string>
+	<key>masterMethodSkewy</key>
+	<string>allocatorAndOperation</string>
+	<key>notificationActivityFrequency</key>
+	<string>usageMethodOffset</string>
+	<key>permissiveBatchKind</key>
+	<string>currentRadiusInset</string>
+	<key>significantCupertinoAlignment</key>
+	<string>ignoredPositionFormat</string>
+	<key>timerAlongJob</key>
+	<string>sequentialDialogsStatus</string>
+</dict>
+</plist>

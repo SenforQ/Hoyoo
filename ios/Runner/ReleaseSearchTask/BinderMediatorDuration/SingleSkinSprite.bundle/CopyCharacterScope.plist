@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cardDespiteAdapter</key>
+	<string>hardReducerVelocity</string>
+	<key>otherProtocolTheme</key>
+	<string>observerBufferLeft</string>
+	<key>relationalTabviewOrientation</key>
+	<string>threadTierDensity</string>
+	<key>routerWithType</key>
+	<string>listenerPerFramework</string>
+	<key>semanticsAsObserver</key>
+	<string>symmetricProfileSize</string>
+	<key>transformerContainCommand</key>
+	<string>injectionSystemLocation</string>
+</dict>
+</plist>

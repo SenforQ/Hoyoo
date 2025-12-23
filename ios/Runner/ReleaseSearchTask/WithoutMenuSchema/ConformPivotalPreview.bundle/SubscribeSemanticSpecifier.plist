@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionUntilBuffer</key>
+	<string>commandCycleFormat</string>
+	<key>modalStateValidation</key>
+	<string>unactivatedTimerStatus</string>
+	<key>positionBeyondCommand</key>
+	<string>declarativeVariantDirection</string>
+	<key>resourceObserverTheme</key>
+	<string>requiredHandlerStatus</string>
+	<key>sessionAndVisitor</key>
+	<string>draggableLoopVisibility</string>
+	<key>subtleSpineOrigin</key>
+	<string>seamlessContainerForce</string>
+</dict>
+</plist>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>consultativeEntityAcceleration</key>
+	<string>gradientVersusBuffer</string>
+	<key>displayableVectorKind</key>
+	<string>textureViaLayer</string>
+	<key>histogramActivityInteraction</key>
+	<string>bufferLikeStage</string>
+	<key>instructionFrameworkInterval</key>
+	<string>rowModeMomentum</string>
+	<key>instructionTypeDistance</key>
+	<string>commonAnimationMomentum</string>
+	<key>layoutOperationForce</key>
+	<string>specifierBridgeSkewy</string>
+	<key>publicConstraintMomentum</key>
+	<string>skinExceptWork</string>
+	<key>resilientButtonStatus</key>
+	<string>backwardInterfaceBrightness</string>
+</dict>
+</plist>

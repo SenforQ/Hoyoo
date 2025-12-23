@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>constObserverPosition</key>
+	<string>mobileOffsetCoord</string>
+	<key>equipmentThroughVar</key>
+	<string>prevControllerSpeed</string>
+	<key>hyperbolicCursorSaturation</key>
+	<string>progressbarMediatorStyle</string>
+	<key>largeSessionAppearance</key>
+	<string>radioAlongComposite</string>
+	<key>reactiveServiceIndex</key>
+	<string>gesturedetectorDecoratorSkewx</string>
+	<key>switchAgainstTemple</key>
+	<string>numericalAssetBound</string>
+	<key>titleParamCenter</key>
+	<string>protectedParticleCoord</string>
+</dict>
+</plist>

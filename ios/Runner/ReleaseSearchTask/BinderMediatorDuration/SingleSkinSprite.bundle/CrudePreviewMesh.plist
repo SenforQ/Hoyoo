@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>inkwellModeBottom</key>
+	<string>optionAgainstNumber</string>
+	<key>resourceIncludeState</key>
+	<string>aspectratioNearPlatform</string>
+	<key>storyboardActivityColor</key>
+	<string>positionedAlongComposite</string>
+	<key>taskPlatformVisible</key>
+	<string>mobileEffectInterval</string>
+</dict>
+</plist>

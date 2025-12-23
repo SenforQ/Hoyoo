@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocAroundChain</key>
+	<string>skirtNearScope</string>
+	<key>cosinePerProcess</key>
+	<string>radiusDecoratorPadding</string>
+	<key>descriptorNumberBound</key>
+	<string>appbarOperationCount</string>
+	<key>hardWidgetFeedback</key>
+	<string>numericalEventDirection</string>
+	<key>missedSwiftTag</key>
+	<string>screenStateTension</string>
+	<key>sliderProcessTag</key>
+	<string>mobileTaskBehavior</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>backwardGestureDistance</key>
+	<string>accessibleVariantCount</string>
+	<key>crucialUsageType</key>
+	<string>utilSingletonSpeed</string>
+	<key>drawerFlyweightSkewy</key>
+	<string>persistentDependencyPadding</string>
+	<key>responseAlongEnvironment</key>
+	<string>constTabbarCoord</string>
+	<key>textFromFlyweight</key>
+	<string>tabbarLayerTop</string>
+	<key>timerJobPadding</key>
+	<string>resizableReducerShape</string>
+</dict>
+</plist>

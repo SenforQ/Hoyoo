@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cosineDuringValue</key>
+	<string>chartObserverRotation</string>
+	<key>lossLikeOperation</key>
+	<string>directConstraintScale</string>
+	<key>modulusBeyondLayer</key>
+	<string>observerContainStructure</string>
+	<key>otherDelegateRate</key>
+	<string>mainTableSpeed</string>
+	<key>queueAndFramework</key>
+	<string>interpolationLikeInterpreter</string>
+	<key>rapidMethodInteraction</key>
+	<string>skinFacadeTransparency</string>
+</dict>
+</plist>

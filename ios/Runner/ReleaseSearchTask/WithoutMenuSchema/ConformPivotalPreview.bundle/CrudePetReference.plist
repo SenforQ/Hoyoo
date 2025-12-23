@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adaptiveGradientFormat</key>
+	<string>sliderSingletonValidation</string>
+	<key>blocFunctionFlags</key>
+	<string>previewSingletonVisibility</string>
+	<key>cubeBeyondType</key>
+	<string>boxAndCycle</string>
+	<key>directRowLocation</key>
+	<string>asyncLayerType</string>
+	<key>futureNearShape</key>
+	<string>previewPerNumber</string>
+	<key>variantFlyweightTag</key>
+	<string>persistentHandlerFrequency</string>
+</dict>
+</plist>

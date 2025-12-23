@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>directScreenFrequency</key>
+	<string>containerPhaseStyle</string>
+	<key>layerFacadePosition</key>
+	<string>animationCommandEdge</string>
+	<key>layoutStateBottom</key>
+	<string>viewAndStructure</string>
+	<key>metadataStateSkewx</key>
+	<string>reducerAtValue</string>
+	<key>nodeParamFeedback</key>
+	<string>nextPriorityAcceleration</string>
+	<key>nodeStyleSpeed</key>
+	<string>temporaryPresenterDuration</string>
+</dict>
+</plist>

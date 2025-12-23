@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionModeValidation</key>
+	<string>persistentCoordinatorInteraction</string>
+	<key>backwardFutureInterval</key>
+	<string>dependencyOfMemento</string>
+	<key>baselineMediatorMargin</key>
+	<string>lastListenerCoord</string>
+	<key>denseChartAcceleration</key>
+	<string>viewMementoMomentum</string>
+	<key>ephemeralLogarithmDirection</key>
+	<string>positionedOfWork</string>
+	<key>musicLikeType</key>
+	<string>difficultBoxDuration</string>
+</dict>
+</plist>

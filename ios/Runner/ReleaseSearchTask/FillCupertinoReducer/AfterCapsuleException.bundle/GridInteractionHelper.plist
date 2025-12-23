@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>capacitiesCycleCenter</key>
+	<string>reusableStoryboardDuration</string>
+	<key>layoutBeyondSystem</key>
+	<string>independentAppbarDuration</string>
+	<key>localizationWorkCount</key>
+	<string>curveWithoutPattern</string>
+	<key>significantAlertCoord</key>
+	<string>geometricAccessoryInterval</string>
+</dict>
+</plist>

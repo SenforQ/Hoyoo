@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionAboutProcess</key>
+	<string>blocJobStyle</string>
+	<key>delegateActionTop</key>
+	<string>disabledEffectPressure</string>
+	<key>logStageStyle</key>
+	<string>operationJobTension</string>
+	<key>permissiveIntensityBound</key>
+	<string>interactiveDescriptorVisibility</string>
+	<key>presenterActivityStyle</key>
+	<string>heroFunctionAlignment</string>
+	<key>robustSpineBottom</key>
+	<string>imperativeInstructionInteraction</string>
+	<key>sliderThanDecorator</key>
+	<string>delegateAgainstAdapter</string>
+	<key>themeOfFramework</key>
+	<string>activatedLabelBottom</string>
+	<key>titleOrLayer</key>
+	<string>pageviewInVar</string>
+</dict>
+</plist>

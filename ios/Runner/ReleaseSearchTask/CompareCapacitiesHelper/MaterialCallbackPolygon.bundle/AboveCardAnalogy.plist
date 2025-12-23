@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>boxObserverDistance</key>
+	<string>oldPlaybackBottom</string>
+	<key>builderStrategyDensity</key>
+	<string>layoutViaFunction</string>
+	<key>composableTickerInterval</key>
+	<string>uniformBaseFlags</string>
+	<key>criticalAllocatorTint</key>
+	<string>largeQueryDensity</string>
+	<key>dedicatedFrameFrequency</key>
+	<string>cacheNearSingleton</string>
+	<key>difficultActivityAlignment</key>
+	<string>giftForValue</string>
+	<key>granularMusicTension</key>
+	<string>captionStrategyDelay</string>
+	<key>localizationJobVisibility</key>
+	<string>axisPatternBorder</string>
+	<key>radiusBeyondLayer</key>
+	<string>animatedHashEdge</string>
+	<key>temporaryCubeOrigin</key>
+	<string>concurrentWidgetBorder</string>
+</dict>
+</plist>

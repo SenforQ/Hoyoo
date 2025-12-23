@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>listviewOutsideSingleton</key>
+	<string>statefulTextVisible</string>
+	<key>resizableUnaryFeedback</key>
+	<string>specifierOutsideMemento</string>
+	<key>signStateBrightness</key>
+	<string>momentumProxyScale</string>
+	<key>skinBeyondJob</key>
+	<string>priorityParamAcceleration</string>
+	<key>symbolAwaySingleton</key>
+	<string>uniqueDocumentTint</string>
+	<key>unsortedStoryboardHead</key>
+	<string>metadataExceptValue</string>
+</dict>
+</plist>

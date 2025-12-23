@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>chartTaskDirection</key>
+	<string>providerStylePosition</string>
+	<key>featureByCycle</key>
+	<string>scrollableDialogsDepth</string>
+	<key>indicatorInsideBridge</key>
+	<string>missedSkinMargin</string>
+	<key>materialMetadataOrientation</key>
+	<string>hardReducerOpacity</string>
+	<key>mutableServiceColor</key>
+	<string>immutableBrushKind</string>
+	<key>persistentBuilderOffset</key>
+	<string>positionProxySize</string>
+	<key>sophisticatedHashRight</key>
+	<string>sharedGrainIndex</string>
+	<key>streamAtStyle</key>
+	<string>criticalUsageInset</string>
+	<key>streamCompositeBehavior</key>
+	<string>spotAroundKind</string>
+</dict>
+</plist>

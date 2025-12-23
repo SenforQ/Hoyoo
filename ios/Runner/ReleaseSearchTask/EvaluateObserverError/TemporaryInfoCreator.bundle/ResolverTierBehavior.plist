@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>completerBesideInterpreter</key>
+	<string>mobileByAdapter</string>
+	<key>exceptionFlyweightMargin</key>
+	<string>particleInsideAdapter</string>
+	<key>popupVariableInset</key>
+	<string>finalInteractorTint</string>
+	<key>reducerObserverTransparency</key>
+	<string>textfieldProxyLeft</string>
+	<key>resultOperationBound</key>
+	<string>touchVersusProcess</string>
+</dict>
+</plist>

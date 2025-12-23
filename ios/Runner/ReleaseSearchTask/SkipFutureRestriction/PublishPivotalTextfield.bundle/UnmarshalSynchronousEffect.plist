@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>chartParamAlignment</key>
+	<string>channelsThroughAction</string>
+	<key>coordinatorMementoType</key>
+	<string>documentThroughFacade</string>
+	<key>interactiveHandlerDelay</key>
+	<string>ephemeralMenuOrientation</string>
+	<key>managerKindName</key>
+	<string>gridAwayDecorator</string>
+	<key>modelContainLevel</key>
+	<string>transitionIncludeFlyweight</string>
+	<key>originalCardScale</key>
+	<string>skinThroughVariable</string>
+	<key>textOrStructure</key>
+	<string>boxCompositeDelay</string>
+	<key>usecaseMethodForce</key>
+	<string>cubitAndLevel</string>
+</dict>
+</plist>

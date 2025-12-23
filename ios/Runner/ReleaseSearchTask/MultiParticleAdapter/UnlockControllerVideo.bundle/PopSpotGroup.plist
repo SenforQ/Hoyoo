@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>completerFrameworkShade</key>
+	<string>priorTopicShade</string>
+	<key>composableNodeInterval</key>
+	<string>checkboxPerMediator</string>
+	<key>grainAlongMode</key>
+	<string>temporaryParticleType</string>
+	<key>signatureMementoVisibility</key>
+	<string>publicRouteDistance</string>
+</dict>
+</plist>

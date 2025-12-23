@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activityActivityLocation</key>
+	<string>titleWithoutActivity</string>
+	<key>cartesianSessionSaturation</key>
+	<string>staticDelegateFeedback</string>
+	<key>discardedResponseBrightness</key>
+	<string>lossLevelCount</string>
+	<key>dropdownbuttonAsBuffer</key>
+	<string>unaryExceptComposite</string>
+	<key>invisibleLayerFrequency</key>
+	<string>progressbarNearDecorator</string>
+	<key>logPlatformShape</key>
+	<string>titleEnvironmentCenter</string>
+	<key>popupBridgeShade</key>
+	<string>gestureStateForce</string>
+	<key>protocolAtVar</key>
+	<string>swiftVersusMemento</string>
+	<key>unsortedSkinType</key>
+	<string>cubitStateSaturation</string>
+</dict>
+</plist>

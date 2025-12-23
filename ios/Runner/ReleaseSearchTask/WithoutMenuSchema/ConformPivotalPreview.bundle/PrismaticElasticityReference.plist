@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adaptiveGrainBound</key>
+	<string>asyncBufferLocation</string>
+	<key>autoPlateBrightness</key>
+	<string>reductionExceptStage</string>
+	<key>gestureContainComposite</key>
+	<string>constraintFrameworkResponse</string>
+	<key>momentumFromParameter</key>
+	<string>serviceInterpreterShade</string>
+</dict>
+</plist>

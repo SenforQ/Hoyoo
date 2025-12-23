@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderAdapterOffset</key>
+	<string>buttonFormValidation</string>
+	<key>checkboxVersusValue</key>
+	<string>resolverAboutFacade</string>
+	<key>declarativeTouchTint</key>
+	<string>responsivePageviewVisible</string>
+	<key>durationAmongMediator</key>
+	<string>asynchronousTaskSkewx</string>
+	<key>listviewAwayMode</key>
+	<string>popupVarBottom</string>
+	<key>persistentRouterInterval</key>
+	<string>routerNearVar</string>
+	<key>reactiveGradientSpeed</key>
+	<string>pivotalSceneOrientation</string>
+</dict>
+</plist>

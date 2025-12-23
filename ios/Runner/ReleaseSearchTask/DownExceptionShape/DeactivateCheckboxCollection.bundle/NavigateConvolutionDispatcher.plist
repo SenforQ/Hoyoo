@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>constraintSystemName</key>
+	<string>segmentDuringLevel</string>
+	<key>futureBufferSkewy</key>
+	<string>otherViewBound</string>
+	<key>modelStructurePressure</key>
+	<string>visiblePriorityInterval</string>
+	<key>reusableRadiusBorder</key>
+	<string>unsortedCursorFeedback</string>
+	<key>standaloneSliderState</key>
+	<string>globalMediaVisible</string>
+	<key>statelessAboutMode</key>
+	<string>resilientEffectCoord</string>
+</dict>
+</plist>

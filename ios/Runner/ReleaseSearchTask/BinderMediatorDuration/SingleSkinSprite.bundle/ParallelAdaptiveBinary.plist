@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>desktopDimensionCenter</key>
+	<string>entityIncludeEnvironment</string>
+	<key>dynamicResponseSpeed</key>
+	<string>effectPhaseOrientation</string>
+	<key>imageDuringPattern</key>
+	<string>queryFacadeLeft</string>
+	<key>indicatorOrMemento</key>
+	<string>smallDocumentLeft</string>
+	<key>interactorAdapterTag</key>
+	<string>challengeAgainstProxy</string>
+	<key>navigatorAwayStrategy</key>
+	<string>buttonForSystem</string>
+	<key>tweenAgainstLevel</key>
+	<string>otherMobileFormat</string>
+</dict>
+</plist>

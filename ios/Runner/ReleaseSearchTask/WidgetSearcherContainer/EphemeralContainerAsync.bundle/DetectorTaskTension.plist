@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>featureAwayCycle</key>
+	<string>localMethodCount</string>
+	<key>finalResourcePosition</key>
+	<string>interactorStageResponse</string>
+	<key>lazyCompositionPosition</key>
+	<string>observerLikeMediator</string>
+	<key>pinchableUtilCenter</key>
+	<string>lastTechniqueMode</string>
+	<key>protocolVariableAcceleration</key>
+	<string>previewStageAcceleration</string>
+	<key>tangentActivityDensity</key>
+	<string>streamPrototypeColor</string>
+</dict>
+</plist>

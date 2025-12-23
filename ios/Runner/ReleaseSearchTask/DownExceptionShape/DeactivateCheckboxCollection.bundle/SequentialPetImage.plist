@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>containerStructureSkewy</key>
+	<string>localAnimationFlags</string>
+	<key>descriptionBesideScope</key>
+	<string>blocAdapterTheme</string>
+	<key>fixedCubitCoord</key>
+	<string>gemAtSingleton</string>
+	<key>invisibleNodeStyle</key>
+	<string>graphThroughFlyweight</string>
+	<key>rectStyleOffset</key>
+	<string>scrollableAllocatorMode</string>
+	<key>robustProjectTransparency</key>
+	<string>mediocreExtensionTop</string>
+</dict>
+</plist>

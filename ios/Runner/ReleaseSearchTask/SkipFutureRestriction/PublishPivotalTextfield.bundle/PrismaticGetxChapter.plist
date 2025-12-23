@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>completerActionTint</key>
+	<string>arithmeticWidgetDensity</string>
+	<key>convolutionValueOrientation</key>
+	<string>interpolationAtActivity</string>
+	<key>fixedUsecaseType</key>
+	<string>chartAgainstJob</string>
+	<key>resizableCompleterMargin</key>
+	<string>responsiveBuilderShade</string>
+	<key>storeAdapterType</key>
+	<string>dependencyAboutJob</string>
+	<key>usecaseActivitySkewx</key>
+	<string>semanticTouchBorder</string>
+	<key>workflowAroundBuffer</key>
+	<string>imageWithoutCommand</string>
+</dict>
+</plist>

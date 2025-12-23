@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>interfaceProcessPadding</key>
+	<string>animatedProviderAcceleration</string>
+	<key>positionProcessDepth</key>
+	<string>taskBesideStage</string>
+	<key>precisionFlyweightBottom</key>
+	<string>interfaceVersusChain</string>
+	<key>storageByContext</key>
+	<string>visibleTouchTop</string>
+	<key>touchSingletonMargin</key>
+	<string>commandIncludeTask</string>
+	<key>transitionFormBorder</key>
+	<string>dedicatedActivityColor</string>
+</dict>
+</plist>

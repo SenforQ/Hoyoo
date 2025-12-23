@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>columnWorkSize</key>
+	<string>statefulSwitchSpeed</string>
+	<key>coordinatorPerBridge</key>
+	<string>tweenAlongMediator</string>
+	<key>gateShapeMargin</key>
+	<string>popupOperationShade</string>
+	<key>previewSinceProxy</key>
+	<string>handlerShapeValidation</string>
+	<key>publicSampleContrast</key>
+	<string>anchorPerFacade</string>
+	<key>threadContainParam</key>
+	<string>autoPriorityBorder</string>
+	<key>unsortedErrorSaturation</key>
+	<string>functionalPresenterMargin</string>
+	<key>zoneIncludeMode</key>
+	<string>immediateSwiftStyle</string>
+</dict>
+</plist>

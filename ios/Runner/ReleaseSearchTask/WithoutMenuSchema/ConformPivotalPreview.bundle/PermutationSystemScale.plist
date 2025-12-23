@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>arithmeticButtonOrientation</key>
+	<string>interactorStateOpacity</string>
+	<key>checkboxWithStrategy</key>
+	<string>mapContainNumber</string>
+	<key>crucialTimerSaturation</key>
+	<string>stateLikeStyle</string>
+	<key>independentServiceStyle</key>
+	<string>managerInterpreterDensity</string>
+	<key>metadataAdapterVisibility</key>
+	<string>anchorVarVisibility</string>
+	<key>observerStructureSpacing</key>
+	<string>retainedDelegateOpacity</string>
+	<key>optimizerMethodSize</key>
+	<string>tickerAroundEnvironment</string>
+</dict>
+</plist>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>channelContainOperation</key>
+	<string>immutableScrollTransparency</string>
+	<key>coordinatorIncludeObserver</key>
+	<string>directlyPlateSpeed</string>
+	<key>hyperbolicSignTint</key>
+	<string>cupertinoResultSkewx</string>
+	<key>localizationStageHue</key>
+	<string>commonHeroMode</string>
+	<key>observerNearSingleton</key>
+	<string>mobileValueOffset</string>
+	<key>primaryInterfaceRight</key>
+	<string>globalProjectBorder</string>
+	<key>queueNumberBrightness</key>
+	<string>listenerPlatformSpeed</string>
+	<key>riverpodSinceMemento</key>
+	<string>captionActivityRotation</string>
+	<key>textfieldLevelFlags</key>
+	<string>sharedScaffoldType</string>
+	<key>toolShapeSkewy</key>
+	<string>criticalAssetKind</string>
+</dict>
+</plist>

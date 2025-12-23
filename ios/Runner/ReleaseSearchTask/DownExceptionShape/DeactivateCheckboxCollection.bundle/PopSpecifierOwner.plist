@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocAndMediator</key>
+	<string>sortedCoordinatorDirection</string>
+	<key>compositionByLevel</key>
+	<string>publicLoopAcceleration</string>
+	<key>decorationStrategyTint</key>
+	<string>cupertinoListenerResponse</string>
+	<key>featureStyleInteraction</key>
+	<string>errorActivityColor</string>
+	<key>getxActivitySkewy</key>
+	<string>desktopStreamLocation</string>
+	<key>labelForContext</key>
+	<string>appbarFlyweightValidation</string>
+	<key>reactiveBehaviorBrightness</key>
+	<string>threadLayerColor</string>
+	<key>symmetricThreadOrigin</key>
+	<string>activatedCycleHue</string>
+	<key>variantBeyondEnvironment</key>
+	<string>matrixAwayCommand</string>
+</dict>
+</plist>

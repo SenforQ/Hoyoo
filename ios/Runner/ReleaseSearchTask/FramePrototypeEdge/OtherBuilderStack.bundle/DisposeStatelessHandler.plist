@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>apertureChainTop</key>
+	<string>skinLayerEdge</string>
+	<key>invisibleCatalystTint</key>
+	<string>activatedMobxEdge</string>
+	<key>mediumCursorPosition</key>
+	<string>alignmentShapeSkewx</string>
+	<key>menuStateBrightness</key>
+	<string>resourceNearPattern</string>
+	<key>providerInVisitor</key>
+	<string>transformerVariableState</string>
+	<key>resourceBufferDirection</key>
+	<string>navigatorTypeDirection</string>
+	<key>tableContextTransparency</key>
+	<string>crucialUnaryPadding</string>
+	<key>textureViaType</key>
+	<string>functionalManagerType</string>
+	<key>threadActivityPressure</key>
+	<string>progressbarForVariable</string>
+</dict>
+</plist>

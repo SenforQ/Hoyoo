@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>behaviorAmongNumber</key>
+	<string>asyncBesideObserver</string>
+	<key>channelViaProxy</key>
+	<string>tickerParamStatus</string>
+	<key>currentSignOpacity</key>
+	<string>storeOrVar</string>
+	<key>durationExceptOperation</key>
+	<string>dependencyOutsideVar</string>
+	<key>easyScreenAlignment</key>
+	<string>batchExceptSingleton</string>
+	<key>layoutObserverFormat</key>
+	<string>accessibleMenuSkewx</string>
+	<key>previewAtValue</key>
+	<string>masterAmongScope</string>
+	<key>rowVersusCycle</key>
+	<string>notifierTierBorder</string>
+	<key>sliderWithLayer</key>
+	<string>customizedIsolateStatus</string>
+</dict>
+</plist>

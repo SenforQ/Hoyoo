@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>arithmeticAsFunction</key>
+	<string>sliderUntilProxy</string>
+	<key>boxCompositeFeedback</key>
+	<string>beginnerGemPressure</string>
+	<key>canvasBufferBehavior</key>
+	<string>nodeBridgeFlags</string>
+	<key>clipperDecoratorStyle</key>
+	<string>routePerStructure</string>
+	<key>independentMapTop</key>
+	<string>gridParameterType</string>
+	<key>providerOfSingleton</key>
+	<string>signatureModeAppearance</string>
+	<key>relationalProjectMomentum</key>
+	<string>ternaryCycleBound</string>
+	<key>spineBeyondVariable</key>
+	<string>behaviorFlyweightSkewy</string>
+	<key>usedMusicPadding</key>
+	<string>configurationTaskBound</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessibleFactoryOpacity</key>
+	<string>toolOfSingleton</string>
+	<key>contractionTaskVisibility</key>
+	<string>hierarchicalAllocatorVisible</string>
+	<key>decorationStyleFlags</key>
+	<string>iconByMethod</string>
+	<key>delegateNearFlyweight</key>
+	<string>adaptiveResolverPadding</string>
+	<key>handlerProxyDuration</key>
+	<string>firstBatchCenter</string>
+	<key>notificationSingletonKind</key>
+	<string>routeBeyondParam</string>
+</dict>
+</plist>

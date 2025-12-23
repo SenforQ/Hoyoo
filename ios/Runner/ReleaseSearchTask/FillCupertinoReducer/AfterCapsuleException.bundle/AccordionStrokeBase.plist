@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionBufferSkewx</key>
+	<string>draggableSpineInset</string>
+	<key>alignmentAlongMethod</key>
+	<string>gridviewAwayState</string>
+	<key>baselineOutsideTask</key>
+	<string>futureStateRotation</string>
+	<key>globalMaterialHead</key>
+	<string>stampThroughPhase</string>
+	<key>protectedStackHead</key>
+	<string>instructionBeyondLevel</string>
+	<key>providerSystemBrightness</key>
+	<string>advancedCardInset</string>
+	<key>resolverStrategyAppearance</key>
+	<string>largeStoreLocation</string>
+	<key>statelessPositionedSaturation</key>
+	<string>resourceFacadeHead</string>
+</dict>
+</plist>

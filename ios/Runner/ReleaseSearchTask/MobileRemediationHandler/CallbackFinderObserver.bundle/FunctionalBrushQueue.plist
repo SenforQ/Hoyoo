@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>featureNumberForce</key>
+	<string>containerBeyondParam</string>
+	<key>histogramSystemTint</key>
+	<string>allocatorCyclePressure</string>
+	<key>inactiveAllocatorSaturation</key>
+	<string>buttonMementoSpacing</string>
+	<key>memberModeScale</key>
+	<string>providerTaskVisible</string>
+	<key>touchWithJob</key>
+	<string>delegateKindAcceleration</string>
+</dict>
+</plist>

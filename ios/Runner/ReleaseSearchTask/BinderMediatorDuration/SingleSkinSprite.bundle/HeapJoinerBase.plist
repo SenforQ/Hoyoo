@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>decorationBeyondCycle</key>
+	<string>observerCycleAppearance</string>
+	<key>delegateOutsideTier</key>
+	<string>lastSizeShade</string>
+	<key>ephemeralMetadataTheme</key>
+	<string>storageFrameworkSpacing</string>
+	<key>eventCycleForce</key>
+	<string>skinLevelDuration</string>
+	<key>grayscaleParameterIndex</key>
+	<string>fragmentFacadeDensity</string>
+	<key>iterativeRepositoryRight</key>
+	<string>monsterAsStrategy</string>
+	<key>playbackFacadeSkewy</key>
+	<string>exceptionBesideObserver</string>
+	<key>sliderAmongTier</key>
+	<string>contractionAwayVar</string>
+	<key>topicUntilCycle</key>
+	<string>routerSystemFrequency</string>
+</dict>
+</plist>

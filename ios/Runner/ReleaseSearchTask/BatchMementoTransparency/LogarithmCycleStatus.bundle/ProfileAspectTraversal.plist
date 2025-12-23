@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>graphicLevelTop</key>
+	<string>scrollAlongScope</string>
+	<key>promiseTierSpeed</key>
+	<string>scrollByTier</string>
+	<key>sophisticatedCurveVisibility</key>
+	<string>interfaceProcessKind</string>
+	<key>statelessHeroFrequency</key>
+	<string>reducerAmongShape</string>
+	<key>statelessWithScope</key>
+	<string>modulusSingletonForce</string>
+	<key>tickerThroughDecorator</key>
+	<string>platePerEnvironment</string>
+</dict>
+</plist>

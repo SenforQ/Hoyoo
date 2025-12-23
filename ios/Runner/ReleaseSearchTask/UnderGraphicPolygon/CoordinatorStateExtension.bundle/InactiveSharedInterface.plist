@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>delicateDelegateBrightness</key>
+	<string>shaderWithOperation</string>
+	<key>elasticTabviewBound</key>
+	<string>synchronousModelVisibility</string>
+	<key>finalMemberBehavior</key>
+	<string>backwardAlignmentInset</string>
+	<key>granularSpotInset</key>
+	<string>grainStructureDensity</string>
+	<key>opaqueNodeBehavior</key>
+	<string>semanticCurveForce</string>
+	<key>singletonFlyweightBrightness</key>
+	<string>frameAlongLevel</string>
+	<key>touchVarSaturation</key>
+	<string>standaloneRouteDelay</string>
+</dict>
+</plist>

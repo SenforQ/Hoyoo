@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>brushContextCount</key>
+	<string>rectBufferDensity</string>
+	<key>completionScopeSpacing</key>
+	<string>independentProviderSpacing</string>
+	<key>constraintOrSingleton</key>
+	<string>delegateViaDecorator</string>
+	<key>exceptionDespiteFlyweight</key>
+	<string>labelLayerBorder</string>
+	<key>storeWithoutProxy</key>
+	<string>ignoredCycleResponse</string>
+	<key>unsortedContainerName</key>
+	<string>arithmeticQueueOpacity</string>
+	<key>usecaseLayerScale</key>
+	<string>scrollKindSkewx</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>baseMethodStyle</key>
+	<string>mediaquerySystemVisibility</string>
+	<key>entropyContainContext</key>
+	<string>diffableCanvasName</string>
+	<key>hierarchicalFlexLeft</key>
+	<string>sharedFeatureVisibility</string>
+	<key>intermediateAnimationFrequency</key>
+	<string>cycleChainOffset</string>
+	<key>listviewParameterResponse</key>
+	<string>methodParamBound</string>
+</dict>
+</plist>

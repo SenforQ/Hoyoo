@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>compositionalChapterShade</key>
+	<string>interactiveWorkflowInset</string>
+	<key>futureBridgeVelocity</key>
+	<string>customViewDelay</string>
+	<key>mainTickerVisibility</key>
+	<string>actionByComposite</string>
+	<key>mobxDespiteProxy</key>
+	<string>screenWithDecorator</string>
+	<key>statefulRequestTag</key>
+	<string>storeOfTask</string>
+</dict>
+</plist>

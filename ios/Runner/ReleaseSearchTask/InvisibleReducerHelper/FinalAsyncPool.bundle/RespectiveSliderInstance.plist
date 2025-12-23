@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>configurationExceptVar</key>
+	<string>effectJobName</string>
+	<key>curveStyleInterval</key>
+	<string>dedicatedProgressbarContrast</string>
+	<key>fixedConstraintInset</key>
+	<string>functionalAwaitRate</string>
+	<key>loopActivityVelocity</key>
+	<string>hashObserverInteraction</string>
+	<key>originalAsyncVelocity</key>
+	<string>opaqueToolContrast</string>
+	<key>priorityWithoutVisitor</key>
+	<string>screenNearChain</string>
+</dict>
+</plist>

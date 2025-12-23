@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>firstDelegateStatus</key>
+	<string>commandPerState</string>
+	<key>fusedStateBrightness</key>
+	<string>radiusExceptSystem</string>
+	<key>metadataBufferOffset</key>
+	<string>nodeChainStyle</string>
+	<key>oldLogFrequency</key>
+	<string>constLayoutDepth</string>
+	<key>resilientModulusPosition</key>
+	<string>mainLocalizationDirection</string>
+	<key>spotAboutPlatform</key>
+	<string>signInKind</string>
+	<key>synchronousCallbackState</key>
+	<string>frameWithMemento</string>
+	<key>timerPlatformFormat</key>
+	<string>resultForPrototype</string>
+	<key>visibleHashRate</key>
+	<string>gestureAwayMemento</string>
+</dict>
+</plist>

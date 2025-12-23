@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appbarScopeCenter</key>
+	<string>gridviewCompositeMargin</string>
+	<key>completerAdapterSize</key>
+	<string>sortedGridTheme</string>
+	<key>interfaceActivityRight</key>
+	<string>configurationTypeMode</string>
+	<key>queueWithStrategy</key>
+	<string>interactorLikeLevel</string>
+	<key>storageAdapterContrast</key>
+	<string>functionalTickerInterval</string>
+	<key>storeWithTemple</key>
+	<string>tappableSliderShade</string>
+</dict>
+</plist>

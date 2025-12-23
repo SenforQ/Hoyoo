@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionVariableShape</key>
+	<string>allocatorCycleColor</string>
+	<key>movementIncludeTemple</key>
+	<string>canvasAgainstChain</string>
+	<key>nextViewTag</key>
+	<string>imperativeGraphStatus</string>
+	<key>otherCurveSpeed</key>
+	<string>greatQueryRotation</string>
+	<key>spriteBesideOperation</key>
+	<string>eagerRichtextTension</string>
+	<key>topicTempleCoord</key>
+	<string>commandLayerSpeed</string>
+</dict>
+</plist>

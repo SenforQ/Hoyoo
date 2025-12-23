@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>catalystIncludeMediator</key>
+	<string>localizationPerForm</string>
+	<key>cupertinoInsidePlatform</key>
+	<string>usecasePhaseRight</string>
+	<key>injectionPrototypeInset</key>
+	<string>textAlongActivity</string>
+	<key>labelVersusState</key>
+	<string>requestTaskAppearance</string>
+	<key>progressbarViaAction</key>
+	<string>lostStorageResponse</string>
+	<key>rectPrototypeSpacing</key>
+	<string>descriptionLevelVelocity</string>
+	<key>resourcePrototypeRotation</key>
+	<string>uniqueChannelsCoord</string>
+</dict>
+</plist>

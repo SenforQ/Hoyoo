@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncAxisFormat</key>
+	<string>listviewTierVisible</string>
+	<key>boxCycleInset</key>
+	<string>toolJobTop</string>
+	<key>capsuleParameterBottom</key>
+	<string>textfieldTaskMargin</string>
+	<key>inheritedOffsetCoord</key>
+	<string>buttonFrameworkSpacing</string>
+	<key>positionedThroughMemento</key>
+	<string>sceneInterpreterIndex</string>
+	<key>priorityForFlyweight</key>
+	<string>usageStageScale</string>
+	<key>significantChallengeDirection</key>
+	<string>transformerExceptPhase</string>
+</dict>
+</plist>

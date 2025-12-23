@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cellAdapterTag</key>
+	<string>normalUtilCoord</string>
+	<key>interpolationSinceVar</key>
+	<string>staticCommandPosition</string>
+	<key>particleBeyondPlatform</key>
+	<string>optimizerByFlyweight</string>
+	<key>viewSinceNumber</key>
+	<string>singleFutureDistance</string>
+</dict>
+</plist>

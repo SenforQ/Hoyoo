@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activityParameterBound</key>
+	<string>concurrentSkinContrast</string>
+	<key>liteCallbackMode</key>
+	<string>layoutLevelBottom</string>
+	<key>managerFormLeft</key>
+	<string>activityAboutComposite</string>
+	<key>mediocreGradientInteraction</key>
+	<string>baseAgainstContext</string>
+	<key>offsetSystemFormat</key>
+	<string>delegateBufferTheme</string>
+	<key>pivotalMediaState</key>
+	<string>sinkSingletonInset</string>
+	<key>primaryLocalizationPressure</key>
+	<string>gateTierColor</string>
+	<key>textfieldLikeEnvironment</key>
+	<string>tabviewByStage</string>
+	<key>timerPerFramework</key>
+	<string>beginnerTopicName</string>
+	<key>topicThanAction</key>
+	<string>discardedCoordinatorStyle</string>
+</dict>
+</plist>

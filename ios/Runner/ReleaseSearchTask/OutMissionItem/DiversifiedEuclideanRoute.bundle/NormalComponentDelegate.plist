@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activeInterpolationTheme</key>
+	<string>listviewSinceTemple</string>
+	<key>axisTypeDensity</key>
+	<string>gestureDuringComposite</string>
+	<key>blocStrategyTag</key>
+	<string>accordionLocalizationVelocity</string>
+	<key>crudeReductionCount</key>
+	<string>activeEntityOpacity</string>
+	<key>disparateResourceShade</key>
+	<string>popupProxyLocation</string>
+	<key>immutableMissionPadding</key>
+	<string>staticPaddingInteraction</string>
+	<key>scrollableParticleFormat</key>
+	<string>alphaInterpreterTail</string>
+</dict>
+</plist>

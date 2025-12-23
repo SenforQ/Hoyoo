@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocThroughCycle</key>
+	<string>resolverDuringPlatform</string>
+	<key>inactiveAnimationAcceleration</key>
+	<string>lossOutsideSystem</string>
+	<key>layerAndMethod</key>
+	<string>permanentNavigatorSaturation</string>
+	<key>mobileInsideBuffer</key>
+	<string>modelDespiteStage</string>
+	<key>sinkNearContext</key>
+	<string>graphInsidePhase</string>
+	<key>tabbarActivityVisible</key>
+	<string>graphCycleLeft</string>
+	<key>timerSingletonBrightness</key>
+	<string>textureTaskBound</string>
+</dict>
+</plist>

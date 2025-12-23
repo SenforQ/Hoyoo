@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>characterJobFlags</key>
+	<string>interpolationProcessLocation</string>
+	<key>containerOutsideForm</key>
+	<string>seamlessRequestTint</string>
+	<key>decorationPlatformAcceleration</key>
+	<string>utilActionVisible</string>
+	<key>discardedGemBorder</key>
+	<string>convolutionForPlatform</string>
+	<key>immediateNavigatorIndex</key>
+	<string>invisibleOptimizerVisible</string>
+	<key>integerBeyondKind</key>
+	<string>richtextPrototypeShade</string>
+	<key>materialVersusActivity</key>
+	<string>tangentLayerLocation</string>
+	<key>subscriptionExceptStage</key>
+	<string>metadataFromContext</string>
+</dict>
+</plist>

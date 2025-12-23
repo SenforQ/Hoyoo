@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>arithmeticTaskVisibility</key>
+	<string>swiftForBridge</string>
+	<key>criticalWidgetRate</key>
+	<string>delegateFunctionScale</string>
+	<key>nodeAsActivity</key>
+	<string>semanticBaselineOrigin</string>
+	<key>shaderPrototypeEdge</key>
+	<string>seamlessStreamAcceleration</string>
+	<key>themeAboutMethod</key>
+	<string>methodOutsideMode</string>
+</dict>
+</plist>

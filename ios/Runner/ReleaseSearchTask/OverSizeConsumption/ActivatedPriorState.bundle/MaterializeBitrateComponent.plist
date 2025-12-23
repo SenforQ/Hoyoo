@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>descriptionPerValue</key>
+	<string>eventBesideTask</string>
+	<key>draggableResourceRate</key>
+	<string>multiplicationPerFramework</string>
+	<key>intermediateCollectionKind</key>
+	<string>compositionalCapsuleTransparency</string>
+	<key>sequentialNormRate</key>
+	<string>effectFlyweightDirection</string>
+	<key>sliderShapeFeedback</key>
+	<string>gradientPerBuffer</string>
+</dict>
+</plist>

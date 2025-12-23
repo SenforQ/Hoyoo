@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>completerInterpreterVisibility</key>
+	<string>newestIntegerShape</string>
+	<key>gemFormFeedback</key>
+	<string>intensityForVariable</string>
+	<key>layerAboutStyle</key>
+	<string>resolverFlyweightInset</string>
+	<key>localizationAmongStrategy</key>
+	<string>composableTextMargin</string>
+	<key>logFormForce</key>
+	<string>immutableSpriteMode</string>
+	<key>materialBeyondTask</key>
+	<string>subscriptionSingletonPosition</string>
+	<key>sequentialSpriteInset</key>
+	<string>movementOrInterpreter</string>
+	<key>subpixelPlatformSkewy</key>
+	<string>arithmeticButtonDensity</string>
+</dict>
+</plist>

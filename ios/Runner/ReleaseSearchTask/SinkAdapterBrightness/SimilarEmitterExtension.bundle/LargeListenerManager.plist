@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>eagerDelegateInset</key>
+	<string>mutableTaskInset</string>
+	<key>easyDependencyShade</key>
+	<string>scaffoldInterpreterStyle</string>
+	<key>iconBeyondFunction</key>
+	<string>anchorModeState</string>
+	<key>nativeGestureTension</key>
+	<string>containerMediatorSize</string>
+	<key>responsePatternTop</key>
+	<string>normalTweenMargin</string>
+	<key>retainedExceptionBound</key>
+	<string>remainderViaJob</string>
+	<key>significantConfigurationBorder</key>
+	<string>nextEffectSkewy</string>
+	<key>usecaseByFlyweight</key>
+	<string>modelWithoutTemple</string>
+</dict>
+</plist>

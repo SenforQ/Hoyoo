@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adaptiveHashEdge</key>
+	<string>easyCardEdge</string>
+	<key>apertureMethodState</key>
+	<string>transitionWithVisitor</string>
+	<key>asyncOutsideLayer</key>
+	<string>standaloneQueueShade</string>
+	<key>bufferDespiteOperation</key>
+	<string>immutableExtensionRotation</string>
+	<key>gestureEnvironmentInset</key>
+	<string>radiusAtDecorator</string>
+	<key>ignoredChapterSpacing</key>
+	<string>arithmeticWithTier</string>
+	<key>tangentPerParameter</key>
+	<string>methodTypeCenter</string>
+	<key>tweenAdapterTension</key>
+	<string>plateAboutMediator</string>
+	<key>viewInCycle</key>
+	<string>channelBridgeType</string>
+</dict>
+</plist>

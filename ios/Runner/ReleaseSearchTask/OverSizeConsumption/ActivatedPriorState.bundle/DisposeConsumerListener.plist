@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationCompositeColor</key>
+	<string>movementPerInterpreter</string>
+	<key>asyncAwayProxy</key>
+	<string>providerAdapterState</string>
+	<key>channelsActivitySkewy</key>
+	<string>routeSinceCycle</string>
+	<key>concurrentResourceBottom</key>
+	<string>loopMethodEdge</string>
+	<key>currentConfigurationLeft</key>
+	<string>nativeTextureName</string>
+	<key>euclideanPreviewCoord</key>
+	<string>prevCubeDelay</string>
+	<key>hierarchicalAnimationSpacing</key>
+	<string>builderBufferDensity</string>
+	<key>painterProxyRotation</key>
+	<string>monsterChainBottom</string>
+	<key>permanentLabelFrequency</key>
+	<string>prevBatchSize</string>
+</dict>
+</plist>

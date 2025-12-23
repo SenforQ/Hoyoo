@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cubitVariablePressure</key>
+	<string>tweenOperationDirection</string>
+	<key>dynamicEntityForce</key>
+	<string>storageTypeOrientation</string>
+	<key>indicatorTierTop</key>
+	<string>fixedRadiusSaturation</string>
+	<key>iterativeRequestValidation</key>
+	<string>singletonContextPressure</string>
+	<key>referenceUntilOperation</key>
+	<string>controllerForVisitor</string>
+	<key>synchronousToolType</key>
+	<string>hierarchicalAccessoryResponse</string>
+	<key>tableProcessVisible</key>
+	<string>providerValueFeedback</string>
+</dict>
+</plist>

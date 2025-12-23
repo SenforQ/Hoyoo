@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>buttonInterpreterForce</key>
+	<string>themePlatformVisibility</string>
+	<key>clipperDuringStyle</key>
+	<string>ignoredStackDistance</string>
+	<key>handlerContainParam</key>
+	<string>viewChainCoord</string>
+	<key>metadataByActivity</key>
+	<string>marginShapeDirection</string>
+	<key>primaryTopicInterval</key>
+	<string>transitionScopeTint</string>
+	<key>rectDuringPrototype</key>
+	<string>viewExceptMemento</string>
+</dict>
+</plist>

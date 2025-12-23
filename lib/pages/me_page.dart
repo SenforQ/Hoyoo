@@ -6,6 +6,8 @@ import 'hoyoo_editor_page.dart';
 import 'privacy_policy_page.dart';
 import 'user_agreement_page.dart';
 import 'about_us_page.dart';
+import 'hoyoo_wallet_page.dart';
+import 'hoyoo_vip_page.dart';
 
 class MePage extends StatefulWidget {
   const MePage({super.key});
@@ -101,6 +103,8 @@ class _MePageState extends State<MePage> {
             //   const SizedBox(height: 20),
             //   _buildActionButtons(context),
               const SizedBox(height: 20),
+              _buildImageButtons(context),
+              const SizedBox(height: 16),
               _buildInfoLinks(context),
             ],
           ),
@@ -165,6 +169,45 @@ class _MePageState extends State<MePage> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  Widget _buildImageButtons(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 20),
+      child: Column(
+        children: [
+          GestureDetector(
+            onTap: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (context) => const HoyooWalletPage(),
+                ),
+              );
+            },
+            child: Image.asset(
+              'assets/btn_me_wallet.webp',
+              width: double.infinity,
+              fit: BoxFit.contain,
+            ),
+          ),
+          const SizedBox(height: 16),
+          GestureDetector(
+            onTap: () {
+              Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (context) => const HoyooVipPage(),
+                ),
+              );
+            },
+            child: Image.asset(
+              'assets/btn_me_vip.webp',
+              width: double.infinity,
+              fit: BoxFit.contain,
+            ),
+          ),
+        ],
       ),
     );
   }

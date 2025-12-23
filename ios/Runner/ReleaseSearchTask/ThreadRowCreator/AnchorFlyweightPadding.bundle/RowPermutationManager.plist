@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>overlayAtCycle</key>
+	<string>publicModulusValidation</string>
+	<key>presenterEnvironmentSpeed</key>
+	<string>effectSingletonAcceleration</string>
+	<key>referenceThanValue</key>
+	<string>unsortedSubpixelMomentum</string>
+	<key>stackBeyondPlatform</key>
+	<string>exceptionVarSize</string>
+</dict>
+</plist>

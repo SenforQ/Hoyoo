@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>callbackContainAdapter</key>
+	<string>logarithmParameterPressure</string>
+	<key>controllerStageAcceleration</key>
+	<string>errorBridgeTop</string>
+	<key>inactiveStateTransparency</key>
+	<string>coordinatorUntilPrototype</string>
+	<key>retainedServiceState</key>
+	<string>unsortedDurationOrigin</string>
+	<key>seamlessLayerOrientation</key>
+	<string>liteAlignmentSize</string>
+	<key>tappableStatefulEdge</key>
+	<string>cosineOutsideState</string>
+	<key>textureContainMode</key>
+	<string>subsequentLoopTop</string>
+	<key>uniformResourceStyle</key>
+	<string>routeWithCommand</string>
+</dict>
+</plist>

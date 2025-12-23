@@ -5,6 +5,8 @@ import 'package:http/http.dart' as http;
 import 'package:audioplayers/audioplayers.dart' as audio;
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../services/vip_service.dart';
+import 'hoyoo_vip_page.dart';
 
 class EventPage extends StatefulWidget {
   const EventPage({super.key});
@@ -111,6 +113,16 @@ class _EventPageState extends State<EventPage> {
     final text = _messageController.text.trim();
     if (text.isEmpty || _isLoading) return;
 
+    // Check VIP status
+    final isVipActive = await VipService.isVipActive();
+    final isVipExpired = await VipService.isVipExpired();
+    final hasVipAccess = isVipActive && !isVipExpired;
+
+    if (!hasVipAccess) {
+      _showVipRequiredDialog();
+      return;
+    }
+
     setState(() {
       _messages.add({
         'role': 'user',
@@ -132,6 +144,97 @@ class _EventPageState extends State<EventPage> {
       // If TTS generation fails, send a text response
       await _sendTextResponse(text);
     }
+  }
+
+  void _showVipRequiredDialog() {
+    showDialog(
+      context: context,
+      barrierDismissible: true,
+      builder: (BuildContext context) {
+        return AlertDialog(
+          backgroundColor: Colors.white,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(20),
+          ),
+          title: Row(
+            children: [
+              Container(
+                width: 40,
+                height: 40,
+                decoration: BoxDecoration(
+                  gradient: const LinearGradient(
+                    colors: [Color(0xFFFDC849), Color(0xFFFF6B35)],
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                  ),
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(
+                  Icons.diamond,
+                  color: Colors.white,
+                  size: 24,
+                ),
+              ),
+              const SizedBox(width: 12),
+              const Expanded(
+                child: Text(
+                  'VIP Required',
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.black87,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          content: const Text(
+            'This feature is only available for VIP members. Please subscribe to VIP to use the text-to-speech feature.',
+            style: TextStyle(
+              fontSize: 16,
+              color: Colors.black87,
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(),
+              child: const Text(
+                'Cancel',
+                style: TextStyle(
+                  color: Colors.black54,
+                  fontSize: 16,
+                ),
+              ),
+            ),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.of(context).pop();
+                Navigator.of(context).push(
+                  MaterialPageRoute(
+                    builder: (context) => const HoyooVipPage(),
+                  ),
+                );
+              },
+              style: ElevatedButton.styleFrom(
+                backgroundColor: const Color(0xFFFDC849),
+                foregroundColor: Colors.white,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 12),
+              ),
+              child: const Text(
+                'Subscribe VIP',
+                style: TextStyle(
+                  fontWeight: FontWeight.bold,
+                  fontSize: 16,
+                ),
+              ),
+            ),
+          ],
+        );
+      },
+    );
   }
 
   Future<void> _generateTTS(String text) async {
@@ -395,25 +498,31 @@ class _EventPageState extends State<EventPage> {
   Widget build(BuildContext context) {
     final screenSize = MediaQuery.of(context).size;
 
-    return Scaffold(
-      body: Container(
-        width: screenSize.width,
-        height: screenSize.height,
-        decoration: const BoxDecoration(
-          image: DecorationImage(
-            image: AssetImage('assets/bg_event_shadow.webp'),
-            fit: BoxFit.cover,
+    return GestureDetector(
+      onTap: () {
+        // 点击空白区域时隐藏键盘
+        FocusScope.of(context).unfocus();
+      },
+      child: Scaffold(
+        body: Container(
+          width: screenSize.width,
+          height: screenSize.height,
+          decoration: const BoxDecoration(
+            image: DecorationImage(
+              image: AssetImage('assets/bg_event_shadow.webp'),
+              fit: BoxFit.cover,
+            ),
           ),
-        ),
-        child: SafeArea(
-          child: Column(
-            children: [
-              _buildAppBar(),
-              Expanded(
-                child: _buildChatList(),
-              ),
-              _buildInputArea(),
-            ],
+          child: SafeArea(
+            child: Column(
+              children: [
+                _buildAppBar(),
+                Expanded(
+                  child: _buildChatList(),
+                ),
+                _buildInputArea(),
+              ],
+            ),
           ),
         ),
       ),

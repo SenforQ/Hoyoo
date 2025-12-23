@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bufferStrategyHue</key>
+	<string>coordinatorBufferContrast</string>
+	<key>commonGrayscaleDensity</key>
+	<string>pageviewPatternCenter</string>
+	<key>enabledGateBehavior</key>
+	<string>resolverContainActivity</string>
+	<key>independentBoxAppearance</key>
+	<string>listenerAmongForm</string>
+	<key>interactorDespiteScope</key>
+	<string>catalystVisitorContrast</string>
+	<key>parallelBatchBottom</key>
+	<string>popupOutsideShape</string>
+	<key>resultByMethod</key>
+	<string>integerContainObserver</string>
+</dict>
+</plist>

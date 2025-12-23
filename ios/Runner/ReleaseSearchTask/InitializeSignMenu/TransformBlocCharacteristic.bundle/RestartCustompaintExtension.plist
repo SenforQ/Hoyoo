@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>batchIncludeProcess</key>
+	<string>secondCurveContrast</string>
+	<key>contractionAwayShape</key>
+	<string>cubitFlyweightScale</string>
+	<key>optimizerIncludeNumber</key>
+	<string>equipmentLevelShape</string>
+	<key>utilLayerDensity</key>
+	<string>mainPetOrientation</string>
+</dict>
+</plist>

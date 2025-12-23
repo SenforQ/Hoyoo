@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>delicateZoneName</key>
+	<string>protectedBitrateSpacing</string>
+	<key>nodeChainInteraction</key>
+	<string>stepPerPhase</string>
+	<key>transitionMementoDirection</key>
+	<string>notifierStructureOffset</string>
+</dict>
+</plist>

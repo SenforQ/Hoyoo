@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accordionLayoutFlags</key>
+	<string>resultLikeDecorator</string>
+	<key>activatedGramOffset</key>
+	<string>methodWithoutActivity</string>
+	<key>multiDialogsMomentum</key>
+	<string>globalCurveAcceleration</string>
+	<key>particleSinceStructure</key>
+	<string>entityAndSystem</string>
+	<key>statefulViaDecorator</key>
+	<string>spriteKindPosition</string>
+	<key>subsequentDialogsBottom</key>
+	<string>cubeLayerInset</string>
+	<key>textureFromLevel</key>
+	<string>asynchronousAlignmentAlignment</string>
+	<key>tweenDecoratorCenter</key>
+	<string>buttonAgainstBridge</string>
+</dict>
+</plist>

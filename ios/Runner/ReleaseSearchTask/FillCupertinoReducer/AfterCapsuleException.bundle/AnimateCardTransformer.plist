@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>compositionalDelegateBottom</key>
+	<string>mobileInterfaceMode</string>
+	<key>cupertinoDurationStatus</key>
+	<string>cycleBufferForce</string>
+	<key>deferredNibKind</key>
+	<string>histogramFromVar</string>
+	<key>factoryStyleSaturation</key>
+	<string>intuitiveStreamRight</string>
+	<key>positionPhaseForce</key>
+	<string>opaqueDurationInterval</string>
+	<key>referenceSingletonShade</key>
+	<string>promiseTierAcceleration</string>
+</dict>
+</plist>

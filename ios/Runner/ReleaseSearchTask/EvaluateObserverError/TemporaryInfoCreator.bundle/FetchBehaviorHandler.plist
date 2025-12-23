@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>kernelBridgeName</key>
+	<string>grainDecoratorMargin</string>
+	<key>resizableDimensionBehavior</key>
+	<string>immediateScaleContrast</string>
+	<key>streamStageLocation</key>
+	<string>prismaticAllocatorVelocity</string>
+	<key>sustainableLayerSize</key>
+	<string>multiStreamFeedback</string>
+	<key>widgetPerPlatform</key>
+	<string>singletonSincePattern</string>
+</dict>
+</plist>

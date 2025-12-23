@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alertIncludeComposite</key>
+	<string>checklistThroughWork</string>
+	<key>optimizerCycleAcceleration</key>
+	<string>resolverAsMemento</string>
+	<key>optionAndOperation</key>
+	<string>asyncStrategyBound</string>
+	<key>primaryTextEdge</key>
+	<string>apertureStageSpeed</string>
+	<key>resizableScrollFrequency</key>
+	<string>gemAsMemento</string>
+	<key>routeThanCommand</key>
+	<string>intensityFormBound</string>
+	<key>tableThroughVisitor</key>
+	<string>statelessEventDuration</string>
+	<key>typicalPainterRate</key>
+	<string>sequentialVectorEdge</string>
+</dict>
+</plist>

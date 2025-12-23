@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activeProgressbarBottom</key>
+	<string>buttonJobTint</string>
+	<key>animationActivityTheme</key>
+	<string>challengeForJob</string>
+	<key>coordinatorIncludeJob</key>
+	<string>cupertinoWithEnvironment</string>
+	<key>materialSeguePosition</key>
+	<string>nodeAboutSystem</string>
+	<key>mobileMusicType</key>
+	<string>themeTemplePadding</string>
+	<key>popupProxyHead</key>
+	<string>animationAdapterBehavior</string>
+	<key>publicCoordinatorInterval</key>
+	<string>robustCapsuleHead</string>
+	<key>taskModeVisible</key>
+	<string>groupAndLayer</string>
+</dict>
+</plist>

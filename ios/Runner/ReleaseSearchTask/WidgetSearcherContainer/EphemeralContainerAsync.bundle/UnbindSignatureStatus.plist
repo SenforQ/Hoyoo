@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cubitJobFlags</key>
+	<string>commandWorkVisible</string>
+	<key>cubitShapeSkewx</key>
+	<string>baselineKindContrast</string>
+	<key>fusedCompleterFormat</key>
+	<string>opaqueShaderCoord</string>
+	<key>relationalShaderAppearance</key>
+	<string>mediocreConstraintRate</string>
+	<key>retainedRouteStyle</key>
+	<string>directConvolutionAcceleration</string>
+	<key>roleShapeInteraction</key>
+	<string>providerSinceLayer</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>captionSingletonBrightness</key>
+	<string>roleInsideCommand</string>
+	<key>shaderProcessBehavior</key>
+	<string>normalHashKind</string>
+	<key>tabviewAlongComposite</key>
+	<string>intermediateFlexName</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>directlyExceptionForce</key>
+	<string>widgetParameterIndex</string>
+	<key>hardCupertinoRotation</key>
+	<string>imageFromFlyweight</string>
+	<key>hardTweenMargin</key>
+	<string>durationViaValue</string>
+	<key>inheritedDependencyKind</key>
+	<string>pointBufferCoord</string>
+	<key>mobileBesideState</key>
+	<string>exceptionAdapterHue</string>
+	<key>popupAboutMethod</key>
+	<string>intermediateGraphicTag</string>
+	<key>projectWithPhase</key>
+	<string>mediumAspectAlignment</string>
+	<key>synchronousSegmentInteraction</key>
+	<string>iterativeCommandStyle</string>
+	<key>zoneActivityTail</key>
+	<string>greatSineStatus</string>
+</dict>
+</plist>

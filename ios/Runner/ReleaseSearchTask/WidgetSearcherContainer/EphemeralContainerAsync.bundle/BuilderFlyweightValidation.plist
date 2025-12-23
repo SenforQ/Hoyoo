@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>batchBesideContext</key>
+	<string>titleNearInterpreter</string>
+	<key>interactiveFrameOrientation</key>
+	<string>stateVarSpacing</string>
+	<key>mobxFormMomentum</key>
+	<string>notificationInsideStructure</string>
+	<key>responseWithoutFramework</key>
+	<string>heapAmongMode</string>
+	<key>smartMemberDirection</key>
+	<string>touchNearCommand</string>
+	<key>stampShapeTint</key>
+	<string>providerInterpreterType</string>
+</dict>
+</plist>

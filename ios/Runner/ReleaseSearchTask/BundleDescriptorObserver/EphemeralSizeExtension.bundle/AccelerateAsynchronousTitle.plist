@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>axisLayerRate</key>
+	<string>blocShapeBorder</string>
+	<key>exceptionViaBridge</key>
+	<string>semanticProviderValidation</string>
+	<key>plateLikeMethod</key>
+	<string>singletonCompositeResponse</string>
+	<key>serviceAsShape</key>
+	<string>dynamicPositionedDistance</string>
+	<key>spotCompositeSkewx</key>
+	<string>behaviorForVar</string>
+	<key>statelessPrototypeResponse</key>
+	<string>interactorAwayVariable</string>
+</dict>
+</plist>

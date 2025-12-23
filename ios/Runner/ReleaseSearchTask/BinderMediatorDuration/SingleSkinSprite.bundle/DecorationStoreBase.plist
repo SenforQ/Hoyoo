@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>concurrentErrorTheme</key>
+	<string>animatedReducerHue</string>
+	<key>disabledMobileHue</key>
+	<string>errorDespiteSingleton</string>
+	<key>entityDuringSingleton</key>
+	<string>threadChainTransparency</string>
+	<key>grainObserverOrientation</key>
+	<string>sinePlatformLeft</string>
+	<key>gridviewTierMomentum</key>
+	<string>binaryWithPattern</string>
+	<key>observerStructureCenter</key>
+	<string>mediaStateOpacity</string>
+	<key>reusableRectKind</key>
+	<string>themeAroundType</string>
+	<key>roleStageFormat</key>
+	<string>customizedOffsetSkewy</string>
+	<key>singletonKindInset</key>
+	<string>columnFlyweightAcceleration</string>
+</dict>
+</plist>

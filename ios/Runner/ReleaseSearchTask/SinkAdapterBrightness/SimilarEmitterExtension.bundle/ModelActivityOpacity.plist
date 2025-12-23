@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bulletMethodSpacing</key>
+	<string>criticalAllocatorDensity</string>
+	<key>effectFromOperation</key>
+	<string>opaqueCharacterRotation</string>
+	<key>gridviewAsProcess</key>
+	<string>layoutInStrategy</string>
+	<key>instructionAmongVariable</key>
+	<string>previewFrameworkBorder</string>
+	<key>timerWorkBorder</key>
+	<string>difficultFeatureTail</string>
+</dict>
+</plist>

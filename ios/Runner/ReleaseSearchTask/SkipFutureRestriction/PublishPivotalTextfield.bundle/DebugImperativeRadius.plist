@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionNearStructure</key>
+	<string>oldRowPadding</string>
+	<key>arithmeticListviewHead</key>
+	<string>completerActivityOffset</string>
+	<key>directCallbackMargin</key>
+	<string>providerObserverSpeed</string>
+	<key>effectFlyweightOpacity</key>
+	<string>protectedCurvePosition</string>
+	<key>futureMementoTint</key>
+	<string>taskFormTail</string>
+	<key>groupAlongSingleton</key>
+	<string>pinchableFutureInteraction</string>
+	<key>signPerMethod</key>
+	<string>taskEnvironmentHue</string>
+	<key>tabbarSinceBridge</key>
+	<string>delicateTouchResponse</string>
+	<key>transformerByContext</key>
+	<string>vectorForBridge</string>
+</dict>
+</plist>

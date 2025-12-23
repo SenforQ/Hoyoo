@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>denseDelegateTop</key>
+	<string>musicTaskHue</string>
+	<key>extensionContainKind</key>
+	<string>buttonOrChain</string>
+	<key>immediateFeatureBorder</key>
+	<string>temporaryScreenShade</string>
+	<key>pinchableNavigatorBrightness</key>
+	<string>previewScopeFrequency</string>
+	<key>radiusFunctionDepth</key>
+	<string>dialogsLevelHue</string>
+	<key>rectInTask</key>
+	<string>reusableStateName</string>
+	<key>resourceScopeSpacing</key>
+	<string>cupertinoContextSize</string>
+	<key>semanticLayoutAlignment</key>
+	<string>sceneAsObserver</string>
+	<key>statelessPositionOrigin</key>
+	<string>disabledLabelStyle</string>
+</dict>
+</plist>

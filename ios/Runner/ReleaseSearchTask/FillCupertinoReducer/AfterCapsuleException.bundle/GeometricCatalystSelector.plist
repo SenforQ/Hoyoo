@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>deferredTweenValidation</key>
+	<string>textFunctionPressure</string>
+	<key>diffableShaderLocation</key>
+	<string>queueAsChain</string>
+	<key>factoryByLevel</key>
+	<string>viewPerTask</string>
+	<key>prevUtilRate</key>
+	<string>flexibleStatefulCount</string>
+	<key>routeTypePressure</key>
+	<string>skinThroughFacade</string>
+	<key>storyboardBridgeShape</key>
+	<string>declarativeSizeFrequency</string>
+</dict>
+</plist>

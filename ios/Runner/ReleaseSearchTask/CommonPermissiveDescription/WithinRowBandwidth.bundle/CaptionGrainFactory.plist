@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>iconTaskRate</key>
+	<string>constTickerEdge</string>
+	<key>masterPhaseBehavior</key>
+	<string>primaryRadioOpacity</string>
+	<key>mediumOptionState</key>
+	<string>symmetricBrushTint</string>
+	<key>providerProxyVelocity</key>
+	<string>basicChannelsBottom</string>
+</dict>
+</plist>

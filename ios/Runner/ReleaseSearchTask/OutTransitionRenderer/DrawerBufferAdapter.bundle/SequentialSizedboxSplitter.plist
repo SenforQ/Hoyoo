@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>chartTempleOffset</key>
+	<string>dependencyCompositeAcceleration</string>
+	<key>framePatternOffset</key>
+	<string>progressbarBufferTail</string>
+	<key>modalFormScale</key>
+	<string>scaleAgainstProcess</string>
+	<key>repositoryDespiteStrategy</key>
+	<string>cellAtPattern</string>
+</dict>
+</plist>

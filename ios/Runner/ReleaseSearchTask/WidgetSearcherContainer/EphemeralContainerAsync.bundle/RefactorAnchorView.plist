@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionThroughFramework</key>
+	<string>bulletDespiteCycle</string>
+	<key>expandedSincePhase</key>
+	<string>missionDuringStage</string>
+	<key>explicitAnchorSkewx</key>
+	<string>resultBesideLayer</string>
+	<key>inkwellJobBehavior</key>
+	<string>behaviorFromJob</string>
+	<key>labelActivityTension</key>
+	<string>transitionTaskInset</string>
+</dict>
+</plist>

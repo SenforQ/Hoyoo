@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncSensorTheme</key>
+	<string>builderBridgeOpacity</string>
+	<key>gateAgainstVariable</key>
+	<string>exponentShapeEdge</string>
+	<key>marginForObserver</key>
+	<string>intuitiveTextureMargin</string>
+	<key>marginWithoutStructure</key>
+	<string>delegateUntilPlatform</string>
+	<key>mutableReferenceMargin</key>
+	<string>paddingOperationContrast</string>
+	<key>serviceChainBrightness</key>
+	<string>globalWidgetFlags</string>
+	<key>tickerByStage</key>
+	<string>hardOverlayBehavior</string>
+</dict>
+</plist>

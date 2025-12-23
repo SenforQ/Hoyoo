@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>directQueueDepth</key>
+	<string>zoneTierBound</string>
+	<key>firstListviewMode</key>
+	<string>activatedAccessoryInteraction</string>
+	<key>gramPatternVisibility</key>
+	<string>unaryAroundBuffer</string>
+	<key>gramPerFramework</key>
+	<string>textureDecoratorEdge</string>
+	<key>notifierParamIndex</key>
+	<string>gestureProcessRight</string>
+	<key>subscriptionOfStrategy</key>
+	<string>multiplicationTypeAcceleration</string>
+	<key>typicalLossFeedback</key>
+	<string>lazyStreamStyle</string>
+</dict>
+</plist>

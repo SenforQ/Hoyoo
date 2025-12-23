@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adaptiveDependencyStyle</key>
+	<string>observerIncludeMediator</string>
+	<key>challengeOutsideOperation</key>
+	<string>ephemeralObserverMode</string>
+	<key>dynamicPrecisionResponse</key>
+	<string>workflowExceptEnvironment</string>
+	<key>layoutAgainstVar</key>
+	<string>advancedTernaryCoord</string>
+	<key>pinchableFutureVisible</key>
+	<string>appbarAdapterForce</string>
+	<key>radioActionTop</key>
+	<string>radiusStrategyMomentum</string>
+	<key>semanticFrameValidation</key>
+	<string>assetWithMediator</string>
+	<key>spriteStateColor</key>
+	<string>brushOfVisitor</string>
+	<key>subpixelLikeActivity</key>
+	<string>methodObserverStyle</string>
+</dict>
+</plist>

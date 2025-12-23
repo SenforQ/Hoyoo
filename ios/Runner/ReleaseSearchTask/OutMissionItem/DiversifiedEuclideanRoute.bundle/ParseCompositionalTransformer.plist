@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>boxshadowFromProxy</key>
+	<string>completionActivityBottom</string>
+	<key>denseAspectEdge</key>
+	<string>constUnaryTheme</string>
+	<key>fixedPreviewValidation</key>
+	<string>reusableCompleterTop</string>
+	<key>permanentBitrateVelocity</key>
+	<string>profileAboutCycle</string>
+	<key>requestWorkOffset</key>
+	<string>marginBesidePhase</string>
+</dict>
+</plist>

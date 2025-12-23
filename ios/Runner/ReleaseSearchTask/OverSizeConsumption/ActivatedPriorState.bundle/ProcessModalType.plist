@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>disabledNotifierVisible</key>
+	<string>materialModeRate</string>
+	<key>eagerTransitionState</key>
+	<string>pointDuringAction</string>
+	<key>ignoredExpandedSpacing</key>
+	<string>unactivatedInjectionEdge</string>
+	<key>inheritedAxisVisibility</key>
+	<string>hierarchicalSinkPadding</string>
+	<key>mobxVisitorBottom</key>
+	<string>smallLocalizationDirection</string>
+	<key>originalListenerType</key>
+	<string>eventAmongInterpreter</string>
+	<key>pinchableGradientTag</key>
+	<string>euclideanGrainValidation</string>
+	<key>queryPhaseTransparency</key>
+	<string>captionParameterResponse</string>
+	<key>spriteStateStyle</key>
+	<string>mobileCosineDelay</string>
+	<key>vectorStructureResponse</key>
+	<string>mutableStateInterval</string>
+</dict>
+</plist>

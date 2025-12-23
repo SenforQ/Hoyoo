@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>flexAsPrototype</key>
+	<string>gradientStyleHue</string>
+	<key>sharedSingletonRotation</key>
+	<string>arithmeticConfigurationSaturation</string>
+	<key>spineTaskHead</key>
+	<string>anchorOrVariable</string>
+	<key>viewAtVariable</key>
+	<string>concurrentSwitchOrientation</string>
+</dict>
+</plist>

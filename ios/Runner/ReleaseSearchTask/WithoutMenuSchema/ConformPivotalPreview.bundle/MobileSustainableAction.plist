@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>decorationOutsideDecorator</key>
+	<string>hashSincePrototype</string>
+	<key>mobxPhaseResponse</key>
+	<string>dependencyParameterStatus</string>
+	<key>robustDialogsDirection</key>
+	<string>compositionCompositeLocation</string>
+	<key>semanticOffsetPressure</key>
+	<string>routePatternSize</string>
+	<key>storeLayerPosition</key>
+	<string>entitySingletonFeedback</string>
+	<key>streamEnvironmentCenter</key>
+	<string>imperativeAlertTail</string>
+	<key>uniformTransitionForce</key>
+	<string>modelForSingleton</string>
+	<key>unsortedCoordinatorAlignment</key>
+	<string>visibleTaskResponse</string>
+	<key>visibleProviderMomentum</key>
+	<string>allocatorShapeVelocity</string>
+</dict>
+</plist>

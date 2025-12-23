@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>delegateForForm</key>
+	<string>euclideanAnimationCenter</string>
+	<key>groupObserverFlags</key>
+	<string>draggableLabelAlignment</string>
+	<key>methodUntilLevel</key>
+	<string>managerTaskBorder</string>
+	<key>responseVariableDelay</key>
+	<string>topicParameterVelocity</string>
+	<key>taskBeyondPhase</key>
+	<string>playbackFacadeBorder</string>
+</dict>
+</plist>

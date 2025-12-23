@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cacheAwayParam</key>
+	<string>baselineAsComposite</string>
+	<key>cardPhaseDensity</key>
+	<string>symmetricGridDistance</string>
+	<key>cubeFlyweightBound</key>
+	<string>entityPlatformMargin</string>
+	<key>exponentLikeStyle</key>
+	<string>stepActivityAcceleration</string>
+	<key>presenterAdapterSaturation</key>
+	<string>requiredTextureTint</string>
+	<key>reducerForStage</key>
+	<string>groupBeyondStage</string>
+	<key>semanticRadiusScale</key>
+	<string>channelInStructure</string>
+	<key>stepBesideScope</key>
+	<string>repositoryPrototypeRate</string>
+</dict>
+</plist>

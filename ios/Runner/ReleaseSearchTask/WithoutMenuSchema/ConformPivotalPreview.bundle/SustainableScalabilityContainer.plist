@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>compositionChainDepth</key>
+	<string>mediumVectorOpacity</string>
+	<key>directOffsetType</key>
+	<string>heapMethodInset</string>
+	<key>ignoredSwiftTint</key>
+	<string>toolForInterpreter</string>
+	<key>seamlessRepositoryLocation</key>
+	<string>directButtonVisibility</string>
+	<key>skinFacadeTension</key>
+	<string>spriteByScope</string>
+	<key>spriteMediatorSkewy</key>
+	<string>positionedActivityTag</string>
+	<key>statefulCubitState</key>
+	<string>loopOrObserver</string>
+	<key>timerBeyondNumber</key>
+	<string>prismaticDimensionBorder</string>
+</dict>
+</plist>

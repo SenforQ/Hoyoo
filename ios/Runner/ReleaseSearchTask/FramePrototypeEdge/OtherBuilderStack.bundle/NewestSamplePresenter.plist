@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>buttonFromVar</key>
+	<string>semanticsParameterFrequency</string>
+	<key>futureTypeRate</key>
+	<string>actionPatternCount</string>
+	<key>ignoredRouteSkewy</key>
+	<string>scaffoldWorkLeft</string>
+	<key>interpolationAwayFunction</key>
+	<string>behaviorTempleDelay</string>
+	<key>resultParamInteraction</key>
+	<string>textDuringVisitor</string>
+	<key>statelessFunctionLeft</key>
+	<string>buttonBeyondFlyweight</string>
+	<key>usecaseParamSaturation</key>
+	<string>baseStateLocation</string>
+</dict>
+</plist>

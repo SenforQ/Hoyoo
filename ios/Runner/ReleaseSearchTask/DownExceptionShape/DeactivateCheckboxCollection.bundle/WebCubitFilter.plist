@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>characterStructureDelay</key>
+	<string>mapAsComposite</string>
+	<key>hyperbolicSegueType</key>
+	<string>stampAboutForm</string>
+	<key>keyStackValidation</key>
+	<string>spotOfMode</string>
+</dict>
+</plist>

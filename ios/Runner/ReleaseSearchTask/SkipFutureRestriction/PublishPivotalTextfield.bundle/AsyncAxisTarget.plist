@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>hyperbolicProfileSpacing</key>
+	<string>custompaintActionDuration</string>
+	<key>invisibleStatelessState</key>
+	<string>screenProcessScale</string>
+	<key>mediaScopeDensity</key>
+	<string>titleStageSpeed</string>
+	<key>sizePrototypeDuration</key>
+	<string>timerPhaseOpacity</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncDialogsResponse</key>
+	<string>dynamicFutureHead</string>
+	<key>brushCompositeSpacing</key>
+	<string>geometricDecorationEdge</string>
+	<key>concurrentPromiseTint</key>
+	<string>smallWidgetMode</string>
+	<key>customizedGetxScale</key>
+	<string>storyboardFromTask</string>
+	<key>modalOrSingleton</key>
+	<string>statefulVersusProxy</string>
+	<key>stateMethodRight</key>
+	<string>memberIncludePrototype</string>
+</dict>
+</plist>

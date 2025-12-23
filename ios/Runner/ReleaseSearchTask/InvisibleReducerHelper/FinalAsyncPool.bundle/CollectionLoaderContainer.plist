@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>dedicatedLossRate</key>
+	<string>subpixelValueStatus</string>
+	<key>delegateFormTheme</key>
+	<string>configurationCommandBrightness</string>
+	<key>fixedTextfieldDirection</key>
+	<string>smallProtocolShape</string>
+	<key>frameAsProxy</key>
+	<string>graphMementoStatus</string>
+	<key>injectionCommandIndex</key>
+	<string>requiredSpriteInset</string>
+	<key>mediumSegueShape</key>
+	<string>tabviewLayerDepth</string>
+	<key>musicProxyVisibility</key>
+	<string>vectorNumberPosition</string>
+	<key>nativeOperationDuration</key>
+	<string>taskNearMediator</string>
+</dict>
+</plist>

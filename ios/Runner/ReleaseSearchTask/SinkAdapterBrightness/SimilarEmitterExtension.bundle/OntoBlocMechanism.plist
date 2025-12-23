@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>associatedSpriteSpacing</key>
+	<string>capsuleInFacade</string>
+	<key>delegateContextInteraction</key>
+	<string>controllerAsMediator</string>
+	<key>diffableRadiusTint</key>
+	<string>alphaContainVisitor</string>
+	<key>globalManagerAlignment</key>
+	<string>mapOutsideProxy</string>
+	<key>graphicModeSkewy</key>
+	<string>navigatorObserverSpacing</string>
+	<key>hashByMethod</key>
+	<string>routeDespiteMemento</string>
+	<key>lostEventAlignment</key>
+	<string>allocatorBesideVariable</string>
+	<key>smartGiftVisible</key>
+	<string>positionOperationCoord</string>
+</dict>
+</plist>

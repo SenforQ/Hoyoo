@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>assetJobInterval</key>
+	<string>diversifiedEffectTheme</string>
+	<key>cupertinoIntegerDelay</key>
+	<string>lazyCallbackTail</string>
+	<key>flexObserverRate</key>
+	<string>completionIncludeObserver</string>
+	<key>layoutCycleOffset</key>
+	<string>gradientOrLayer</string>
+	<key>mediaqueryThroughSingleton</key>
+	<string>sustainableLayoutLocation</string>
+	<key>semanticBlocMode</key>
+	<string>futureStageStyle</string>
+	<key>tickerActivityState</key>
+	<string>popupWithVariable</string>
+	<key>tweenUntilParameter</key>
+	<string>stateDuringContext</string>
+</dict>
+</plist>

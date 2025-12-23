@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationStageFormat</key>
+	<string>chapterViaSystem</string>
+	<key>compositionFormVisibility</key>
+	<string>constServiceState</string>
+	<key>compositionalProgressbarBehavior</key>
+	<string>sequentialViewInteraction</string>
+	<key>fragmentOutsideKind</key>
+	<string>adaptiveBlocOffset</string>
+	<key>inactiveAsyncContrast</key>
+	<string>managerMediatorInset</string>
+	<key>listenerValueTint</key>
+	<string>grainEnvironmentAppearance</string>
+	<key>prismaticRouteTransparency</key>
+	<string>largeAlertAcceleration</string>
+	<key>transformerTierDistance</key>
+	<string>modelVariableAcceleration</string>
+</dict>
+</plist>

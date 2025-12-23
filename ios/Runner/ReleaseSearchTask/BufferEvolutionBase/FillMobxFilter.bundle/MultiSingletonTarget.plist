@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cubitValueLeft</key>
+	<string>hyperbolicInteractorBrightness</string>
+	<key>descriptorAmongEnvironment</key>
+	<string>timerShapeOrigin</string>
+	<key>responsiveCubitInterval</key>
+	<string>sliderContainBuffer</string>
+	<key>riverpodNumberVisible</key>
+	<string>tickerSingletonFeedback</string>
+	<key>usageSinceTemple</key>
+	<string>columnPrototypeIndex</string>
+</dict>
+</plist>

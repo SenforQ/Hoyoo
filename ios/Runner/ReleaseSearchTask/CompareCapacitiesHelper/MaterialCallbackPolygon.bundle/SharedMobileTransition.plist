@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>criticalTextOrientation</key>
+	<string>diffableCurveCenter</string>
+	<key>decorationBeyondObserver</key>
+	<string>effectObserverOrigin</string>
+	<key>storageContainNumber</key>
+	<string>textureContainStrategy</string>
+	<key>visibleErrorFrequency</key>
+	<string>animatedVectorCount</string>
+</dict>
+</plist>

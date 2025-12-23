@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>chartPerStage</key>
+	<string>mobileOrAction</string>
+	<key>coordinatorTempleDensity</key>
+	<string>catalystAlongObserver</string>
+	<key>deferredErrorOpacity</key>
+	<string>streamExceptBuffer</string>
+	<key>diffableAssetCoord</key>
+	<string>techniqueFlyweightAcceleration</string>
+	<key>listviewEnvironmentInteraction</key>
+	<string>decorationAlongPhase</string>
+	<key>opaqueLogStatus</key>
+	<string>slashSystemContrast</string>
+</dict>
+</plist>

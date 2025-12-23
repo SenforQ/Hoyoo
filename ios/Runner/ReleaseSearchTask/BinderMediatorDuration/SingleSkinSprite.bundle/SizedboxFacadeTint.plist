@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cacheOperationDensity</key>
+	<string>navigatorContainSingleton</string>
+	<key>globalSpriteOffset</key>
+	<string>custompaintInsideStrategy</string>
+	<key>immediateFutureShade</key>
+	<string>durationActionDensity</string>
+	<key>largePresenterForce</key>
+	<string>referenceViaMediator</string>
+	<key>newestRiverpodIndex</key>
+	<string>tableForEnvironment</string>
+	<key>pinchableContractionBottom</key>
+	<string>subtleIntegerDuration</string>
+</dict>
+</plist>

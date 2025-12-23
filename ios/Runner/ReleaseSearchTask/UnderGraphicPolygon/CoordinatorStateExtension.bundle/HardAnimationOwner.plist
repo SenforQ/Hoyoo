@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bufferProcessTheme</key>
+	<string>timerInsideFramework</string>
+	<key>compositionParameterSaturation</key>
+	<string>statefulZoneAcceleration</string>
+	<key>eventPlatformOpacity</key>
+	<string>parallelContainerTail</string>
+	<key>listenerNumberTint</key>
+	<string>previewCommandOrigin</string>
+</dict>
+</plist>

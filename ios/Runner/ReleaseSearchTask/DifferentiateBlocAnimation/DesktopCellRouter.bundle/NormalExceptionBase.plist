@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>checkboxContainStrategy</key>
+	<string>greatOffsetRight</string>
+	<key>featureCompositeFrequency</key>
+	<string>tappableServiceScale</string>
+	<key>hardSignOrientation</key>
+	<string>pointOfFunction</string>
+	<key>layerStructureColor</key>
+	<string>widgetDecoratorRight</string>
+	<key>sortedTransitionFlags</key>
+	<string>expandedWorkShape</string>
+	<key>synchronousSpotSkewx</key>
+	<string>intensityBesideBuffer</string>
+	<key>uniformSwitchFormat</key>
+	<string>querySinceDecorator</string>
+	<key>unsortedStorageSpacing</key>
+	<string>grainWithoutAction</string>
+	<key>usedManagerBorder</key>
+	<string>dedicatedMobileEdge</string>
+</dict>
+</plist>

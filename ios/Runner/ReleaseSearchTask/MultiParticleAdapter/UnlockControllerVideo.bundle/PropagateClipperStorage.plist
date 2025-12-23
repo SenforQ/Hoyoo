@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>columnWithoutActivity</key>
+	<string>factoryProxyStatus</string>
+	<key>inactiveStoreValidation</key>
+	<string>logDespiteOperation</string>
+	<key>mediumBatchTint</key>
+	<string>mutableEffectPressure</string>
+	<key>positionBufferDelay</key>
+	<string>skinChainScale</string>
+	<key>resilientGrainAppearance</key>
+	<string>builderContainInterpreter</string>
+	<key>secondRouteSkewx</key>
+	<string>tappableZoneInteraction</string>
+	<key>tabbarStageShape</key>
+	<string>nodeBridgePosition</string>
+	<key>taskAboutBuffer</key>
+	<string>intensityInterpreterCoord</string>
+</dict>
+</plist>

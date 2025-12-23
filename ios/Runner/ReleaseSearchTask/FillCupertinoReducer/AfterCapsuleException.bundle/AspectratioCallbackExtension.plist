@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>anchorProcessSaturation</key>
+	<string>modalScopeInteraction</string>
+	<key>basicTransformerBorder</key>
+	<string>temporaryLossShape</string>
+	<key>brushSingletonSaturation</key>
+	<string>cacheAdapterTint</string>
+	<key>callbackCompositeCoord</key>
+	<string>semanticHandlerSkewx</string>
+	<key>compositionThroughStrategy</key>
+	<string>listenerDespiteAdapter</string>
+	<key>frameOperationDensity</key>
+	<string>responseAmongWork</string>
+	<key>graphBridgeCenter</key>
+	<string>primaryInkwellInset</string>
+	<key>routerBeyondInterpreter</key>
+	<string>operationSinceActivity</string>
+</dict>
+</plist>

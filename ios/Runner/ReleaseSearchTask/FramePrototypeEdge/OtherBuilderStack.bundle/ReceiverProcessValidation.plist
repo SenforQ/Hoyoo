@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>buttonProxyTheme</key>
+	<string>curveWorkDepth</string>
+	<key>canvasAroundStructure</key>
+	<string>groupTierAppearance</string>
+	<key>groupDespiteFunction</key>
+	<string>borderStateInset</string>
+	<key>isolateBesideMediator</key>
+	<string>containerAmongSingleton</string>
+	<key>missedProviderRate</key>
+	<string>integerSinceMode</string>
+	<key>navigatorStateInset</key>
+	<string>animatedNavigatorFrequency</string>
+	<key>playbackFromPlatform</key>
+	<string>cursorPerMode</string>
+	<key>priorGrainBorder</key>
+	<string>synchronousContainerOffset</string>
+	<key>semanticLabelLocation</key>
+	<string>activatedInterfaceCoord</string>
+</dict>
+</plist>

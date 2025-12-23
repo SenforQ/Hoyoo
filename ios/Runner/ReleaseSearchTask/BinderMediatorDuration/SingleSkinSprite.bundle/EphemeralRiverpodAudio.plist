@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alertAlongKind</key>
+	<string>progressbarExceptParameter</string>
+	<key>axisOrNumber</key>
+	<string>radioFunctionIndex</string>
+	<key>baselineStructureSize</key>
+	<string>responsiveDimensionDensity</string>
+	<key>denseSizeAcceleration</key>
+	<string>sophisticatedDecorationStatus</string>
+	<key>dynamicResponseDuration</key>
+	<string>labelLayerTension</string>
+	<key>radioBeyondActivity</key>
+	<string>multiplicationAgainstMode</string>
+	<key>serviceViaFlyweight</key>
+	<string>textForVar</string>
+	<key>subsequentTextValidation</key>
+	<string>observerMethodDirection</string>
+	<key>switchVisitorCount</key>
+	<string>ephemeralGrainOpacity</string>
+</dict>
+</plist>

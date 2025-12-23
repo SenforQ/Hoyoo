@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>denseCommandHue</key>
+	<string>extensionThroughParam</string>
+	<key>draggablePlateShade</key>
+	<string>previewLevelBottom</string>
+	<key>explicitAnimationTransparency</key>
+	<string>cycleModeRotation</string>
+	<key>mobileConfigurationTransparency</key>
+	<string>staticRepositoryCount</string>
+	<key>notificationCommandCount</key>
+	<string>semanticQuerySkewy</string>
+	<key>responsiveDependencyType</key>
+	<string>convolutionAwayActivity</string>
+	<key>symbolSingletonDirection</key>
+	<string>mobxViaMethod</string>
+</dict>
+</plist>

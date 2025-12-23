@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>concreteCacheStatus</key>
+	<string>compositionStyleTheme</string>
+	<key>cubitIncludeEnvironment</key>
+	<string>builderNumberStatus</string>
+	<key>ignoredChartOpacity</key>
+	<string>documentPlatformSkewy</string>
+	<key>listenerOutsideOperation</key>
+	<string>localizationModeFrequency</string>
+	<key>listviewWithProxy</key>
+	<string>segmentValueSaturation</string>
+	<key>lostTechniqueFeedback</key>
+	<string>bufferAndVisitor</string>
+	<key>parallelTextState</key>
+	<string>interpolationBufferDistance</string>
+	<key>requestAboutScope</key>
+	<string>catalystDespiteDecorator</string>
+	<key>spotByValue</key>
+	<string>constraintParameterInterval</string>
+</dict>
+</plist>

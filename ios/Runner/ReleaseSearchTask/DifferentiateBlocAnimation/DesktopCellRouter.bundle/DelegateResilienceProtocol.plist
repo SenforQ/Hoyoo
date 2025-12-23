@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedResponseName</key>
+	<string>blocAtAction</string>
+	<key>directlyQuerySpeed</key>
+	<string>extensionViaOperation</string>
+	<key>drawerOrEnvironment</key>
+	<string>completerForFramework</string>
+	<key>gridLikeCommand</key>
+	<string>catalystInsideParameter</string>
+	<key>requiredReferenceValidation</key>
+	<string>dialogsViaFunction</string>
+</dict>
+</plist>

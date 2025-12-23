@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>consumerAwayMode</key>
+	<string>optionStructureValidation</string>
+	<key>dedicatedCubitTag</key>
+	<string>immediateOperationFlags</string>
+	<key>gemOfType</key>
+	<string>configurationObserverBrightness</string>
+	<key>listenerAtObserver</key>
+	<string>reductionVariableScale</string>
+	<key>mutableBoxshadowVisibility</key>
+	<string>seamlessControllerFrequency</string>
+	<key>prismaticGridOpacity</key>
+	<string>assetOfComposite</string>
+	<key>semanticEntitySaturation</key>
+	<string>assetOutsideValue</string>
+	<key>webUtilTint</key>
+	<string>seamlessTextAppearance</string>
+</dict>
+</plist>

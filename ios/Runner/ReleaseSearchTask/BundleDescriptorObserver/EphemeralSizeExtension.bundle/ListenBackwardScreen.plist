@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>hyperbolicWidgetFeedback</key>
+	<string>compositionSystemDuration</string>
+	<key>indicatorOrScope</key>
+	<string>interpolationParameterTint</string>
+	<key>injectionParameterCenter</key>
+	<string>firstCompleterResponse</string>
+	<key>localSwitchTop</key>
+	<string>displayableViewResponse</string>
+	<key>modalLevelOpacity</key>
+	<string>axisAtVariable</string>
+	<key>newestIsolateValidation</key>
+	<string>catalystInVar</string>
+	<key>opaqueGridHue</key>
+	<string>alignmentContextBrightness</string>
+	<key>queueByAdapter</key>
+	<string>frameBufferMomentum</string>
+</dict>
+</plist>

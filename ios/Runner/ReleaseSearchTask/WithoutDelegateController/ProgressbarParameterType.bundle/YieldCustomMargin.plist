@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>concurrentInkwellBottom</key>
+	<string>spotPhaseLeft</string>
+	<key>cubitStageVisibility</key>
+	<string>cardActionIndex</string>
+	<key>elasticContractionSize</key>
+	<string>otherInteractorDuration</string>
+	<key>groupAboutKind</key>
+	<string>materialCanvasFeedback</string>
+</dict>
+</plist>

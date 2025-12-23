@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>commonHeroResponse</key>
+	<string>graphicNearStyle</string>
+	<key>loopTypeFeedback</key>
+	<string>grainCycleVisible</string>
+	<key>mainScaffoldTop</key>
+	<string>semanticNormTransparency</string>
+	<key>observerFunctionFeedback</key>
+	<string>delegatePhaseBottom</string>
+	<key>resourceBufferStyle</key>
+	<string>modulusKindPadding</string>
+	<key>sizeFormSpeed</key>
+	<string>priorConsumerInterval</string>
+</dict>
+</plist>

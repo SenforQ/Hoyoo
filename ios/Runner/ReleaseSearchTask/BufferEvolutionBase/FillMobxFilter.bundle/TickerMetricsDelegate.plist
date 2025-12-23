@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>factoryFormBound</key>
+	<string>finalSensorInterval</string>
+	<key>overlayFunctionTail</key>
+	<string>webAppbarBound</string>
+	<key>progressbarLevelInterval</key>
+	<string>decorationThroughStyle</string>
+	<key>responsiveCaptionDirection</key>
+	<string>gestureDuringInterpreter</string>
+	<key>rowByStrategy</key>
+	<string>layoutAlongFramework</string>
+	<key>sensorVersusComposite</key>
+	<string>interpolationAtStrategy</string>
+</dict>
+</plist>

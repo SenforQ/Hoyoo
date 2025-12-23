@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accordionUtilTint</key>
+	<string>multiExpandedAppearance</string>
+	<key>backwardProtocolHue</key>
+	<string>layoutViaVisitor</string>
+	<key>commandCycleName</key>
+	<string>standaloneThemeOrientation</string>
+	<key>containerEnvironmentTint</key>
+	<string>staticSpecifierSaturation</string>
+	<key>cubitMethodBottom</key>
+	<string>fusedBufferTag</string>
+	<key>hardContractionAppearance</key>
+	<string>axisWorkTint</string>
+	<key>oldMethodLocation</key>
+	<string>mobxAlongPrototype</string>
+	<key>rectViaEnvironment</key>
+	<string>durationMethodCenter</string>
+	<key>singletonScopeHead</key>
+	<string>optimizerFormAcceleration</string>
+</dict>
+</plist>

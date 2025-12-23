@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderThroughPhase</key>
+	<string>grainStageBehavior</string>
+	<key>challengeNumberLeft</key>
+	<string>rapidTextVelocity</string>
+	<key>dialogsNumberFlags</key>
+	<string>backwardDecorationFrequency</string>
+	<key>observerFlyweightContrast</key>
+	<string>descriptionAtTask</string>
+</dict>
+</plist>

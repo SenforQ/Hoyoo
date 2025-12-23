@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alertByFramework</key>
+	<string>sessionFromSystem</string>
+	<key>composableResponseSkewy</key>
+	<string>ternaryByVisitor</string>
+	<key>fusedChannelRight</key>
+	<string>movementPlatformPadding</string>
+	<key>oldDependencyIndex</key>
+	<string>robustCoordinatorPadding</string>
+	<key>radiusInsideMemento</key>
+	<string>animatedResourceScale</string>
+	<key>rowScopeFlags</key>
+	<string>labelCompositeSize</string>
+	<key>secondBuilderAppearance</key>
+	<string>geometricTabviewValidation</string>
+</dict>
+</plist>

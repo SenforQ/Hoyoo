@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>arithmeticSingletonCenter</key>
+	<string>draggableOperationCount</string>
+	<key>borderFromCycle</key>
+	<string>discardedAnimationEdge</string>
+	<key>constraintOfActivity</key>
+	<string>operationAmongScope</string>
+	<key>rapidResponseFlags</key>
+	<string>unsortedDelegateMargin</string>
+</dict>
+</plist>

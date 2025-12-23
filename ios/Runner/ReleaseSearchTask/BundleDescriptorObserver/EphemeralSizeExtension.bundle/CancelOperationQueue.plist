@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>exceptionOrPattern</key>
+	<string>columnAwayShape</string>
+	<key>gateMediatorDensity</key>
+	<string>layerBridgeBorder</string>
+	<key>graphPerMethod</key>
+	<string>requestBufferFlags</string>
+	<key>liteSpecifierHead</key>
+	<string>interactorActionStatus</string>
+	<key>parallelOverlayStyle</key>
+	<string>tappableGridInset</string>
+	<key>significantSceneColor</key>
+	<string>cycleAtLayer</string>
+	<key>usageProcessAppearance</key>
+	<string>notifierShapeForce</string>
+</dict>
+</plist>

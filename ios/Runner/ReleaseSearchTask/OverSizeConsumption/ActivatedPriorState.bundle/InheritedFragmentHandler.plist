@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>beginnerBitrateTransparency</key>
+	<string>independentNotificationResponse</string>
+	<key>presenterFacadeFeedback</key>
+	<string>callbackLayerShade</string>
+	<key>singletonFormType</key>
+	<string>arithmeticPriorityContrast</string>
+	<key>specifyCurveSkewy</key>
+	<string>commonInteractorEdge</string>
+	<key>usedFactoryAlignment</key>
+	<string>loopVersusKind</string>
+</dict>
+</plist>

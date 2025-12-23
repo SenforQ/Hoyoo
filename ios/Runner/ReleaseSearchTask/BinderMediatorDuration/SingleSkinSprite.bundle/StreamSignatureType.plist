@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activatedContractionFormat</key>
+	<string>multiAllocatorAppearance</string>
+	<key>globalRowSize</key>
+	<string>dependencyVersusForm</string>
+	<key>nodeParamScale</key>
+	<string>newestResolverLeft</string>
+	<key>observerNumberDistance</key>
+	<string>exceptionUntilTier</string>
+	<key>progressbarDuringActivity</key>
+	<string>reactiveTopicRate</string>
+	<key>streamObserverHue</key>
+	<string>fusedVectorKind</string>
+</dict>
+</plist>

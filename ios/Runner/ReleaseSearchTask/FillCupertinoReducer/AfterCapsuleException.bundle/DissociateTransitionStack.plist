@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asynchronousStoryboardRate</key>
+	<string>intensityAlongAdapter</string>
+	<key>behaviorAtProxy</key>
+	<string>queueDuringContext</string>
+	<key>declarativeSpotEdge</key>
+	<string>signMethodHead</string>
+	<key>robustTouchDelay</key>
+	<string>chapterViaMemento</string>
+	<key>viewThroughActivity</key>
+	<string>sizeFlyweightTail</string>
+</dict>
+</plist>

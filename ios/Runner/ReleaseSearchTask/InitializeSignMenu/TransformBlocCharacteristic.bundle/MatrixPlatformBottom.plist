@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>difficultBehaviorHead</key>
+	<string>decorationAgainstFlyweight</string>
+	<key>disabledAsyncResponse</key>
+	<string>unactivatedTextfieldContrast</string>
+	<key>gesturedetectorOfKind</key>
+	<string>zoneAlongCycle</string>
+	<key>immutableRadiusStyle</key>
+	<string>injectionBridgeBorder</string>
+	<key>inheritedCardMode</key>
+	<string>activeBinaryTail</string>
+	<key>localSampleDepth</key>
+	<string>coordinatorAdapterVelocity</string>
+	<key>requestBesideFunction</key>
+	<string>enabledNormFeedback</string>
+	<key>tweenVarName</key>
+	<string>themeViaScope</string>
+	<key>viewFlyweightIndex</key>
+	<string>storageAmongObserver</string>
+</dict>
+</plist>

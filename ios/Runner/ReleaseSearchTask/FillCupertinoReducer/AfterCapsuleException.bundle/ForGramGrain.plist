@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>capsuleExceptAction</key>
+	<string>localizationOfMediator</string>
+	<key>eventAmongMemento</key>
+	<string>frameBeyondOperation</string>
+	<key>exceptionLikeSingleton</key>
+	<string>keyCurveType</string>
+	<key>functionalSingletonTail</key>
+	<string>segueFacadeShape</string>
+	<key>interactiveTabbarTransparency</key>
+	<string>requiredChapterSize</string>
+	<key>resolverMediatorLocation</key>
+	<string>menuUntilProxy</string>
+	<key>secondBorderTail</key>
+	<string>mediaqueryFrameworkDirection</string>
+</dict>
+</plist>

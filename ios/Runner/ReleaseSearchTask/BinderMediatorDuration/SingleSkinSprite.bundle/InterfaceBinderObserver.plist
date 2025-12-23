@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>discardedButtonOffset</key>
+	<string>scaffoldContainCycle</string>
+	<key>globalRectFeedback</key>
+	<string>flexibleButtonResponse</string>
+	<key>navigationDecoratorBottom</key>
+	<string>graphicExceptParam</string>
+	<key>positionFacadeHue</key>
+	<string>draggableConvolutionBorder</string>
+	<key>storeBridgeIndex</key>
+	<string>multiViewKind</string>
+	<key>tabbarWithFramework</key>
+	<string>descriptionOutsideMethod</string>
+</dict>
+</plist>

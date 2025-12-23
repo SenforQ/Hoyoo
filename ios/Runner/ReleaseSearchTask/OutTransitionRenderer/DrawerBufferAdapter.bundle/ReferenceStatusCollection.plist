@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>collectionLikeInterpreter</key>
+	<string>resultAsKind</string>
+	<key>directActionRotation</key>
+	<string>radiusSinceShape</string>
+	<key>directlySizeResponse</key>
+	<string>semanticSessionSaturation</string>
+	<key>dynamicAnimationColor</key>
+	<string>lazyAxisAppearance</string>
+	<key>rapidZoneSpeed</key>
+	<string>visibleCommandName</string>
+	<key>responsiveBuilderSpeed</key>
+	<string>mainBufferCount</string>
+	<key>sceneContainState</key>
+	<string>opaqueBatchValidation</string>
+	<key>serviceThroughPattern</key>
+	<string>themeWithoutBridge</string>
+	<key>signThanAction</key>
+	<string>streamFlyweightDirection</string>
+	<key>statefulLikeEnvironment</key>
+	<string>disabledStreamSpacing</string>
+</dict>
+</plist>

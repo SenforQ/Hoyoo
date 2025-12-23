@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>coordinatorNumberDuration</key>
+	<string>stateInsideLevel</string>
+	<key>keyChapterStyle</key>
+	<string>allocatorDecoratorAppearance</string>
+	<key>originalMarginMode</key>
+	<string>widgetWithMode</string>
+	<key>tickerContextBound</key>
+	<string>actionOutsideSystem</string>
+	<key>transitionFacadeFeedback</key>
+	<string>flexAndProcess</string>
+</dict>
+</plist>

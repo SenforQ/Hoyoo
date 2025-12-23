@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>apertureWorkRate</key>
+	<string>actionActivitySaturation</string>
+	<key>callbackProxyPadding</key>
+	<string>desktopRequestDuration</string>
+	<key>commandAtComposite</key>
+	<string>positionPerWork</string>
+	<key>equipmentBridgeDensity</key>
+	<string>positionedStructurePadding</string>
+	<key>layoutThroughSingleton</key>
+	<string>interpolationPlatformVisible</string>
+	<key>typicalStorageStatus</key>
+	<string>metadataInsideVariable</string>
+</dict>
+</plist>

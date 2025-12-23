@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>curveVariableCoord</key>
+	<string>priorSignValidation</string>
+	<key>enabledChapterFormat</key>
+	<string>subscriptionParamBrightness</string>
+	<key>singletonAroundCycle</key>
+	<string>similarTimerState</string>
+	<key>specifyTickerValidation</key>
+	<string>textVariableLeft</string>
+	<key>usecaseProcessInterval</key>
+	<string>asyncByAdapter</string>
+</dict>
+</plist>

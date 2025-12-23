@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>rapidStreamBrightness</key>
+	<string>queueVariableTransparency</string>
+	<key>sophisticatedModelTransparency</key>
+	<string>logarithmAgainstForm</string>
+	<key>spriteTypeType</key>
+	<string>queueAndActivity</string>
+</dict>
+</plist>

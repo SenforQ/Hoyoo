@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>capacitiesActivityStyle</key>
+	<string>checkboxFunctionSpeed</string>
+	<key>cartesianResourceBound</key>
+	<string>semanticResultDuration</string>
+	<key>composableGrayscaleFrequency</key>
+	<string>buttonPlatformOpacity</string>
+	<key>curveSystemMargin</key>
+	<string>progressbarOrInterpreter</string>
+	<key>futureSystemInterval</key>
+	<string>blocChainOffset</string>
+	<key>groupDuringJob</key>
+	<string>providerValueDistance</string>
+	<key>threadAlongFunction</key>
+	<string>missedDurationRotation</string>
+	<key>viewTaskDensity</key>
+	<string>composableProjectionStyle</string>
+	<key>zoneStyleTag</key>
+	<string>labelAsFacade</string>
+</dict>
+</plist>

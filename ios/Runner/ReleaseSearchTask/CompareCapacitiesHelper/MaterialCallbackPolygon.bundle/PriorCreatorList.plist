@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>dedicatedInterfaceLocation</key>
+	<string>dedicatedTangentValidation</string>
+	<key>deferredReducerStyle</key>
+	<string>disabledModulusDensity</string>
+	<key>functionalPrecisionSkewy</key>
+	<string>invisibleBaselineName</string>
+	<key>graphicByMethod</key>
+	<string>sineAlongFunction</string>
+	<key>optimizerPerMode</key>
+	<string>constProjectTint</string>
+	<key>projectionAsOperation</key>
+	<string>eagerArithmeticSpeed</string>
+	<key>textureEnvironmentContrast</key>
+	<string>batchModeAppearance</string>
+</dict>
+</plist>

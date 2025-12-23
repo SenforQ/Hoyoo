@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>globalDecorationTransparency</key>
+	<string>mediaModeAppearance</string>
+	<key>gramFromFramework</key>
+	<string>secondButtonTail</string>
+	<key>intensityVersusMediator</key>
+	<string>subsequentNotificationFormat</string>
+	<key>tickerBesideActivity</key>
+	<string>eventShapeForce</string>
+	<key>vectorParameterState</key>
+	<string>routeActionShape</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedServiceOrientation</key>
+	<string>sizeBeyondScope</string>
+	<key>cubitAndTemple</key>
+	<string>explicitOperationStyle</string>
+	<key>dedicatedBuilderAlignment</key>
+	<string>reusablePlaybackAcceleration</string>
+	<key>effectOrTier</key>
+	<string>imageObserverVisible</string>
+	<key>equipmentSingletonPressure</key>
+	<string>mobileSemanticsDuration</string>
+	<key>futureOperationType</key>
+	<string>blocPhaseDelay</string>
+	<key>geometricStoreAppearance</key>
+	<string>lossDecoratorSaturation</string>
+	<key>responseBridgeDelay</key>
+	<string>usedAnimationTheme</string>
+	<key>stampIncludeState</key>
+	<string>pinchableIconSpacing</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>challengeUntilFlyweight</key>
+	<string>modalSystemSaturation</string>
+	<key>delegateStrategyState</key>
+	<string>layoutBridgeOrientation</string>
+	<key>gemFlyweightDirection</key>
+	<string>paddingByNumber</string>
+	<key>localBatchBehavior</key>
+	<string>providerNumberDensity</string>
+	<key>sceneThroughBuffer</key>
+	<string>characterContainTier</string>
+</dict>
+</plist>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alertMediatorSaturation</key>
+	<string>screenAsPattern</string>
+	<key>delegateLevelOrientation</key>
+	<string>storeWorkBrightness</string>
+	<key>difficultContainerForce</key>
+	<string>nibAboutStyle</string>
+	<key>displayableDialogsTension</key>
+	<string>dependencyNumberDelay</string>
+	<key>listenerWithType</key>
+	<string>bitrateProxyDuration</string>
+	<key>navigatorContainChain</key>
+	<string>widgetFormCoord</string>
+	<key>prevAnimatedcontainerDistance</key>
+	<string>customTickerForce</string>
+	<key>riverpodFrameworkContrast</key>
+	<string>popupActivitySize</string>
+</dict>
+</plist>

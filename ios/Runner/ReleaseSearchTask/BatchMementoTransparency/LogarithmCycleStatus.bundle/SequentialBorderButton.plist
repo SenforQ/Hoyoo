@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>builderThroughComposite</key>
+	<string>chartByTask</string>
+	<key>durationLikeVisitor</key>
+	<string>gemAndTask</string>
+	<key>normalHistogramLocation</key>
+	<string>geometricNodeSkewy</string>
+	<key>rowPerProcess</key>
+	<string>standalonePageviewStyle</string>
+</dict>
+</plist>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>declarativeGramMode</key>
+	<string>reactiveUsecaseMode</string>
+	<key>declarativeResultBehavior</key>
+	<string>batchContextCenter</string>
+	<key>modalDespiteType</key>
+	<string>entropySystemSpeed</string>
+	<key>pointAgainstContext</key>
+	<string>liteConsumerTop</string>
+	<key>progressbarAboutDecorator</key>
+	<string>lossAdapterSkewy</string>
+	<key>staticSpriteDepth</key>
+	<string>beginnerAppbarIndex</string>
+</dict>
+</plist>

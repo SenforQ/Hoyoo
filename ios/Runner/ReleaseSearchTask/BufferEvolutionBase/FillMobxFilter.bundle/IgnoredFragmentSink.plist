@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>blocOrObserver</key>
+	<string>gestureInterpreterRight</string>
+	<key>configurationFromVisitor</key>
+	<string>compositionalPreviewType</string>
+	<key>frameParameterRotation</key>
+	<string>ephemeralStorageDirection</string>
+	<key>resizableGroupIndex</key>
+	<string>routeWorkTag</string>
+</dict>
+</plist>

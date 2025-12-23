@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activeListviewAlignment</key>
+	<string>bufferContextShape</string>
+	<key>disabledResultTransparency</key>
+	<string>tableAgainstSingleton</string>
+	<key>fusedQueueShade</key>
+	<string>materialIntensityAlignment</string>
+	<key>interactiveTextForce</key>
+	<string>sliderMementoSkewy</string>
+	<key>iterativeSliderSpacing</key>
+	<string>marginAboutVar</string>
+	<key>operationContextPressure</key>
+	<string>indicatorViaProcess</string>
+</dict>
+</plist>

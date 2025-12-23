@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bitrateDespiteBridge</key>
+	<string>gridviewProxyVelocity</string>
+	<key>borderActionBehavior</key>
+	<string>cacheLevelDelay</string>
+	<key>drawerPhaseTag</key>
+	<string>pinchableSliderAppearance</string>
+	<key>gesturedetectorParameterStyle</key>
+	<string>methodAndParam</string>
+	<key>inkwellVersusPlatform</key>
+	<string>sizeAndPlatform</string>
+	<key>mobileTransitionSkewy</key>
+	<string>consumerFunctionInteraction</string>
+	<key>providerAgainstTask</key>
+	<string>tensorSegueCenter</string>
+	<key>remainderContainEnvironment</key>
+	<string>rectVisitorOrientation</string>
+</dict>
+</plist>

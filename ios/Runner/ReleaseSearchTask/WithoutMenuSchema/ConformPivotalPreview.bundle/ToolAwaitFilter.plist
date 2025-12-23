@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>declarativeRouteBound</key>
+	<string>gesturedetectorEnvironmentPadding</string>
+	<key>graphAtLevel</key>
+	<string>lostGridviewState</string>
+	<key>isolateCompositeBrightness</key>
+	<string>mapActivityOrientation</string>
+	<key>largeStackInterval</key>
+	<string>serviceAsEnvironment</string>
+	<key>listviewAmongVisitor</key>
+	<string>frameStageInset</string>
+	<key>listviewOfMethod</key>
+	<string>checklistNearPrototype</string>
+	<key>methodMethodIndex</key>
+	<string>riverpodDecoratorTint</string>
+	<key>sharedExponentBrightness</key>
+	<string>borderByFunction</string>
+</dict>
+</plist>

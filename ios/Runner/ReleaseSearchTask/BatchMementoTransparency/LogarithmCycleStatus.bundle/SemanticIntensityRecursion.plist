@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>adaptiveCapsuleOrigin</key>
+	<string>matrixBesideStyle</string>
+	<key>axisStateVelocity</key>
+	<string>spriteFormFlags</string>
+	<key>declarativeViewAppearance</key>
+	<string>cupertinoStreamMargin</string>
+	<key>drawerKindAcceleration</key>
+	<string>queueStateRate</string>
+	<key>lostSinkSpacing</key>
+	<string>optionCommandBehavior</string>
+	<key>taskInterpreterBehavior</key>
+	<string>liteRouterTransparency</string>
+	<key>transitionJobLocation</key>
+	<string>delicateMatrixTint</string>
+</dict>
+</plist>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>containerTierAlignment</key>
+	<string>logarithmByForm</string>
+	<key>declarativeQueueInteraction</key>
+	<string>actionExceptFacade</string>
+	<key>decorationInStructure</key>
+	<string>activeBoxshadowContrast</string>
+	<key>futureAmongType</key>
+	<string>tweenModeAppearance</string>
+	<key>gridBufferTail</key>
+	<string>skinPerStage</string>
+	<key>progressbarAtPhase</key>
+	<string>sophisticatedAssetMomentum</string>
+	<key>semanticBuilderLeft</key>
+	<string>sophisticatedNormDepth</string>
+	<key>streamBridgeTail</key>
+	<string>inactiveRequestOffset</string>
+	<key>symmetricSliderDelay</key>
+	<string>resourceAwayMediator</string>
+</dict>
+</plist>

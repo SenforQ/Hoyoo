@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncBufferCount</key>
+	<string>queryFrameworkCount</string>
+	<key>hierarchicalSingletonInteraction</key>
+	<string>switchInState</string>
+	<key>ignoredTaskOrigin</key>
+	<string>sharedMasterHead</string>
+	<key>iterativeWidgetTint</key>
+	<string>movementSystemOrigin</string>
+	<key>mainQueryName</key>
+	<string>stackOfVariable</string>
+	<key>routerOutsidePattern</key>
+	<string>responsiveMapInterval</string>
+	<key>uniformGridviewSize</key>
+	<string>functionalControllerHead</string>
+</dict>
+</plist>

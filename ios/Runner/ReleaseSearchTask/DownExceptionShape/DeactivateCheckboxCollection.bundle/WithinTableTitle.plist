@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>consumerPrototypeBehavior</key>
+	<string>vectorVersusWork</string>
+	<key>containerPerVisitor</key>
+	<string>reusableSingletonBehavior</string>
+	<key>coordinatorStyleRate</key>
+	<string>nodeCommandMode</string>
+	<key>entropyFrameworkMomentum</key>
+	<string>disabledVariantFlags</string>
+	<key>handlerStyleScale</key>
+	<string>streamAboutEnvironment</string>
+	<key>inactiveModulusPressure</key>
+	<string>primaryRemainderRight</string>
+	<key>playbackShapeOffset</key>
+	<string>fragmentAlongAction</string>
+</dict>
+</plist>

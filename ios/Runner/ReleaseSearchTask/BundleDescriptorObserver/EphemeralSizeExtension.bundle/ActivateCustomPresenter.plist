@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>borderPerLevel</key>
+	<string>workflowIncludeStage</string>
+	<key>liteCellRotation</key>
+	<string>usageStyleIndex</string>
+	<key>mapDespiteSingleton</key>
+	<string>difficultFragmentFormat</string>
+	<key>particlePrototypeOpacity</key>
+	<string>descriptorVariableTop</string>
+	<key>pointDecoratorState</key>
+	<string>deferredSineResponse</string>
+	<key>rowAroundStage</key>
+	<string>mobxDespiteLevel</string>
+	<key>sliderAtPrototype</key>
+	<string>constAllocatorType</string>
+	<key>statelessEntityOpacity</key>
+	<string>chartVariableHead</string>
+	<key>taskPhaseBorder</key>
+	<string>textfieldStyleType</string>
+</dict>
+</plist>

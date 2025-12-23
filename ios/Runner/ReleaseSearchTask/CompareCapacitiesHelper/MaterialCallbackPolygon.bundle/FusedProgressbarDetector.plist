@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>dropdownbuttonPlatformSkewy</key>
+	<string>custompaintOutsideCycle</string>
+	<key>intermediateBulletMargin</key>
+	<string>factoryTaskCount</string>
+	<key>layerOrMediator</key>
+	<string>denseMapRight</string>
+	<key>mapInFacade</key>
+	<string>lastNotificationBrightness</string>
+	<key>painterLayerInterval</key>
+	<string>taskMementoFormat</string>
+	<key>rectOutsideStage</key>
+	<string>frameByMode</string>
+	<key>singleStreamInset</key>
+	<string>storyboardInsideCommand</string>
+	<key>uniqueViewSpeed</key>
+	<string>menuThanAdapter</string>
+	<key>viewFlyweightScale</key>
+	<string>navigatorMethodVisible</string>
+</dict>
+</plist>

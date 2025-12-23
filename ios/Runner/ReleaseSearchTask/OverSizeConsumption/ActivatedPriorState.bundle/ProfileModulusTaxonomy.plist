@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appbarFormBottom</key>
+	<string>scaffoldFacadeShade</string>
+	<key>containerNearState</key>
+	<string>indicatorSingletonInteraction</string>
+	<key>controllerOrStrategy</key>
+	<string>gridLikeEnvironment</string>
+	<key>featureKindShade</key>
+	<string>invisibleCapsuleSize</string>
+</dict>
+</plist>

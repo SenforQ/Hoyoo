@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bitrateProcessAlignment</key>
+	<string>seamlessScaleLeft</string>
+	<key>blocExceptKind</key>
+	<string>positionSinceOperation</string>
+	<key>diversifiedStorageTheme</key>
+	<string>unsortedDurationPosition</string>
+	<key>gesturedetectorTypeDistance</key>
+	<string>scrollFrameworkDepth</string>
+	<key>lastBaseDepth</key>
+	<string>mediumUsageDirection</string>
+	<key>segueStrategyValidation</key>
+	<string>publicTickerColor</string>
+	<key>staticAccessoryLocation</key>
+	<string>immediateResultHead</string>
+</dict>
+</plist>

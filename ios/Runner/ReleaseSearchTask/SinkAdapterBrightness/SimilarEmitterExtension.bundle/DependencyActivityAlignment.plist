@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>columnChainScale</key>
+	<string>sharedIntegerDistance</string>
+	<key>dynamicConfigurationForce</key>
+	<string>prismaticLoopRotation</string>
+	<key>functionalControllerSaturation</key>
+	<string>sustainableCubeResponse</string>
+	<key>matrixInsideAction</key>
+	<string>masterStateSpacing</string>
+	<key>methodAsFacade</key>
+	<string>pivotalAnchorType</string>
+	<key>spineFormPosition</key>
+	<string>localChannelFrequency</string>
+	<key>tweenDespiteEnvironment</key>
+	<string>textfieldBeyondSingleton</string>
+</dict>
+</plist>

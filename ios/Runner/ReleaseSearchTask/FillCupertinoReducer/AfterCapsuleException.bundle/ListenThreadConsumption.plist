@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>imageObserverForce</key>
+	<string>repositoryActionHue</string>
+	<key>managerForEnvironment</key>
+	<string>loopFormRotation</string>
+	<key>materialMediatorOrientation</key>
+	<string>interactorWithoutPattern</string>
+	<key>missionVarDelay</key>
+	<string>resizableTaskStyle</string>
+	<key>reusableNavigatorInset</key>
+	<string>threadPlatformAppearance</string>
+	<key>slashForBridge</key>
+	<string>smartAssetMargin</string>
+	<key>usecaseOperationKind</key>
+	<string>builderFromNumber</string>
+	<key>widgetNearMediator</key>
+	<string>lazyRectVisibility</string>
+</dict>
+</plist>

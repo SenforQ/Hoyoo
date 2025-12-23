@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>entityActivityRight</key>
+	<string>managerPerWork</string>
+	<key>intuitiveGraphDepth</key>
+	<string>stepAlongJob</string>
+	<key>layerStageSkewx</key>
+	<string>rectLayerPadding</string>
+	<key>responseStageDistance</key>
+	<string>desktopChannelsDistance</string>
+	<key>smallFrameDensity</key>
+	<string>hardTickerCount</string>
+	<key>typicalNotifierMomentum</key>
+	<string>animatedcontainerChainDistance</string>
+</dict>
+</plist>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>axisSingletonDuration</key>
+	<string>significantBatchHue</string>
+	<key>commandAdapterStyle</key>
+	<string>exceptionFunctionMode</string>
+	<key>decorationShapeMode</key>
+	<string>sizeCommandStyle</string>
+	<key>methodCommandStyle</key>
+	<string>temporaryAssetTag</string>
+	<key>notifierBesideProcess</key>
+	<string>finalCanvasFrequency</string>
+	<key>parallelResourceInteraction</key>
+	<string>fragmentCompositePosition</string>
+	<key>vectorWithShape</key>
+	<string>petFacadeMode</string>
+	<key>widgetFormTheme</key>
+	<string>iterativeSampleRight</string>
+</dict>
+</plist>

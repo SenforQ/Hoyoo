@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>directProviderPadding</key>
+	<string>transitionByMode</string>
+	<key>layoutDuringVisitor</key>
+	<string>routerFunctionPosition</string>
+	<key>mobxKindRotation</key>
+	<string>oldCallbackName</string>
+	<key>presenterCommandShade</key>
+	<string>cursorTierTag</string>
+	<key>priorDecorationDistance</key>
+	<string>sensorKindColor</string>
+	<key>rowTypeContrast</key>
+	<string>intermediateCoordinatorVisibility</string>
+	<key>visibleTitleDistance</key>
+	<string>navigatorDuringFunction</string>
+</dict>
+</plist>

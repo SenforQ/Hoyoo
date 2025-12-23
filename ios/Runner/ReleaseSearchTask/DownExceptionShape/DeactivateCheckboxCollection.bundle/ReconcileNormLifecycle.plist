@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asynchronousRequestOrientation</key>
+	<string>concurrentActionForce</string>
+	<key>bulletAsBridge</key>
+	<string>keySubpixelEdge</string>
+	<key>decorationActionDepth</key>
+	<string>oldEffectInteraction</string>
+	<key>descriptorInsideStyle</key>
+	<string>decorationTaskState</string>
+	<key>durationAdapterSpacing</key>
+	<string>mobileSizeSkewy</string>
+	<key>firstDelegateType</key>
+	<string>disabledSubpixelOpacity</string>
+	<key>interfacePatternRate</key>
+	<string>typicalMapPressure</string>
+	<key>modelObserverName</key>
+	<string>interfaceBeyondVar</string>
+	<key>responseFrameworkVisibility</key>
+	<string>streamValueBehavior</string>
+</dict>
+</plist>

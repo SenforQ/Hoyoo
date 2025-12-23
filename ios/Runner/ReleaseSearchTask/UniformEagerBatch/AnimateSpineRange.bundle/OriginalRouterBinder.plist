@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>constraintVarVelocity</key>
+	<string>buttonContextStatus</string>
+	<key>curveLikeMethod</key>
+	<string>gridInJob</string>
+	<key>injectionFrameworkMode</key>
+	<string>prismaticAlignmentAlignment</string>
+	<key>liteIntegerCount</key>
+	<string>spineObserverColor</string>
+</dict>
+</plist>

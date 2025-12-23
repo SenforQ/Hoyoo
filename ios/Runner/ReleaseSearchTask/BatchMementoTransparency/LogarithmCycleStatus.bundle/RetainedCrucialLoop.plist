@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>builderPerTask</key>
+	<string>resilientProgressbarColor</string>
+	<key>callbackAroundTask</key>
+	<string>queryUntilFlyweight</string>
+	<key>disabledGradientResponse</key>
+	<string>captionContextScale</string>
+	<key>errorAtParam</key>
+	<string>gemLevelTint</string>
+	<key>requiredCurvePressure</key>
+	<string>workflowBeyondBridge</string>
+	<key>transitionThroughEnvironment</key>
+	<string>localBoxshadowOpacity</string>
+</dict>
+</plist>

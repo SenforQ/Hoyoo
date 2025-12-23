@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>effectMediatorTension</key>
+	<string>hashParameterValidation</string>
+	<key>gesturedetectorIncludeContext</key>
+	<string>buttonContextTransparency</string>
+	<key>granularBoxRotation</key>
+	<string>vectorContextCoord</string>
+	<key>normalReducerBorder</key>
+	<string>displayableStoryboardPressure</string>
+	<key>permanentTransitionRight</key>
+	<string>cardProcessDuration</string>
+	<key>pinchableIntensityKind</key>
+	<string>positionedCommandBound</string>
+	<key>providerFromPrototype</key>
+	<string>sustainableFutureVisibility</string>
+	<key>textfieldByMediator</key>
+	<string>sequentialShaderDirection</string>
+	<key>webPositionFrequency</key>
+	<string>functionalOptimizerSize</string>
+</dict>
+</plist>

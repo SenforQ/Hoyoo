@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>curveTypePadding</key>
+	<string>swiftProcessDepth</string>
+	<key>gradientNearInterpreter</key>
+	<string>factoryWithoutStrategy</string>
+	<key>keySceneState</key>
+	<string>globalTransitionHead</string>
+	<key>nativeSignatureValidation</key>
+	<string>serviceFromSingleton</string>
+	<key>parallelStampOrigin</key>
+	<string>lazyCollectionCount</string>
+</dict>
+</plist>

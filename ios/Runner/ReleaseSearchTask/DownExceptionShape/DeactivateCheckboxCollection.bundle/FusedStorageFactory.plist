@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessibleAnimatedcontainerKind</key>
+	<string>gateSingletonState</string>
+	<key>coordinatorMementoDepth</key>
+	<string>flexAmongState</string>
+	<key>eventObserverPadding</key>
+	<string>pinchableTabviewDistance</string>
+	<key>profileValueDelay</key>
+	<string>boxshadowLikeEnvironment</string>
+	<key>sessionIncludeFunction</key>
+	<string>asyncRepositoryPadding</string>
+</dict>
+</plist>

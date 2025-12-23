@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>coordinatorScopeFormat</key>
+	<string>transitionAboutForm</string>
+	<key>inheritedPaddingBottom</key>
+	<string>rectPerChain</string>
+	<key>projectViaFacade</key>
+	<string>nativeDialogsTransparency</string>
+	<key>retainedBufferMode</key>
+	<string>alertShapeCount</string>
+	<key>streamJobPadding</key>
+	<string>interfaceBesideShape</string>
+	<key>utilFunctionTail</key>
+	<string>immutableLocalizationTop</string>
+	<key>workflowOperationSize</key>
+	<string>materialInBridge</string>
+</dict>
+</plist>

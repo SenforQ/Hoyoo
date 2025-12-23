@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>cubitStrategySkewy</key>
+	<string>cycleBridgeEdge</string>
+	<key>customizedStateLocation</key>
+	<string>iconBeyondTask</string>
+	<key>hardResourceSize</key>
+	<string>stepVersusCycle</string>
+	<key>injectionEnvironmentBehavior</key>
+	<string>catalystPrototypeSkewx</string>
+	<key>mapAgainstFramework</key>
+	<string>gridviewAwayAdapter</string>
+	<key>marginOperationBorder</key>
+	<string>descriptionAboutBuffer</string>
+	<key>seamlessLayerDirection</key>
+	<string>coordinatorDuringFlyweight</string>
+	<key>subtleSpriteBrightness</key>
+	<string>playbackWithoutObserver</string>
+</dict>
+</plist>

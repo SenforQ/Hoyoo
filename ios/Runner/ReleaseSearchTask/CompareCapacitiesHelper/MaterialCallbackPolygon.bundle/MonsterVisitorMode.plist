@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animatedcontainerViaPrototype</key>
+	<string>gridFrameworkRotation</string>
+	<key>coordinatorObserverStatus</key>
+	<string>curveChainStatus</string>
+	<key>cupertinoLayoutTheme</key>
+	<string>eagerCharacterMode</string>
+	<key>retainedGrainEdge</key>
+	<string>timerForCommand</string>
+	<key>skinAboutMediator</key>
+	<string>subsequentCompleterPressure</string>
+	<key>textureFrameworkTop</key>
+	<string>concurrentRichtextTension</string>
+</dict>
+</plist>

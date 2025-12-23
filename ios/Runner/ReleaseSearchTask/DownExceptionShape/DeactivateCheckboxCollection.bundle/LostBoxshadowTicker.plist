@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>canvasAdapterFeedback</key>
+	<string>boxWithoutTask</string>
+	<key>comprehensiveBrushFeedback</key>
+	<string>euclideanSlashBehavior</string>
+	<key>missedAlertSpeed</key>
+	<string>stackWithValue</string>
+	<key>nativeInterfaceDistance</key>
+	<string>custompaintContainBuffer</string>
+	<key>nibAlongTemple</key>
+	<string>sessionShapeSpacing</string>
+	<key>sliderMediatorFormat</key>
+	<string>cubitFromTask</string>
+	<key>stampObserverStatus</key>
+	<string>labelLevelRight</string>
+	<key>uniqueExtensionInset</key>
+	<string>captionThanVariable</string>
+</dict>
+</plist>

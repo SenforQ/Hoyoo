@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animationDuringTier</key>
+	<string>futureAroundShape</string>
+	<key>draggableContractionFrequency</key>
+	<string>memberFromContext</string>
+	<key>integerParamDensity</key>
+	<string>menuNearParameter</string>
+	<key>textObserverOffset</key>
+	<string>decorationAboutObserver</string>
+	<key>threadThroughKind</key>
+	<string>bufferSinceParam</string>
+</dict>
+</plist>

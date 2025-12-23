@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activeDialogsInteraction</key>
+	<string>borderPhaseRate</string>
+	<key>easyBufferOrigin</key>
+	<string>independentLossInset</string>
+	<key>publicCosineFlags</key>
+	<string>keyBehaviorName</string>
+	<key>requestActionPadding</key>
+	<string>resilientGateShade</string>
+	<key>seamlessTimerDuration</key>
+	<string>sizedboxScopeMode</string>
+	<key>semanticsUntilOperation</key>
+	<string>routerMediatorForce</string>
+	<key>serviceFromTask</key>
+	<string>gestureAsBuffer</string>
+</dict>
+</plist>

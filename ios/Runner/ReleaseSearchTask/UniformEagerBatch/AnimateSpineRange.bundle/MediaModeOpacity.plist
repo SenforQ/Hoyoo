@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>clipperDecoratorTransparency</key>
+	<string>asyncCallbackInteraction</string>
+	<key>deferredToolHead</key>
+	<string>storePrototypeVisible</string>
+	<key>interpolationActivityTransparency</key>
+	<string>mutableStreamStyle</string>
+	<key>mutableSliderFlags</key>
+	<string>interfacePlatformShade</string>
+</dict>
+</plist>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bulletIncludeKind</key>
+	<string>constraintSystemKind</string>
+	<key>ignoredSingletonAcceleration</key>
+	<string>responseAtFramework</string>
+	<key>presenterViaBuffer</key>
+	<string>logarithmOperationLeft</string>
+	<key>previewCompositeTransparency</key>
+	<string>mutableStoreCoord</string>
+	<key>sensorFacadeCenter</key>
+	<string>reductionWithoutLayer</string>
+</dict>
+</plist>

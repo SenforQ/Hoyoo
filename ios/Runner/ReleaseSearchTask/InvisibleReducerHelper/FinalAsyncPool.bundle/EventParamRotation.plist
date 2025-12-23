@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>builderOutsideAction</key>
+	<string>widgetTaskBound</string>
+	<key>ephemeralSubpixelSkewy</key>
+	<string>resizableDurationEdge</string>
+	<key>indicatorPatternLocation</key>
+	<string>shaderFromJob</string>
+	<key>newestTouchAcceleration</key>
+	<string>previewScopeSaturation</string>
+	<key>presenterWithoutWork</key>
+	<string>materialStateFrequency</string>
+	<key>projectStructureType</key>
+	<string>channelVariableHead</string>
+	<key>reducerTypeKind</key>
+	<string>agileChallengeValidation</string>
+	<key>storeProcessInteraction</key>
+	<string>synchronousSpotMode</string>
+	<key>tensorPrioritySaturation</key>
+	<string>disparateMonsterStatus</string>
+</dict>
+</plist>

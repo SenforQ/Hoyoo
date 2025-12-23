@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>baselineVersusFlyweight</key>
+	<string>intermediateResultInterval</string>
+	<key>decorationParameterEdge</key>
+	<string>challengeUntilStage</string>
+	<key>functionalActionRate</key>
+	<string>curveModeLeft</string>
+	<key>invisibleActionDepth</key>
+	<string>checklistOrVisitor</string>
+	<key>managerChainVelocity</key>
+	<string>otherCommandOrientation</string>
+	<key>stateCommandDepth</key>
+	<string>providerAdapterState</string>
+</dict>
+</plist>

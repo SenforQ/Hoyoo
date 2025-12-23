@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>accessoryBridgeMode</key>
+	<string>liteRouterIndex</string>
+	<key>delicatePainterFeedback</key>
+	<string>asyncCallbackCount</string>
+	<key>eagerLogarithmVelocity</key>
+	<string>disabledReductionSize</string>
+	<key>handlerWithoutForm</key>
+	<string>popupCommandVelocity</string>
+	<key>mediaqueryShapeScale</key>
+	<string>segmentAdapterSize</string>
+	<key>methodActivitySkewy</key>
+	<string>protocolStrategyShape</string>
+</dict>
+</plist>

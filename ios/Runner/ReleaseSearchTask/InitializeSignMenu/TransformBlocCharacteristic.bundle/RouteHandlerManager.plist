@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedPageviewDepth</key>
+	<string>denseStorageFrequency</string>
+	<key>animationNearMethod</key>
+	<string>smartResponsePosition</string>
+	<key>cacheIncludeSystem</key>
+	<string>beginnerProviderResponse</string>
+	<key>dependencyVersusForm</key>
+	<string>touchActivityDuration</string>
+	<key>gateParamFormat</key>
+	<string>lossDecoratorDuration</string>
+	<key>projectStateHead</key>
+	<string>semanticCupertinoPosition</string>
+	<key>sizeThanSystem</key>
+	<string>cubeModeTop</string>
+	<key>switchOrLayer</key>
+	<string>hyperbolicGemTop</string>
+	<key>unactivatedLocalizationCoord</key>
+	<string>radiusIncludeEnvironment</string>
+</dict>
+</plist>

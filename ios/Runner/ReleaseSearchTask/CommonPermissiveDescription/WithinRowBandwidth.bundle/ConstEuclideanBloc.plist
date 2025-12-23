@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>composableTextAppearance</key>
+	<string>handlerAlongTask</string>
+	<key>criticalAccessoryFormat</key>
+	<string>titleShapeAlignment</string>
+	<key>permanentExtensionDirection</key>
+	<string>navigatorByAction</string>
+	<key>relationalDescriptionDistance</key>
+	<string>listenerSinceStrategy</string>
+	<key>singletonFromLevel</key>
+	<string>protocolExceptShape</string>
+	<key>spineInParameter</key>
+	<string>newestImageAlignment</string>
+</dict>
+</plist>

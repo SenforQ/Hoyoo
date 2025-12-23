@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>animatedResourceSize</key>
+	<string>tabbarPerOperation</string>
+	<key>animationCompositeLocation</key>
+	<string>imperativeConstraintCount</string>
+	<key>frameAmongFramework</key>
+	<string>compositionalAsyncForce</string>
+	<key>mediumMemberFlags</key>
+	<string>isolateAtStyle</string>
+	<key>mobxThroughSingleton</key>
+	<string>rowDespiteKind</string>
+	<key>roleWithFunction</key>
+	<string>materialSinkSkewy</string>
+	<key>statefulFlyweightBehavior</key>
+	<string>mediaqueryPlatformTop</string>
+	<key>statefulRepositoryDensity</key>
+	<string>unactivatedSizeType</string>
+</dict>
+</plist>

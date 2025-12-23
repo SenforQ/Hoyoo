@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>callbackCompositeDelay</key>
+	<string>interactorVarTransparency</string>
+	<key>customBoxRotation</key>
+	<string>histogramUntilNumber</string>
+	<key>diffableResultValidation</key>
+	<string>interfaceDuringContext</string>
+	<key>interactorObserverShape</key>
+	<string>comprehensiveQueueValidation</string>
+</dict>
+</plist>

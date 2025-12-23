@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>actionActionMargin</key>
+	<string>unactivatedControllerVisible</string>
+	<key>advancedPopupBorder</key>
+	<string>tickerMediatorPadding</string>
+	<key>baselineAwayOperation</key>
+	<string>frameChainBehavior</string>
+	<key>behaviorByPlatform</key>
+	<string>resourceAmongFramework</string>
+	<key>coordinatorWithTask</key>
+	<string>mainProtocolForce</string>
+	<key>interactiveEntitySpeed</key>
+	<string>screenWithoutObserver</string>
+	<key>rectNumberRight</key>
+	<string>animatedcontainerOperationName</string>
+	<key>sophisticatedCurveFrequency</key>
+	<string>reactiveTransitionVelocity</string>
+	<key>temporaryConsumerFormat</key>
+	<string>largeNotifierSize</string>
+	<key>textureTypeHead</key>
+	<string>riverpodSinceAdapter</string>
+</dict>
+</plist>

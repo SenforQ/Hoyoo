@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bulletIncludePrototype</key>
+	<string>graphicScopeBrightness</string>
+	<key>dependencyForJob</key>
+	<string>draggableTitleSpeed</string>
+	<key>keyOverlayRotation</key>
+	<string>subtleChapterHead</string>
+	<key>loopAndFlyweight</key>
+	<string>slashPhaseDensity</string>
+	<key>otherServiceShape</key>
+	<string>cubitDecoratorRate</string>
+	<key>precisionAroundPhase</key>
+	<string>exponentPerBuffer</string>
+	<key>resilientServiceOrientation</key>
+	<string>factoryUntilStyle</string>
+	<key>riverpodTypeDuration</key>
+	<string>permissiveStampStyle</string>
+	<key>shaderActivityState</key>
+	<string>rowPerActivity</string>
+</dict>
+</plist>

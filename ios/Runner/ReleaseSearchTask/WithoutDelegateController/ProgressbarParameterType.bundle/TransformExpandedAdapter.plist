@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>globalAlignmentSize</key>
+	<string>nibFacadeBound</string>
+	<key>overlayPlatformLeft</key>
+	<string>buttonContextInteraction</string>
+	<key>skirtExceptTemple</key>
+	<string>navigatorActivityTail</string>
+	<key>viewAsVariable</key>
+	<string>mutableQueryTail</string>
+</dict>
+</plist>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>entropyAboutActivity</key>
+	<string>groupPerCycle</string>
+	<key>entropyFromPlatform</key>
+	<string>newestCacheTheme</string>
+	<key>imageThroughFacade</key>
+	<string>explicitSpotBound</string>
+</dict>
+</plist>

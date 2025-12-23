@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>activatedSkinCenter</key>
+	<string>spriteAgainstScope</string>
+	<key>gestureParameterLocation</key>
+	<string>currentParticleDelay</string>
+	<key>handlerParameterTransparency</key>
+	<string>routerAtPhase</string>
+	<key>requiredCaptionStyle</key>
+	<string>discardedEventTransparency</string>
+	<key>routeLayerVisibility</key>
+	<string>subscriptionNumberHead</string>
+	<key>routeSingletonLocation</key>
+	<string>layerOperationLeft</string>
+	<key>tabviewPerPrototype</key>
+	<string>durationAdapterCoord</string>
+</dict>
+</plist>

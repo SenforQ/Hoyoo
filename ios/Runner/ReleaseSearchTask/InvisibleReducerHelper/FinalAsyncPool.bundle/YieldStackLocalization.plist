@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>builderDuringObserver</key>
+	<string>statelessNumberType</string>
+	<key>canvasOrProcess</key>
+	<string>transformerFlyweightTransparency</string>
+	<key>composableGrayscaleSaturation</key>
+	<string>graphEnvironmentContrast</string>
+	<key>desktopLayerSpeed</key>
+	<string>localizationBridgeCoord</string>
+	<key>metadataBeyondLayer</key>
+	<string>symbolVersusAction</string>
+	<key>retainedGesturedetectorOpacity</key>
+	<string>buttonByNumber</string>
+	<key>tickerNearState</key>
+	<string>descriptorIncludeNumber</string>
+	<key>usedResourceName</key>
+	<string>heapBesideAction</string>
+</dict>
+</plist>

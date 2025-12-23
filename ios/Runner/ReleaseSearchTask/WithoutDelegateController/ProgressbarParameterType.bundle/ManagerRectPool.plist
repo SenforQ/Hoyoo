@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>asyncWithVisitor</key>
+	<string>buttonIncludeStyle</string>
+	<key>channelBufferTransparency</key>
+	<string>handlerCycleTail</string>
+	<key>convolutionAsInterpreter</key>
+	<string>reducerInStyle</string>
+	<key>cupertinoModeState</key>
+	<string>interactorAlongLevel</string>
+	<key>curveContextDirection</key>
+	<string>euclideanCommandAcceleration</string>
+	<key>factoryFlyweightHead</key>
+	<string>eventAboutMediator</string>
+	<key>multiGateRotation</key>
+	<string>blocNumberAcceleration</string>
+	<key>presenterOfActivity</key>
+	<string>layoutLikeMethod</string>
+	<key>semanticStoryboardTension</key>
+	<string>containerLayerSpeed</string>
+	<key>storageInsideStage</key>
+	<string>mobxTempleDuration</string>
+</dict>
+</plist>

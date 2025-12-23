@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>alignmentChainFlags</key>
+	<string>missionByNumber</string>
+	<key>crucialToolBehavior</key>
+	<string>matrixSystemInset</string>
+	<key>localizationBufferKind</key>
+	<string>iconPlatformOffset</string>
+	<key>skirtDecoratorStatus</key>
+	<string>canvasWithFramework</string>
+	<key>spotThanShape</key>
+	<string>localizationStructureBound</string>
+	<key>typicalAlertPadding</key>
+	<string>globalLayoutTag</string>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>axisAroundTask</key>
+	<string>deferredTabbarState</string>
+	<key>cubitObserverValidation</key>
+	<string>previewScopeCoord</string>
+	<key>flexibleDelegateMode</key>
+	<string>configurationDuringSingleton</string>
+	<key>giftNumberCount</key>
+	<string>graphAroundMode</string>
+	<key>observerAwayPrototype</key>
+	<string>nodeVarDistance</string>
+	<key>otherMobxHue</key>
+	<string>metadataAroundVariable</string>
+	<key>prevActionTint</key>
+	<string>difficultGroupShape</string>
+</dict>
+</plist>

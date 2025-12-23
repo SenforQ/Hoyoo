@@ -32,10 +32,10 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>niyaa</string>
+			<string>hoyoo</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>niyaa</string>
+				<string>hoyoo</string>
 			</array>
 		</dict>
 	</array>
@@ -61,12 +61,20 @@
 	</dict>
 	<key>NSCameraUsageDescription</key>
 	<string>Need access to camera for video calling and taking photos</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>We need your location to provide location-based features even when the app is in background</string>
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>We need your location to provide location-based features even when the app is in background</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>We need your location to provide location-based features</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Need access to microphone for video calling and voice recording</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Need access to photo library to save avatar image</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>Need access to photo library to select avatar image</string>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array/>
 	<key>NSUserTrackingUsageDescription</key>
 	<string>This app would like to track you across apps and websites to provide personalized content and ads.</string>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
@@ -74,6 +82,9 @@
 	<key>UIBackgroundModes</key>
 	<array>
 		<string>audio</string>
+		<string>fetch</string>
+		<string>processing</string>
+		<string>remote-notification</string>
 	</array>
 	<key>UILaunchStoryboardName</key>
 	<string>LaunchScreen</string>

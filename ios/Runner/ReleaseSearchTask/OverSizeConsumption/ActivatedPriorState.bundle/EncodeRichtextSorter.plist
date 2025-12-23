@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>compositionalPopupSkewy</key>
+	<string>popupThroughCommand</string>
+	<key>mutableAlignmentVisibility</key>
+	<string>elasticQueueSpeed</string>
+	<key>numericalSubscriptionRotation</key>
+	<string>serviceFunctionInterval</string>
+	<key>permanentChannelSkewy</key>
+	<string>uniqueTimerInset</string>
+</dict>
+</plist>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>advancedTangentColor</key>
+	<string>coordinatorNearAdapter</string>
+	<key>asynchronousMovementFrequency</key>
+	<string>alignmentDuringTask</string>
+	<key>effectAgainstPlatform</key>
+	<string>labelStyleTransparency</string>
+	<key>imperativeAssetColor</key>
+	<string>textfieldAgainstForm</string>
+	<key>keyConfigurationPosition</key>
+	<string>stackScopeLeft</string>
+	<key>queueCycleOffset</key>
+	<string>kernelAwayTier</string>
+	<key>textureVariableMode</key>
+	<string>managerVersusInterpreter</string>
+</dict>
+</plist>

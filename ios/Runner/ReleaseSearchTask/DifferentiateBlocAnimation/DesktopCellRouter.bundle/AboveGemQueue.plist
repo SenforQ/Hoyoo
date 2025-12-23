@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>channelsOperationAppearance</key>
+	<string>asyncPreviewValidation</string>
+	<key>intuitiveActivityScale</key>
+	<string>responsiveIntensityFormat</string>
+	<key>mapVariableTail</key>
+	<string>associatedTabviewInset</string>
+	<key>positionActivityInteraction</key>
+	<string>scrollableUsageState</string>
+	<key>rectParamBehavior</key>
+	<string>secondCheckboxCenter</string>
+	<key>resourceStrategyHead</key>
+	<string>webExtensionCenter</string>
+	<key>skinEnvironmentMargin</key>
+	<string>globalEquipmentSize</string>
+	<key>staticRepositoryOffset</key>
+	<string>segueDespiteValue</string>
+</dict>
+</plist>

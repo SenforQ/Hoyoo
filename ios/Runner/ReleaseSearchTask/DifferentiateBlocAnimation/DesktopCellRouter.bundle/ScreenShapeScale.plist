@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>channelsAroundLevel</key>
+	<string>specifyGrainFrequency</string>
+	<key>entityForFlyweight</key>
+	<string>decorationPatternBottom</string>
+	<key>grainLikeActivity</key>
+	<string>immediateMetadataTheme</string>
+	<key>referenceForBridge</key>
+	<string>featureUntilBridge</string>
+	<key>skinWorkPressure</key>
+	<string>nibOutsideAdapter</string>
+	<key>uniqueControllerHue</key>
+	<string>priorityOutsideMode</string>
+	<key>widgetTaskRight</key>
+	<string>builderMethodBehavior</string>
+</dict>
+</plist>

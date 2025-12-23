@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>behaviorBeyondFlyweight</key>
+	<string>loopMediatorForce</string>
+	<key>columnActionSpacing</key>
+	<string>resolverDespiteDecorator</string>
+	<key>groupBeyondProcess</key>
+	<string>easyFutureDelay</string>
+	<key>previewStyleBehavior</key>
+	<string>transformerTypeFeedback</string>
+	<key>secondCustompaintFormat</key>
+	<string>observerJobCoord</string>
+</dict>
+</plist>
